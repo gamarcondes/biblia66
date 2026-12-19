@@ -1,0 +1,30 @@
+{
+  "resumo": "Depois do batismo, o Espírito leva Jesus ao deserto, onde Ele jejua 40 dias e é tentado pelo diabo três vezes. Jesus vence cada tentação respondendo com a Escritura. Em seguida, começa a pregar na Galileia, chama os primeiros discípulos, pescadores, para serem 'pescadores de homens', e percorre a região ensinando, pregando o Reino e curando todo tipo de doença.",
+  "contexto": "O deserto da Judeia é uma região árida e isolada a leste de Jerusalém. Os 40 dias lembram os 40 anos de Israel no deserto, onde o povo foi provado e falhou, e os 40 dias de Moisés no monte. As três respostas de Jesus vêm todas de Deuteronômio 6–8, o trecho que fala justamente da provação de Israel no deserto. A Galileia, no norte, era uma região mista, com muitos não judeus, desprezada pelos de Jerusalém.",
+  "cronologia": "Logo após o batismo, por volta de 27–28 d.C. O ministério na Galileia começa depois que João Batista é preso por Herodes Antipas (v. 12). Jesus deixa Nazaré e passa a morar em Cafarnaum, cidade à beira do mar da Galileia.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Tentado no deserto", "texto": "Com fome, Jesus é tentado a transformar pedras em pães: 'Nem só de pão viverá o homem.' Depois, a se jogar do alto do templo para que anjos o segurem; o diabo cita até um Salmo, mas Jesus responde: 'Não tentarás o Senhor teu Deus.' Por fim, recebe a oferta de todos os reinos do mundo em troca de adoração: 'Ao Senhor teu Deus adorarás, e só a ele servirás.' O diabo vai embora, e anjos o servem." },
+    { "ref": "12–17", "titulo": "Luz na Galileia", "texto": "Com a prisão de João, Jesus vai para Cafarnaum, na região de Zebulom e Naftali. Mateus cita Isaías 9: o povo que estava em trevas viu uma grande luz. Daí em diante, Jesus prega: 'Arrependei-vos, porque é chegado o Reino dos céus.'" },
+    { "ref": "18–22", "titulo": "Pescadores de homens", "texto": "Andando à beira do mar, Jesus vê Simão (Pedro) e André lançando a rede: 'Vinde após mim, e eu vos farei pescadores de homens.' Eles deixam as redes imediatamente. Depois chama Tiago e João, filhos de Zebedeu, que deixam o barco e o pai." },
+    { "ref": "23–25", "titulo": "O Reino em ação", "texto": "Jesus percorre a Galileia ensinando nas sinagogas, pregando o evangelho do Reino e curando enfermidades. Sua fama se espalha até a Síria, e multidões o seguem da Galileia, da Decápolis, de Jerusalém, da Judeia e de além do Jordão." }
+  ],
+  "palavras": [
+    { "termo": "tentado", "original": "peirazō", "lingua": "grego", "significado": "Significa tanto 'provar' quanto 'tentar'. O Espírito conduz Jesus para ser provado; o diabo tenta para fazê-lo cair." },
+    { "termo": "diabo", "original": "diabolos", "lingua": "grego", "significado": "'Acusador', 'caluniador', 'aquele que divide'. No v. 10 Jesus o chama de Satanás, palavra hebraica que significa 'adversário'." },
+    { "termo": "Está escrito", "original": "gegraptai", "lingua": "grego", "significado": "O tempo verbal indica algo escrito no passado que continua valendo. Jesus usa a Palavra de Deus como arma, e não argumentos próprios." },
+    { "termo": "evangelho", "original": "euangelion", "lingua": "grego", "significado": "'Boa notícia'. Era usada para anúncios de vitória ou do nascimento de um imperador. O evangelho do Reino é a boa notícia de que Deus começou a reinar em Jesus." }
+  ],
+  "cristo": "Jesus é o novo Israel, que passa no deserto pela prova em que o povo falhou, e o novo Adão, que resiste ao tentador onde o primeiro caiu. Ele vence como homem, dependendo da Palavra e do Espírito. Também é a grande luz prometida às regiões em trevas, e chama pessoas comuns para segui-lo.",
+  "conexoes": [
+    { "ref": "Deuteronômio 8.2–3", "texto": "Deus provou Israel no deserto: nem só de pão viverá o homem." },
+    { "ref": "Gênesis 3.1–6", "texto": "A tentação de Adão e Eva no jardim." },
+    { "ref": "Isaías 9.1–2", "texto": "Galileia dos gentios: o povo em trevas viu grande luz." },
+    { "ref": "Hebreus 4.15", "texto": "Jesus foi tentado em tudo, mas sem pecado." },
+    { "ref": "Efésios 6.17", "texto": "A espada do Espírito, que é a Palavra de Deus." }
+  ],
+  "reflexao": [
+    "As tentações de Jesus envolviam necessidades reais, provar quem Ele era e atalhos para o poder. Qual delas mais se parece com as suas?",
+    "Que versículos você tem guardado no coração para os momentos de tentação?",
+    "O que você teria dificuldade de 'deixar' para seguir Jesus, como os pescadores deixaram as redes?"
+  ]
+}

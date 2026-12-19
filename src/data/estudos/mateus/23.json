@@ -1,0 +1,30 @@
+{
+  "resumo": "Jesus faz sua denúncia mais forte contra os escribas e fariseus. Eles ensinam a Lei, mas não praticam; colocam fardos pesados sobre os outros; fazem tudo para serem vistos e amam títulos. Em sete 'ais', Jesus expõe a hipocrisia deles: fecham o Reino aos outros, cuidam de detalhes e esquecem a justiça, a misericórdia e a fé, e são como sepulcros caiados, bonitos por fora e podres por dentro. Termina com um lamento cheio de amor por Jerusalém, que mata os profetas.",
+  "contexto": "Os escribas eram especialistas na Lei, e os fariseus, um grupo religioso respeitado pelo povo. Nem todos eram hipócritas (Nicodemos e Gamaliel são exemplos de fariseus sinceros), e Jesus critica atitudes, não um povo. Os filactérios eram caixinhas com trechos da Lei presas à testa e ao braço; as franjas lembravam os mandamentos. Os túmulos eram pintados de branco com cal antes da Páscoa, para que ninguém os tocasse sem querer e ficasse impuro.",
+  "cronologia": "Na terça-feira da última semana, no templo de Jerusalém, logo depois das discussões do capítulo 22. É o último ensino público de Jesus em Mateus; em seguida, Ele sai do templo e fala só aos discípulos (Mt 24–25).",
+  "secoes": [
+    { "ref": "1–12", "titulo": "Dizem e não fazem", "texto": "Os escribas e fariseus ocupam a cadeira de Moisés: o povo deve ouvir o que ensinam da Lei, mas não imitar o que fazem. Eles amarram fardos pesados nos ombros dos outros e não os tocam com um dedo. Fazem tudo para ser vistos, amam os primeiros lugares e o título de 'rabi'. Entre os discípulos deve ser diferente: um só é o Mestre, e todos são irmãos. O maior será servo; quem se exalta será humilhado." },
+    { "ref": "13–36", "titulo": "Os sete ais", "texto": "Jesus lamenta e denuncia: fecham o Reino aos outros; fazem um convertido e o tornam pior; criam regras para escapar dos juramentos; dão o dízimo até das ervas, mas desprezam 'o mais importante da Lei: a justiça, a misericórdia e a fé'; coam um mosquito e engolem um camelo; limpam o exterior do copo, mas por dentro estão cheios de roubo; são sepulcros caiados; e constroem túmulos para os profetas que seus pais mataram, enquanto se preparam para fazer o mesmo. Todo o sangue justo derramado cairá sobre aquela geração." },
+    { "ref": "37–39", "titulo": "Jerusalém, Jerusalém", "texto": "O tom muda para tristeza: 'Jerusalém, Jerusalém, que matas os profetas... quantas vezes quis eu ajuntar os teus filhos, como a galinha ajunta os seus pintos debaixo das asas, e tu não quiseste!' A casa deles ficará deserta. Não o verão mais até que digam: 'Bendito o que vem em nome do Senhor.'" }
+  ],
+  "palavras": [
+    { "termo": "ai", "original": "ouai", "lingua": "grego", "significado": "Expressão de lamento e advertência dos profetas. Mistura denúncia e tristeza, como num funeral: não é uma maldição fria." },
+    { "termo": "hipócritas", "original": "hypokritai", "lingua": "grego", "significado": "Atores que usavam máscaras no teatro. Aparece seis vezes neste capítulo: a religião deles era uma encenação." },
+    { "termo": "caiados", "original": "kekoniamenois", "lingua": "grego", "significado": "Pintados com cal branca. Por fora, limpos e brilhantes; por dentro, ossos e podridão." },
+    { "termo": "Rabi", "original": "Rabbi", "lingua": "hebraico/aramaico", "significado": "'Meu grande', 'meu mestre'. Era um título de honra que alguns buscavam com vaidade. Jesus ensina que só Ele é o Mestre." }
+  ],
+  "cristo": "Jesus fala como o profeta final e como o próprio Deus, que quis reunir Jerusalém como a galinha reúne os pintinhos, imagem que no Antigo Testamento é usada para Deus (Sl 91.4). Ele é o único Mestre e o servo maior. Sua indignação contra a hipocrisia vem do mesmo amor que chora pela cidade.",
+  "conexoes": [
+    { "ref": "Miqueias 6.8", "texto": "Praticar a justiça, amar a misericórdia e andar humildemente com Deus." },
+    { "ref": "Isaías 29.13", "texto": "Este povo me honra com os lábios." },
+    { "ref": "2 Crônicas 24.20–22", "texto": "A morte de Zacarias, o último mártir da Bíblia hebraica." },
+    { "ref": "Salmo 91.4", "texto": "Ele te cobrirá com as suas penas, e debaixo das suas asas estarás seguro." },
+    { "ref": "Lucas 13.34–35; 19.41–44", "texto": "Jesus chora por Jerusalém." }
+  ],
+  "debate": "O v. 14 ('Ai de vós... que devorais as casas das viúvas') não aparece nos manuscritos mais antigos de Mateus e provavelmente foi trazido de Marcos 12.40 ou Lucas 20.47. Por isso algumas Bíblias o colocam entre colchetes e contam 'sete ais' sem ele.",
+  "reflexao": [
+    "Em que você é tentado a cuidar da aparência mais do que do coração?",
+    "Há fardos que você coloca sobre os outros sem ajudar a carregá-los?",
+    "Jesus chorou por quem o rejeitava. Como você se sente diante de quem rejeita a Deus?"
+  ]
+}

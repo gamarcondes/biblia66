@@ -1,0 +1,30 @@
+{
+  "resumo": "Magos vindos do Oriente seguem uma estrela até Jerusalém, perguntando pelo rei dos judeus que acabara de nascer. Herodes se perturba e tenta usá-los para encontrar o menino. Os magos o encontram em Belém, o adoram e lhe oferecem ouro, incenso e mirra. Avisado em sonho, José foge com Maria e Jesus para o Egito, enquanto Herodes manda matar os meninos de Belém. Depois da morte de Herodes, a família volta e vai morar em Nazaré.",
+  "contexto": "Os magos eram provavelmente sábios e astrólogos da Pérsia ou da Babilônia, que estudavam os céus. A Bíblia não diz que eram três, nem que eram reis; a tradição deduziu o número a partir dos três presentes. Herodes, o Grande, era rei da Judeia por nomeação de Roma, e era famoso pela paranoia: matou a própria esposa e três filhos por medo de perder o trono. O Egito tinha grandes comunidades judaicas e era um refúgio comum.",
+  "cronologia": "Pouco depois do nascimento de Jesus, provavelmente entre 6 e 4 a.C. Os magos não chegaram na noite do nascimento: encontram a família numa 'casa' (v. 11), e Herodes manda matar os meninos 'de dois anos para baixo', segundo o tempo informado pelos magos. A volta do Egito acontece depois da morte de Herodes (4 a.C.), quando seu filho Arquelau governava a Judeia.",
+  "secoes": [
+    { "ref": "1–12", "titulo": "Os magos adoram o Rei", "texto": "Os magos chegam perguntando: 'Onde está aquele que é nascido rei dos judeus?' Herodes e Jerusalém se perturbam. Os sacerdotes e escribas sabem a resposta, Belém, segundo Miqueias 5.2, mas não vão até lá. Os magos seguem a estrela, alegram-se muito, prostram-se diante do menino e oferecem ouro, incenso e mirra. Avisados em sonho, voltam por outro caminho." },
+    { "ref": "13–15", "titulo": "Fuga para o Egito", "texto": "Um anjo avisa José em sonho que Herodes procura o menino para matá-lo. Na mesma noite, José leva a família ao Egito. Mateus lembra Oseias 11.1: 'Do Egito chamei o meu Filho.' Jesus refaz a história de Israel, que também desceu ao Egito e foi tirado de lá por Deus." },
+    { "ref": "16–18", "titulo": "O choro de Raquel", "texto": "Enganado pelos magos, Herodes manda matar todos os meninos de dois anos para baixo em Belém e arredores. Belém era uma vila pequena; os estudiosos estimam que talvez de dez a vinte crianças. Mateus cita Jeremias 31.15: Raquel chorando por seus filhos. A dor é real, e a Bíblia não a esconde." },
+    { "ref": "19–23", "titulo": "Morará em Nazaré", "texto": "Depois da morte de Herodes, o anjo manda José voltar. Por medo de Arquelau, filho de Herodes, ele vai para a Galileia e mora em Nazaré, uma aldeia desprezada. Mateus diz que assim se cumpre o que os profetas disseram: 'Ele será chamado Nazareno.'" }
+  ],
+  "palavras": [
+    { "termo": "magos", "original": "magoi", "lingua": "grego", "significado": "Sábios do Oriente ligados ao estudo dos astros e dos sonhos. São os primeiros estrangeiros a adorar Jesus em Mateus, um sinal de que Ele é para todas as nações." },
+    { "termo": "adorar", "original": "proskyneō", "lingua": "grego", "significado": "'Prostrar-se'. Os magos vêm para adorar; Herodes diz que quer adorar, mas planeja matar. O mesmo verbo revela corações opostos." },
+    { "termo": "mirra", "original": "smyrna", "lingua": "grego", "significado": "Resina perfumada usada também no sepultamento. Muitos veem nos presentes símbolos: ouro para o rei, incenso para Deus, mirra para quem iria morrer (Jo 19.39)." },
+    { "termo": "Nazareno", "original": "Nazōraios", "lingua": "grego", "significado": "Nenhum profeta diz exatamente isso. Muitos ligam a 'netser' ('renovo', Is 11.1), o Messias como broto da raiz de Jessé; outros, ao fato de os profetas anunciarem um Messias desprezado, como Nazaré era." }
+  ],
+  "cristo": "Jesus é o Rei verdadeiro, ameaçado pelo rei falso; é adorado por estrangeiros e ignorado pelos religiosos de Jerusalém. Ele revive a história de Israel: vai ao Egito e é chamado de volta, como o Filho que cumpre o que a nação não cumpriu. Desde criança, sua vida já está marcada pela rejeição e pela cruz.",
+  "conexoes": [
+    { "ref": "Miqueias 5.2", "texto": "De Belém sairá o governante de Israel." },
+    { "ref": "Números 24.17", "texto": "Uma estrela procederá de Jacó." },
+    { "ref": "Oseias 11.1", "texto": "Do Egito chamei o meu Filho." },
+    { "ref": "Jeremias 31.15–17", "texto": "Raquel chora por seus filhos, mas há esperança." },
+    { "ref": "Êxodo 1.22; 2.1–10", "texto": "O faraó manda matar os meninos, e Moisés é salvo." }
+  ],
+  "reflexao": [
+    "Os sacerdotes sabiam onde o Messias nasceria, mas não foram vê-lo. É possível conhecer a Bíblia e não buscar Jesus?",
+    "O que seria, hoje, oferecer seus 'presentes' a Jesus?",
+    "Deus guiou José passo a passo, por sonhos. Como você tem buscado a direção de Deus?"
+  ]
+}

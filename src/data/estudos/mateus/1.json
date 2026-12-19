@@ -1,0 +1,28 @@
+{
+  "resumo": "Mateus abre seu Evangelho com a genealogia de Jesus, mostrando que Ele é descendente de Abraão e do rei Davi, o herdeiro das promessas de Deus a Israel. Depois conta como José, noivo de Maria, descobre que ela está grávida, pensa em deixá-la em segredo e recebe em sonho a explicação de um anjo: o filho vem do Espírito Santo, se chamará Jesus e salvará o seu povo dos seus pecados.",
+  "contexto": "O Evangelho de Mateus foi escrito pelo apóstolo Mateus (também chamado Levi), antigo cobrador de impostos, pensando especialmente em leitores judeus. Por isso começa com uma genealogia: para os judeus, a linhagem provava direitos e identidade. Noivado judeu era um compromisso legal, quase um casamento: só se desfazia por divórcio. Uma gravidez fora do casamento podia levar à desonra pública e até a punições severas.",
+  "cronologia": "A genealogia percorre cerca de dois mil anos: de Abraão (por volta de 2000 a.C.) a Davi (cerca de 1000 a.C.), ao exílio na Babilônia (586 a.C.) e até Jesus. O nascimento acontece no fim do reinado de Herodes, o Grande, que morreu em 4 a.C.; por isso Jesus nasceu provavelmente entre 6 e 4 a.C. (o calendário atual foi calculado séculos depois, com um pequeno erro).",
+  "secoes": [
+    { "ref": "1–17", "titulo": "O livro da origem de Jesus Cristo", "texto": "Mateus organiza a lista em três grupos de catorze gerações: de Abraão a Davi, de Davi ao exílio, e do exílio a Cristo. A lista inclui reis bons e maus e, de forma incomum, quatro mulheres além de Maria: Tamar, Raabe, Rute e 'a mulher de Urias' (Bate-Seba), algumas estrangeiras e com histórias marcadas por escândalo. A mensagem é clara: Deus conduziu a história, com todas as suas falhas, até o Messias." },
+    { "ref": "18–25", "titulo": "José, o justo", "texto": "Maria está grávida antes de morar com José. Ele é 'justo' e, sem querer expô-la, decide deixá-la em segredo. Um anjo aparece em sonho: não tema receber Maria, porque o que nela foi gerado vem do Espírito Santo. O menino se chamará Jesus, porque salvará o seu povo dos pecados. Mateus vê aqui o cumprimento de Isaías 7.14: a virgem dará à luz Emanuel, 'Deus conosco'. José obedece, recebe Maria e dá ao menino o nome de Jesus." }
+  ],
+  "palavras": [
+    { "termo": "origem / genealogia", "original": "genesis", "lingua": "grego", "significado": "O v. 1 começa literalmente com 'Livro da gênese de Jesus Cristo'. Mateus ecoa o primeiro livro da Bíblia: com Jesus, Deus faz um novo começo." },
+    { "termo": "Jesus", "original": "Yēšûa‘ / Iēsous", "lingua": "hebraico / grego", "significado": "Forma de 'Josué', que significa 'o Senhor salva'. O próprio nome resume a missão: salvar o povo dos seus pecados (v. 21)." },
+    { "termo": "Emanuel", "original": "‘Immānû’ēl", "lingua": "hebraico", "significado": "'Deus conosco'. Mateus começa com essa promessa e termina com outra: 'eu estou convosco todos os dias' (Mt 28.20)." },
+    { "termo": "Cristo", "original": "Christos / Māšîaḥ", "lingua": "grego / hebraico", "significado": "'Ungido'. Não é sobrenome, mas título: o rei prometido da linhagem de Davi." }
+  ],
+  "cristo": "Jesus é o filho de Abraão, em quem todas as nações seriam abençoadas, e o filho de Davi, o rei prometido para sempre. Ao mesmo tempo, é concebido pelo Espírito: Deus conosco em pessoa. Ele entra numa família real e imperfeita para salvar pecadores.",
+  "conexoes": [
+    { "ref": "Gênesis 12.1–3", "texto": "A promessa a Abraão: em ti serão benditas todas as famílias da terra." },
+    { "ref": "2 Samuel 7.12–16", "texto": "A promessa de um trono eterno para a descendência de Davi." },
+    { "ref": "Isaías 7.14", "texto": "A virgem conceberá e dará à luz um filho, Emanuel." },
+    { "ref": "Lucas 3.23–38", "texto": "A outra genealogia de Jesus, que volta até Adão." }
+  ],
+  "debate": "As genealogias de Mateus e Lucas têm nomes diferentes entre Davi e José. Há explicações antigas: Mateus seguiria a linha legal e real por José, e Lucas a linha biológica, talvez por Maria; ou uma das listas inclui um caso de casamento levirato (Dt 25.5–6). Também é comum, em genealogias bíblicas, pular gerações para formar padrões, como os grupos de catorze.",
+  "reflexao": [
+    "Deus incluiu na história de Jesus pessoas com passados difíceis. O que isso diz sobre a sua própria história?",
+    "José obedeceu sem entender tudo e arriscando sua reputação. Em que você precisa confiar em Deus assim?",
+    "O que muda no seu dia saber que Deus é 'Emanuel', Deus conosco?"
+  ]
+}

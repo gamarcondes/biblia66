@@ -1,0 +1,30 @@
+{
+  "resumo": "Jesus deixa a Galileia e vai para a Judeia. Os fariseus o testam sobre o divórcio, e Ele volta ao plano original de Deus para o casamento. Ele abençoa as crianças que os discípulos queriam afastar. Um jovem rico pergunta o que fazer para ter a vida eterna e vai embora triste quando Jesus o chama a vender tudo e segui-lo. Jesus diz que é mais fácil um camelo passar pelo buraco de uma agulha do que um rico entrar no Reino, mas para Deus tudo é possível, e promete recompensa a quem deixou tudo por Ele.",
+  "contexto": "Havia um debate entre duas escolas rabínicas sobre Deuteronômio 24.1: a de Shamai permitia o divórcio só por imoralidade grave; a de Hilel permitia por quase qualquer motivo, até por uma comida queimada. O divórcio era um direito do homem, e a mulher ficava desamparada. A riqueza era vista como sinal da bênção de Deus; por isso os discípulos se espantam ao ouvir que é difícil um rico ser salvo.",
+  "cronologia": "Início da última viagem de Jesus a Jerusalém, no inverno de 29–30 d.C., pela região da Judeia 'além do Jordão' (Pereia), a leste do rio. Faltavam poucos meses para a crucificação.",
+  "secoes": [
+    { "ref": "1–12", "titulo": "O que Deus ajuntou", "texto": "Perguntam se é lícito se divorciar 'por qualquer motivo'. Jesus volta à criação: Deus os fez homem e mulher, e os dois se tornam uma só carne. 'O que Deus ajuntou não o separe o homem.' Moisés permitiu o divórcio por causa da dureza do coração, mas no princípio não foi assim. Os discípulos acham o ensino duro: então é melhor não casar. Jesus diz que há quem não se case por causa do Reino, mas isso é para quem recebe esse dom." },
+    { "ref": "13–15", "titulo": "Deixai vir a mim as crianças", "texto": "Trazem crianças para Jesus abençoar, e os discípulos repreendem quem as traz. Jesus diz: 'Deixai os pequeninos, e não os estorveis de vir a mim, porque dos tais é o Reino dos céus.' E impõe as mãos sobre elas." },
+    { "ref": "16–22", "titulo": "O jovem rico", "texto": "Um jovem pergunta que bem deve fazer para ter a vida eterna. Jesus aponta os mandamentos. 'Tudo isso tenho guardado; que me falta ainda?' Jesus responde: 'Se queres ser perfeito, vai, vende tudo o que tens, dá aos pobres, e terás um tesouro no céu; e vem, e segue-me.' O jovem vai embora triste, porque tinha muitas propriedades. O dinheiro era o seu verdadeiro deus." },
+    { "ref": "23–30", "titulo": "O camelo e a agulha", "texto": "Jesus diz que é difícil um rico entrar no Reino, mais fácil um camelo passar pelo buraco de uma agulha. Os discípulos se espantam: quem pode ser salvo? 'Aos homens é isso impossível, mas a Deus tudo é possível.' Pedro lembra que eles deixaram tudo. Jesus promete: quem deixou casa, família ou terras por causa dele receberá cem vezes mais e a vida eterna. Muitos primeiros serão últimos, e muitos últimos, primeiros." }
+  ],
+  "palavras": [
+    { "termo": "uma só carne", "original": "sarka mian", "lingua": "grego", "significado": "Citação de Gênesis 2.24. Indica uma união completa de vida, corpo e destino, criada pelo próprio Deus." },
+    { "termo": "dureza de coração", "original": "sklērokardia", "lingua": "grego", "significado": "'Coração endurecido'. A permissão do divórcio na Lei era uma concessão para limitar danos, não o ideal de Deus." },
+    { "termo": "perfeito", "original": "teleios", "lingua": "grego", "significado": "'Completo'. O jovem achava que estava quase completo; Jesus mostra o que faltava: entregar o coração por inteiro." },
+    { "termo": "camelo", "original": "kamēlos", "lingua": "grego", "significado": "O maior animal da Palestina passando pela menor abertura conhecida. É uma hipérbole para dizer 'humanamente impossível'. A ideia de uma porta chamada 'buraco da agulha' em Jerusalém não tem base histórica." }
+  ],
+  "cristo": "Jesus fala com autoridade sobre o propósito original da criação, acolhe os pequenos que ninguém valorizava e chama o jovem a segui-lo, colocando-se acima de todas as riquezas. Ele é aquele por quem vale a pena deixar tudo, e quem torna possível a salvação que é impossível para os homens.",
+  "conexoes": [
+    { "ref": "Gênesis 1.27; 2.24", "texto": "Homem e mulher os criou; os dois serão uma só carne." },
+    { "ref": "Deuteronômio 24.1–4", "texto": "A lei sobre a carta de divórcio." },
+    { "ref": "Malaquias 2.14–16", "texto": "Deus odeia o repúdio; guarda a aliança com a mulher da tua mocidade." },
+    { "ref": "Marcos 10.17–31", "texto": "O jovem rico em Marcos: 'Jesus, olhando para ele, o amou.'" },
+    { "ref": "1 Coríntios 7.7–8, 32–35", "texto": "Paulo sobre o dom de permanecer solteiro." }
+  ],
+  "reflexao": [
+    "Como a visão de Jesus sobre o casamento desafia a forma como nossa cultura vê os relacionamentos?",
+    "O jovem perguntou 'que me falta?'. Se você fizesse essa pergunta a Jesus, o que acha que Ele responderia?",
+    "O que você mais teria dificuldade de deixar? Leia de novo a promessa do v. 29."
+  ]
+}

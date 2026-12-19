@@ -1,0 +1,32 @@
+{
+  "resumo": "Fariseus e saduceus pedem um sinal do céu, e Jesus recusa. Ele adverte os discípulos sobre o 'fermento' desses grupos, seu ensino. Em Cesareia de Filipe, pergunta: 'Quem dizeis que eu sou?' Pedro responde: 'Tu és o Cristo, o Filho do Deus vivo.' Jesus o declara bem-aventurado e fala da igreja edificada sobre essa rocha. Logo depois, anuncia pela primeira vez que vai sofrer, morrer e ressuscitar; Pedro o repreende e ouve: 'Para trás de mim, Satanás.' Seguir Jesus é negar a si mesmo e tomar a cruz.",
+  "contexto": "Fariseus (rigorosos na Lei e nas tradições) e saduceus (elite sacerdotal, que não cria na ressurreição) eram rivais, mas se unem contra Jesus. Cesareia de Filipe ficava no extremo norte, aos pés do monte Hermom, numa região pagã com um santuário ao deus Pã numa gruta de rocha, e um templo dedicado ao imperador. Ali, entre deuses e imperadores, Jesus pergunta quem Ele é.",
+  "cronologia": "Por volta do verão ou outono de 29 d.C., cerca de seis meses antes da crucificação. É o ponto de virada do Evangelho: 'desde então' (v. 21), Jesus começa a falar abertamente sobre a cruz e se volta para Jerusalém.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Os sinais dos tempos", "texto": "Fariseus e saduceus pedem um sinal do céu para testar Jesus. Ele responde que sabem prever o tempo olhando o céu, mas não discernem os sinais dos tempos. Só será dado o sinal de Jonas, e Ele os deixa." },
+    { "ref": "5–12", "titulo": "Cuidado com o fermento", "texto": "Os discípulos esqueceram de levar pão. Quando Jesus fala do 'fermento dos fariseus e saduceus', pensam que é sobre o pão. Jesus lembra as multiplicações: Ele não está preocupado com pão. Então entendem: o fermento é a doutrina deles, que se espalha e contamina." },
+    { "ref": "13–20", "titulo": "Tu és o Cristo", "texto": "Jesus pergunta o que o povo diz dele: João Batista, Elias, Jeremias ou um profeta. 'E vós, quem dizeis que eu sou?' Pedro responde: 'Tu és o Cristo, o Filho do Deus vivo.' Jesus diz que isso foi revelado pelo Pai. 'Tu és Pedro, e sobre esta pedra edificarei a minha igreja, e as portas do inferno não prevalecerão contra ela.' Dá a Pedro as chaves do Reino e manda que não digam ainda que Ele é o Cristo." },
+    { "ref": "21–23", "titulo": "Para trás de mim, Satanás", "texto": "Desde então, Jesus mostra que precisa ir a Jerusalém, sofrer, ser morto e ressuscitar ao terceiro dia. Pedro o chama à parte e o repreende: 'Isso de modo nenhum te acontecerá.' Jesus responde: 'Para trás de mim, Satanás, que me serves de escândalo; porque não compreendes as coisas que são de Deus, mas só as que são dos homens.' Minutos antes, Pedro foi porta-voz do Pai; agora, da tentação de evitar a cruz." },
+    { "ref": "24–28", "titulo": "Negar-se a si mesmo", "texto": "Quem quiser segui-lo, negue a si mesmo, tome a sua cruz e o siga. Quem quiser salvar a vida a perderá; quem perder a vida por Ele a achará. 'Que aproveita ao homem ganhar o mundo inteiro, se perder a sua alma?' O Filho do Homem virá na glória do Pai e retribuirá a cada um. Alguns ali veriam o Filho do Homem vindo no seu Reino." }
+  ],
+  "palavras": [
+    { "termo": "Pedro / pedra", "original": "Petros / petra", "lingua": "grego", "significado": "Petros (nome masculino) e petra (rocha) são palavras parecidas. Em aramaico, Jesus provavelmente disse 'Kefa' nas duas vezes." },
+    { "termo": "igreja", "original": "ekklēsia", "lingua": "grego", "significado": "'Assembleia dos chamados'. Na tradução grega do Antigo Testamento, era usada para a assembleia de Israel. Jesus fala da 'minha' igreja: o novo povo reunido em torno dele." },
+    { "termo": "portas do inferno", "original": "pylai hadou", "lingua": "grego", "significado": "'Portas do Hades', o mundo dos mortos. As portas representam o poder da morte: nem ela vencerá a igreja de Jesus." },
+    { "termo": "negar-se", "original": "aparneomai", "lingua": "grego", "significado": "O mesmo verbo usado quando Pedro nega Jesus (Mt 26.34). Seguir Jesus é dizer 'não conheço' ao próprio eu como senhor da vida." }
+  ],
+  "cristo": "O capítulo é o centro do Evangelho: Jesus é o Cristo, o Filho do Deus vivo. Mas é um Messias que vai a Jerusalém para sofrer, morrer e ressuscitar. Ele é o construtor e dono da igreja, o Filho do Homem que virá em glória para julgar.",
+  "conexoes": [
+    { "ref": "Marcos 8.27–38", "texto": "A confissão de Pedro e o anúncio da paixão em Marcos." },
+    { "ref": "Isaías 22.22", "texto": "A chave da casa de Davi: o que ele abrir ninguém fechará." },
+    { "ref": "Isaías 28.16", "texto": "A pedra angular, preciosa e firme, posta em Sião." },
+    { "ref": "1 Pedro 2.4–8", "texto": "Pedro fala de Jesus como a pedra viva e dos cristãos como pedras vivas." },
+    { "ref": "Isaías 53.3–12", "texto": "O servo que sofre e é levado à morte." }
+  ],
+  "debate": "Os cristãos entendem o v. 18 de formas diferentes. Os católicos veem em Pedro a rocha e o fundamento do papado. Muitos evangélicos entendem que a rocha é a confissão de Pedro sobre Cristo, ou o próprio Cristo; outros reconhecem que Pedro, como apóstolo e primeiro confessor, foi a 'pedra' inicial da igreja (At 2), sem que isso implique sucessores com a mesma função. Todos concordam que a igreja é de Cristo e edificada por Ele.",
+  "reflexao": [
+    "Se Jesus perguntasse diretamente a você 'quem dizes que eu sou?', o que você responderia, e como isso aparece na sua vida?",
+    "Pedro queria um Cristo sem cruz. Você também tende a querer uma fé sem renúncia?",
+    "Pense no v. 26: o que, às vezes, você está tentado a 'ganhar' arriscando sua alma?"
+  ]
+}

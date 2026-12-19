@@ -1,0 +1,30 @@
+{
+  "resumo": "João Batista, preso, manda perguntar a Jesus se Ele é mesmo o Messias esperado. Jesus responde apontando para suas obras: cegos veem, mortos ressuscitam, pobres ouvem o evangelho. Depois elogia João como o maior dos profetas e lamenta uma geração que não aceitou nem João nem Ele. Repreende cidades que viram milagres e não se arrependeram, agradece ao Pai por revelar essas coisas aos pequeninos e faz um convite: 'Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.'",
+  "contexto": "Herodes Antipas tinha prendido João na fortaleza de Maqueronte, a leste do mar Morto, porque João denunciou seu casamento ilegal (Mt 14.3–4). Muitos esperavam um Messias que viesse com juízo e derrubasse os opressores; Jesus, ao contrário, curava e acolhia. O 'jugo' era a peça de madeira que unia dois bois ao arado; os mestres falavam do 'jugo da Lei', e os fariseus haviam acrescentado muitas regras pesadas.",
+  "cronologia": "Por volta de 28–29 d.C., enquanto João estava na prisão, durante o ministério na Galileia. Corazim, Betsaida e Cafarnaum eram cidades vizinhas ao norte do mar da Galileia, onde Jesus fez a maior parte de seus milagres.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "És tu aquele que havia de vir?", "texto": "Da prisão, João manda perguntar se Jesus é o Messias ou se devem esperar outro. Jesus não responde com 'sim', mas com as profecias de Isaías: cegos veem, coxos andam, leprosos são purificados, surdos ouvem, mortos ressuscitam e aos pobres é anunciado o evangelho. 'Bem-aventurado é aquele que não se escandalizar em mim.'" },
+    { "ref": "7–19", "titulo": "Mais do que profeta", "texto": "Jesus pergunta ao povo o que foram ver no deserto: um caniço agitado pelo vento? Um homem de roupas finas? Não, um profeta, e mais que profeta: o mensageiro de Malaquias, o 'Elias que havia de vir'. Entre os nascidos de mulher, não houve maior; e, ainda assim, o menor no Reino é maior que ele. Mas aquela geração é como crianças que reclamam de tudo: João jejuava, e disseram que tinha demônio; Jesus come e bebe, e o chamam de comilão e amigo de pecadores." },
+    { "ref": "20–24", "titulo": "Ai de ti, Corazim", "texto": "Jesus repreende as cidades onde fez mais milagres e que não se arrependeram. Se Tiro e Sidom, cidades pagãs, tivessem visto aqueles milagres, já teriam se arrependido. Até Sodoma teria permanecido. Quanto mais luz alguém recebe, maior a responsabilidade." },
+    { "ref": "25–30", "titulo": "Vinde a mim", "texto": "Jesus agradece ao Pai por esconder essas coisas aos sábios e revelá-las aos pequeninos. Tudo lhe foi entregue pelo Pai; ninguém conhece o Pai senão o Filho, e aquele a quem o Filho o quiser revelar. E então o convite: 'Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei. Tomai sobre vós o meu jugo, e aprendei de mim, que sou manso e humilde de coração; e encontrareis descanso para as vossas almas.'" }
+  ],
+  "palavras": [
+    { "termo": "escandalizar", "original": "skandalizō", "lingua": "grego", "significado": "'Tropeçar'. Um Messias que cura em vez de destruir os inimigos podia ser uma pedra de tropeço, até para João." },
+    { "termo": "pequeninos", "original": "nēpioi", "lingua": "grego", "significado": "'Criancinhas', pessoas simples, sem prestígio intelectual. Deus se revela a quem se aproxima com humildade, não a quem confia na própria sabedoria." },
+    { "termo": "jugo", "original": "zygos", "lingua": "grego", "significado": "A canga que une os bois. Tomar o jugo de Jesus é aprender com Ele e trabalhar ao lado dele. É um jugo 'suave', palavra que também significa 'que se ajusta bem'." },
+    { "termo": "descanso", "original": "anapausis", "lingua": "grego", "significado": "Repouso, alívio. Ecoa Jeremias 6.16: 'achareis descanso para as vossas almas'. É o descanso que o sábado prometia, agora encontrado em Jesus." }
+  ],
+  "cristo": "Jesus é o Messias que cumpre Isaías com obras de misericórdia, o Filho que conhece o Pai de modo único e o único que pode revelá-lo. Ele é o Mestre 'manso e humilde', que oferece descanso aos cansados. No capítulo seguinte, é chamado 'Senhor do sábado': o descanso verdadeiro está nele.",
+  "conexoes": [
+    { "ref": "Isaías 35.5–6; 61.1", "texto": "Os sinais do tempo do Messias que Jesus cita." },
+    { "ref": "Malaquias 3.1; 4.5", "texto": "O mensageiro e Elias antes do Dia do Senhor." },
+    { "ref": "Jeremias 6.16", "texto": "Andai no bom caminho e achareis descanso para as vossas almas." },
+    { "ref": "1 Coríntios 1.26–29", "texto": "Deus escolheu as coisas loucas do mundo para envergonhar os sábios." },
+    { "ref": "Hebreus 4.9–11", "texto": "Resta um descanso para o povo de Deus." }
+  ],
+  "reflexao": [
+    "Até João Batista teve dúvidas. Como Jesus responde às suas dúvidas?",
+    "O que tem deixado você cansado e oprimido? Como você pode aceitar o convite de Jesus hoje?",
+    "Em que você precisa se aproximar de Deus como um 'pequenino', e não como 'sábio'?"
+  ]
+}

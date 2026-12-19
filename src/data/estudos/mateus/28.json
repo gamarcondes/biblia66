@@ -1,0 +1,29 @@
+{
+  "resumo": "No domingo de madrugada, Maria Madalena e a outra Maria vão ao sepulcro. Há um terremoto, um anjo remove a pedra e anuncia: 'Não está aqui, porque já ressuscitou, como havia dito.' No caminho, Jesus mesmo vai ao encontro delas. Os guardas são subornados para dizer que os discípulos roubaram o corpo. Na Galileia, Jesus encontra os onze num monte e lhes dá a Grande Comissão: 'Ide, fazei discípulos de todas as nações... e eis que eu estou convosco todos os dias, até a consumação dos séculos.'",
+  "contexto": "O testemunho de mulheres tinha pouco valor legal no mundo antigo; se a história fosse inventada, dificilmente teria mulheres como primeiras testemunhas. A explicação de que 'os discípulos roubaram o corpo' circulava ainda na época em que Mateus escreveu (v. 15), o que mostra que até os adversários admitiam que o túmulo estava vazio. Batizar em nome de alguém indicava passar a pertencer a essa pessoa.",
+  "cronologia": "Domingo, 'o primeiro dia da semana', ao amanhecer, dois dias depois da crucificação (ao terceiro dia, segundo a contagem judaica). O encontro no monte da Galileia acontece algum tempo depois, durante os 40 dias de aparições antes da ascensão (At 1.3).",
+  "secoes": [
+    { "ref": "1–10", "titulo": "Ressuscitou, como havia dito", "texto": "As mulheres chegam ao sepulcro. Um terremoto, um anjo resplandecente desce, remove a pedra e se senta sobre ela. Os guardas tremem e ficam como mortos. O anjo diz às mulheres: 'Não tenhais medo; sei que buscais a Jesus, que foi crucificado. Não está aqui, porque já ressuscitou, como havia dito. Vinde ver o lugar.' Elas correm, com medo e grande alegria, para avisar os discípulos. Jesus vai ao encontro delas: 'Eu vos saúdo.' Elas abraçam seus pés e o adoram. 'Não temais; ide dizer a meus irmãos que vão à Galileia, e lá me verão.'" },
+    { "ref": "11–15", "titulo": "A mentira comprada", "texto": "Alguns guardas contam aos principais sacerdotes o que aconteceu. Eles se reúnem com os anciãos, dão muito dinheiro aos soldados e mandam dizer que os discípulos roubaram o corpo enquanto eles dormiam, prometendo protegê-los diante do governador. Os soldados fazem isso, e essa versão se espalha entre os judeus até o tempo em que Mateus escreve." },
+    { "ref": "16–20", "titulo": "A Grande Comissão", "texto": "Os onze vão ao monte na Galileia. Ao verem Jesus, adoram-no, mas alguns duvidam. Jesus se aproxima: 'É-me dado todo o poder no céu e na terra. Portanto ide, fazei discípulos de todas as nações, batizando-os em nome do Pai, e do Filho, e do Espírito Santo; ensinando-os a guardar todas as coisas que eu vos tenho mandado; e eis que eu estou convosco todos os dias, até a consumação dos séculos.'" }
+  ],
+  "palavras": [
+    { "termo": "ressuscitou", "original": "ēgerthē", "lingua": "grego", "significado": "'Foi levantado'. A forma passiva indica que o Pai o ressuscitou; é um fato real, não uma metáfora para a sobrevivência das ideias de Jesus." },
+    { "termo": "irmãos", "original": "adelphoi", "lingua": "grego", "significado": "Depois de ser abandonado por eles, Jesus chama os discípulos de 'meus irmãos'. A ressurreição traz perdão e restauração." },
+    { "termo": "fazei discípulos", "original": "mathēteusate", "lingua": "grego", "significado": "É o único verbo no imperativo da comissão. 'Ide', 'batizando' e 'ensinando' descrevem como fazer discípulos: não só converter, mas formar seguidores de Jesus." },
+    { "termo": "em nome", "original": "eis to onoma", "lingua": "grego", "significado": "Um só 'nome' para Pai, Filho e Espírito Santo: um só Deus em três pessoas. Ser batizado nesse nome é passar a pertencer a Ele." }
+  ],
+  "cristo": "Jesus ressuscitado é o Senhor com toda a autoridade no céu e na terra, como o Filho do Homem de Daniel 7. Ele é adorado, chama os discípulos falhos de 'irmãos' e os envia a todas as nações. O Evangelho que começou com 'Emanuel, Deus conosco' (Mt 1.23) termina com a promessa: 'eu estou convosco todos os dias'.",
+  "conexoes": [
+    { "ref": "Daniel 7.13–14", "texto": "Ao Filho do Homem foi dado domínio sobre todos os povos." },
+    { "ref": "Gênesis 12.3", "texto": "Em ti serão benditas todas as famílias da terra." },
+    { "ref": "Mateus 1.23", "texto": "Emanuel, Deus conosco: o início e o fim do Evangelho se encontram." },
+    { "ref": "1 Coríntios 15.3–8", "texto": "As testemunhas da ressurreição." },
+    { "ref": "Atos 1.8", "texto": "Sereis minhas testemunhas até os confins da terra." }
+  ],
+  "reflexao": [
+    "As mulheres saíram 'com medo e grande alegria'. Como a ressurreição mexe com seus medos?",
+    "Mesmo diante de Jesus ressuscitado, 'alguns duvidaram'. Que dúvidas você pode trazer a Ele enquanto continua seguindo?",
+    "Quem você pode ajudar a se tornar discípulo de Jesus, começando pelo seu próprio caminhar com Ele?"
+  ]
+}

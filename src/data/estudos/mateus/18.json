@@ -1,0 +1,32 @@
+{
+  "resumo": "Os discípulos perguntam quem é o maior no Reino, e Jesus coloca uma criança no meio deles: é preciso se tornar como criança. Ele adverte contra fazer tropeçar os pequeninos, conta a parábola da ovelha perdida e ensina como lidar com o irmão que peca: conversar a sós, depois com testemunhas, depois com a igreja. Quando Pedro pergunta quantas vezes deve perdoar, Jesus responde 'setenta vezes sete' e conta a parábola do servo que foi perdoado de uma dívida enorme, mas não perdoou uma pequena.",
+  "contexto": "É o quarto grande discurso de Mateus, sobre a vida em comunidade. Crianças não tinham status nem direitos no mundo antigo; eram vistas como insignificantes. Os rabinos ensinavam que perdoar até três vezes era suficiente; Pedro, generoso, propõe sete. Um talento equivalia a cerca de 6 mil denários, ou seja, uns 20 anos de salário; dez mil talentos era uma dívida impagável. Cem denários eram cerca de três meses de trabalho.",
+  "cronologia": "Em Cafarnaum, por volta do outono de 29 d.C., pouco antes de Jesus deixar a Galileia rumo a Jerusalém pela última vez (Mt 19.1).",
+  "secoes": [
+    { "ref": "1–5", "titulo": "Como uma criança", "texto": "'Quem é o maior no Reino dos céus?' Jesus chama uma criança e diz: se não se converterem e não se fizerem como crianças, de modo algum entrarão no Reino. O maior é quem se humilha como ela. Receber uma criança em nome de Jesus é recebê-lo." },
+    { "ref": "6–9", "titulo": "Ai de quem faz tropeçar", "texto": "Seria melhor ser lançado ao mar com uma pedra de moinho no pescoço do que fazer tropeçar um desses pequeninos que creem. Jesus usa linguagem forte: se a mão, o pé ou o olho levam ao pecado, corte-os. Não é para se mutilar, mas para tratar o pecado com seriedade radical." },
+    { "ref": "10–14", "titulo": "A ovelha perdida", "texto": "Não desprezem nenhum desses pequeninos: seus anjos veem sempre a face do Pai. Se um homem tem cem ovelhas e uma se perde, ele deixa as noventa e nove para buscar a que se perdeu, e se alegra mais por ela. Assim, não é a vontade do Pai que nenhum desses pequeninos se perca." },
+    { "ref": "15–20", "titulo": "Quando um irmão peca", "texto": "Se um irmão pecar contra você, vá e fale com ele a sós. Se ouvir, você ganhou seu irmão. Se não, leve uma ou duas testemunhas. Se ainda assim não ouvir, diga à igreja. Se recusar ouvir a igreja, trate-o como gentio e publicano, isto é, como alguém que precisa ser alcançado de novo. O que a igreja ligar na terra será ligado no céu, e onde dois ou três estão reunidos em nome de Jesus, Ele está ali." },
+    { "ref": "21–35", "titulo": "Setenta vezes sete", "texto": "Pedro pergunta se deve perdoar até sete vezes. Jesus: 'até setenta vezes sete', ou seja, sem contar. Um rei perdoa a um servo uma dívida impagável. Esse servo encontra um colega que lhe deve pouco, o agarra pelo pescoço e o manda para a prisão. O rei, sabendo disso, chama-o de servo malvado: 'Não devias tu também ter compaixão do teu companheiro, como eu tive de ti?' Assim fará o Pai com quem não perdoar de coração." }
+  ],
+  "palavras": [
+    { "termo": "converter", "original": "strephō", "lingua": "grego", "significado": "'Virar', 'dar a volta'. Tornar-se como criança é inverter a busca por grandeza e reconhecer a própria dependência." },
+    { "termo": "pequeninos", "original": "mikroi", "lingua": "grego", "significado": "Inclui as crianças, mas também os discípulos simples e frágeis na fé. Jesus os protege com palavras duríssimas." },
+    { "termo": "ganhar", "original": "kerdainō", "lingua": "grego", "significado": "'Lucrar', 'conquistar'. O objetivo da correção não é vencer a discussão nem expor, mas recuperar o irmão." },
+    { "termo": "setenta vezes sete", "original": "hebdomēkontakis hepta", "lingua": "grego", "significado": "Pode ser traduzido como 77 ou 490 vezes. Lembra Lameque, que queria se vingar 'setenta e sete vezes' (Gn 4.24): Jesus inverte a vingança sem limites num perdão sem limites." }
+  ],
+  "cristo": "Jesus é o Pastor que vai atrás da ovelha perdida e o Senhor presente no meio dos que se reúnem em seu nome. Ele é quem pagou a dívida impagável que tínhamos com Deus. Por isso o perdão que damos aos outros nasce do perdão enorme que recebemos dele.",
+  "conexoes": [
+    { "ref": "Lucas 15.3–7", "texto": "A ovelha perdida e a alegria no céu." },
+    { "ref": "Gênesis 4.23–24", "texto": "Lameque e a vingança de setenta e sete vezes." },
+    { "ref": "Deuteronômio 19.15", "texto": "Toda questão se resolve pelo testemunho de duas ou três testemunhas." },
+    { "ref": "Gálatas 6.1–2", "texto": "Restaurar com mansidão quem foi surpreendido em alguma falta." },
+    { "ref": "Efésios 4.32", "texto": "Perdoai-vos uns aos outros, como Deus vos perdoou em Cristo." }
+  ],
+  "debate": "O v. 11 ('Porque o Filho do Homem veio salvar o que se tinha perdido') não aparece em vários manuscritos antigos de Mateus e provavelmente foi trazido de Lucas 19.10. A verdade que ele expressa está clara na própria parábola que vem a seguir.",
+  "reflexao": [
+    "Em que área você ainda luta para ser 'o maior'? O que seria ser como criança diante de Deus?",
+    "Há alguém com quem você precisa ter uma conversa a sós, com amor, em vez de falar dele para outros?",
+    "Pense em quanto você foi perdoado. Quem você tem tido dificuldade de perdoar?"
+  ]
+}

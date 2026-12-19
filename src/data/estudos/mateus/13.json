@@ -1,0 +1,35 @@
+{
+  "resumo": "Sentado num barco, Jesus ensina a multidão por parábolas sobre o Reino dos céus: o semeador e os quatro tipos de solo, o joio no meio do trigo, o grão de mostarda, o fermento, o tesouro escondido, a pérola de grande valor e a rede de pesca. Explica aos discípulos por que fala em parábolas e o sentido de algumas delas. No fim, volta a Nazaré, sua cidade, e é rejeitado pelos que o conheciam desde criança.",
+  "contexto": "Este é o terceiro grande discurso de Mateus. Parábolas eram histórias curtas tiradas da vida comum (agricultura, pesca, cozinha, comércio) com uma verdade espiritual. Na Palestina, o semeador espalhava a semente com a mão e só depois arava a terra; por isso parte caía no caminho, nas pedras ou entre espinhos. O joio (provavelmente a cizânia) é uma erva tóxica muito parecida com o trigo enquanto cresce.",
+  "cronologia": "Por volta de 29 d.C., na Galileia, à beira do mar, depois da crescente oposição do capítulo 12. A partir daqui, Jesus passa a ensinar o povo cada vez mais por parábolas, e a explicar tudo em particular aos discípulos.",
+  "secoes": [
+    { "ref": "1–9", "titulo": "O semeador", "texto": "Um semeador lança a semente. Parte cai à beira do caminho, e as aves comem; parte em solo pedregoso, brota rápido e seca; parte entre espinhos, que a sufocam; e parte em boa terra, que dá fruto a cem, sessenta e trinta por um. 'Quem tem ouvidos para ouvir, ouça.'" },
+    { "ref": "10–17", "titulo": "Por que parábolas?", "texto": "Os discípulos perguntam por que Jesus fala em parábolas. Ele responde: a eles foi dado conhecer os mistérios do Reino, mas aos de coração endurecido as parábolas escondem a verdade, cumprindo Isaías 6.9–10. As parábolas revelam a quem está aberto e ocultam a quem se recusa a ver. Felizes os discípulos, que veem o que profetas desejaram ver." },
+    { "ref": "18–23", "titulo": "Os quatro solos explicados", "texto": "A semente é a palavra do Reino. O caminho é quem ouve e não entende, e o maligno arrebata a palavra. O solo pedregoso é quem recebe com alegria, mas desiste na tribulação. Os espinhos são os cuidados do mundo e a sedução das riquezas. A boa terra é quem ouve, entende e dá fruto." },
+    { "ref": "24–30", "titulo": "O joio e o trigo", "texto": "Um homem semeia boa semente, mas à noite um inimigo semeia joio no meio do trigo. Os servos querem arrancar o joio, mas o dono diz para esperar a colheita, para não arrancar o trigo junto. Na colheita, o joio será queimado e o trigo recolhido no celeiro." },
+    { "ref": "31–35", "titulo": "Mostarda e fermento", "texto": "O Reino é como um grão de mostarda, a menor das sementes, que vira um arbusto grande onde as aves fazem ninho. E como um pouco de fermento que uma mulher mistura em muita farinha até levedar tudo. Começa pequeno e escondido, mas cresce e transforma. Mateus diz que Jesus falava em parábolas para cumprir o Salmo 78.2." },
+    { "ref": "36–43", "titulo": "O joio explicado", "texto": "Em casa, Jesus explica: o semeador é o Filho do Homem; o campo é o mundo; o trigo são os filhos do Reino; o joio, os filhos do maligno; o inimigo é o diabo; a colheita é o fim dos tempos. Até lá, os dois crescem juntos. No fim, os anjos separarão, e os justos resplandecerão como o sol no Reino do Pai." },
+    { "ref": "44–46", "titulo": "O tesouro e a pérola", "texto": "O Reino é como um tesouro escondido num campo: quem o acha vende tudo com alegria para comprar o campo. E como um negociante que encontra uma pérola de grande valor e vende tudo para comprá-la. O Reino vale mais do que tudo." },
+    { "ref": "47–52", "titulo": "A rede e o escriba do Reino", "texto": "O Reino é como uma rede que recolhe peixes de todo tipo; depois os pescadores separam os bons dos ruins. Assim será no fim dos tempos. Jesus pergunta se entenderam e diz que o escriba instruído no Reino é como um dono de casa que tira do seu tesouro coisas novas e velhas." },
+    { "ref": "53–58", "titulo": "Rejeitado em Nazaré", "texto": "Em sua cidade, as pessoas se admiram da sabedoria de Jesus, mas se ofendem: não é este o filho do carpinteiro? Não conhecemos sua mãe e seus irmãos? Jesus diz que um profeta só não é honrado em sua terra e em sua casa. E não fez ali muitos milagres, por causa da incredulidade deles." }
+  ],
+  "palavras": [
+    { "termo": "parábola", "original": "parabolē", "lingua": "grego", "significado": "'Colocar ao lado', comparação. Jesus coloca uma cena do dia a dia ao lado de uma verdade do Reino para que o ouvinte a perceba." },
+    { "termo": "mistérios", "original": "mystēria", "lingua": "grego", "significado": "Não algo misterioso e confuso, mas um segredo de Deus que agora é revelado: o Reino chega de forma inesperada, pequena e escondida, antes da sua manifestação final." },
+    { "termo": "joio", "original": "zizania", "lingua": "grego", "significado": "Provavelmente a cizânia, uma erva parecida com o trigo e tóxica. Só na espiga é possível diferenciá-los com segurança." },
+    { "termo": "carpinteiro", "original": "tektōn", "lingua": "grego", "significado": "Um artesão que trabalhava com madeira e às vezes com pedra; um construtor. Jesus cresceu numa família trabalhadora comum." }
+  ],
+  "cristo": "Jesus é o semeador da palavra e o Filho do Homem que, no fim, julgará e separará. É também o tesouro e a pérola pelos quais vale a pena deixar tudo. E é o profeta rejeitado pelos seus, um anúncio da rejeição maior que viria.",
+  "conexoes": [
+    { "ref": "Isaías 6.9–10", "texto": "Ouvireis, mas não entendereis." },
+    { "ref": "Isaías 55.10–11", "texto": "A palavra de Deus é como a chuva e a semente: não volta vazia." },
+    { "ref": "Daniel 4.12", "texto": "A árvore onde as aves do céu fazem ninho." },
+    { "ref": "Filipenses 3.7–8", "texto": "Paulo considera tudo perda diante de conhecer Cristo." },
+    { "ref": "Marcos 4.1–34", "texto": "As parábolas do Reino em Marcos." }
+  ],
+  "reflexao": [
+    "Qual dos quatro solos descreve melhor o seu coração hoje? Que 'espinhos' sufocam a palavra em você?",
+    "Como a parábola do joio ajuda você a lidar com o mal no mundo e até na igreja?",
+    "O que você 'venderia' com alegria pelo Reino? Há algo de que você não consegue abrir mão?"
+  ]
+}

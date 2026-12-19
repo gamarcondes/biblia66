@@ -1,0 +1,30 @@
+{
+  "resumo": "Herodes Antipas ouve falar de Jesus e pensa que é João Batista ressuscitado; Mateus conta então como João foi decapitado numa festa. Jesus se retira, mas as multidões o seguem; Ele tem compaixão, cura os doentes e alimenta mais de cinco mil pessoas com cinco pães e dois peixes. À noite, anda sobre o mar até o barco dos discípulos; Pedro também anda sobre as águas, mas afunda ao ter medo, e Jesus o segura. Os discípulos o adoram como Filho de Deus.",
+  "contexto": "Herodes Antipas, filho de Herodes, o Grande, governava a Galileia e a Pereia. Ele tinha se casado com Herodias, que era esposa de seu irmão, algo proibido pela Lei (Lv 18.16), e João o denunciou. Nas festas da corte, a dança de uma jovem da família real diante dos convidados era algo escandaloso. A 'quarta vigília da noite' ia das 3h às 6h da manhã, segundo a contagem romana.",
+  "cronologia": "Por volta de 29 d.C., perto da Páscoa (Jo 6.4), cerca de um ano antes da crucificação. A morte de João marca o começo do fim: o destino do precursor antecipa o de Jesus. A multiplicação dos pães é o único milagre, além da ressurreição, narrado nos quatro Evangelhos.",
+  "secoes": [
+    { "ref": "1–12", "titulo": "A morte de João Batista", "texto": "Herodes tinha prendido João por causa de Herodias. Queria matá-lo, mas temia o povo. No seu aniversário, a filha de Herodias dança e agrada Herodes, que jura dar o que ela pedir. Instruída pela mãe, ela pede a cabeça de João num prato. Herodes se entristece, mas, por causa do juramento e dos convidados, manda decapitá-lo. Os discípulos de João o sepultam e contam a Jesus." },
+    { "ref": "13–21", "titulo": "Dai-lhes vós de comer", "texto": "Jesus se retira para um lugar deserto, mas a multidão o segue, e Ele tem compaixão e cura os doentes. Ao anoitecer, os discípulos querem despedir o povo, mas Jesus diz: 'Dai-lhes vós de comer.' Com cinco pães e dois peixes, Ele olha para o céu, abençoa, parte e dá aos discípulos, que distribuem. Todos comem, sobram doze cestos, e eram cerca de cinco mil homens, além de mulheres e crianças." },
+    { "ref": "22–33", "titulo": "Pedro sobre as águas", "texto": "Jesus manda os discípulos à frente de barco e sobe ao monte para orar. De madrugada, vai até eles andando sobre o mar. Pensam que é um fantasma. 'Tende bom ânimo, sou eu, não temais.' Pedro pede: 'Manda-me ir ter contigo.' Ele anda sobre as águas, mas, ao sentir o vento, tem medo e afunda: 'Senhor, salva-me!' Jesus o segura: 'Homem de pouca fé, por que duvidaste?' O vento para, e os discípulos o adoram: 'És verdadeiramente o Filho de Deus.'" },
+    { "ref": "34–36", "titulo": "Em Genesaré", "texto": "Chegando à região de Genesaré, as pessoas reconhecem Jesus e trazem todos os doentes. Pedem só para tocar na borda do seu manto, e todos os que tocam ficam curados." }
+  ],
+  "palavras": [
+    { "termo": "tetrarca", "original": "tetraarchēs", "lingua": "grego", "significado": "'Governante de uma quarta parte'. Depois da morte de Herodes, o Grande, seu reino foi dividido entre os filhos. Antipas não era 'rei', embora o povo o chamasse assim." },
+    { "termo": "sou eu", "original": "egō eimi", "lingua": "grego", "significado": "Significa 'sou eu', mas ecoa o nome de Deus, 'Eu Sou'. No Antigo Testamento, só Deus caminha sobre as ondas do mar (Jó 9.8)." },
+    { "termo": "duvidaste", "original": "distazō", "lingua": "grego", "significado": "Literalmente 'ficar em duas direções', vacilar. Pedro olhou para Jesus e depois para o vento, dividido entre os dois." },
+    { "termo": "borda do manto", "original": "kraspedon", "lingua": "grego", "significado": "Provavelmente as franjas que todo judeu piedoso usava no manto para lembrar os mandamentos (Nm 15.38–39)." }
+  ],
+  "cristo": "Jesus é o Pastor compassivo que alimenta o povo no deserto, como Deus deu o maná, e o Senhor que domina o mar, como só Deus faz. Diante dele, os discípulos fazem a primeira confissão coletiva: 'És verdadeiramente o Filho de Deus.' A morte de João anuncia que o caminho de Jesus também passará pela rejeição e pela morte.",
+  "conexoes": [
+    { "ref": "Êxodo 16", "texto": "Deus alimenta Israel com maná no deserto." },
+    { "ref": "Jó 9.8", "texto": "Deus anda sobre as ondas do mar." },
+    { "ref": "Salmo 107.23–30", "texto": "Clamaram ao Senhor na angústia, e Ele acalmou a tempestade." },
+    { "ref": "João 6.1–21", "texto": "Os mesmos dois milagres em João, com o discurso do pão da vida." },
+    { "ref": "Marcos 6.14–29", "texto": "A morte de João Batista em Marcos." }
+  ],
+  "reflexao": [
+    "Herodes agiu contra a consciência para não perder a pose diante dos convidados. Onde a opinião dos outros pesa demais em suas decisões?",
+    "Jesus disse 'dai-lhes vós de comer' a quem tinha quase nada. O que você tem em mãos que pode colocar diante dele?",
+    "Para onde você tem olhado mais: para Jesus ou para o vento?"
+  ]
+}

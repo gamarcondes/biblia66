@@ -1,0 +1,29 @@
+{
+  "resumo": "Jesus continua o sermão sobre sua volta com três histórias. Dez virgens esperam o noivo: cinco prudentes levam óleo extra, cinco insensatas não, e ficam do lado de fora. Um senhor confia talentos a três servos: dois os multiplicam e são elogiados, o terceiro enterra o seu e é repreendido. Por fim, o Filho do Homem, como rei, separa as nações como um pastor separa ovelhas e bodes, e diz que o que fizeram ao menor dos seus irmãos, fizeram a Ele.",
+  "contexto": "Nos casamentos judeus, o noivo ia buscar a noiva na casa dela e a levava em cortejo para a casa dele, à noite, com tochas ou lâmpadas de óleo. Ninguém sabia a hora exata da chegada. Um talento era uma enorme quantia de dinheiro, cerca de 20 anos de salário; daí vem o sentido moderno de 'talento' como habilidade. Ovelhas e cabras pastavam juntas durante o dia e eram separadas à noite.",
+  "cronologia": "Fim do sermão no monte das Oliveiras, na terça-feira da última semana, dois dias antes da Páscoa (Mt 26.2). São as últimas parábolas de Jesus em Mateus.",
+  "secoes": [
+    { "ref": "1–13", "titulo": "As dez virgens", "texto": "Dez moças saem com suas lâmpadas para encontrar o noivo. Ele demora, e todas dormem. À meia-noite, ouvem o grito: 'Aí vem o esposo!' As insensatas percebem que suas lâmpadas estão se apagando e pedem óleo às prudentes, que não podem dividir. Enquanto vão comprar, o noivo chega, as preparadas entram e a porta se fecha. 'Vigiai, pois, porque não sabeis o dia nem a hora.'" },
+    { "ref": "14–30", "titulo": "Os talentos", "texto": "Um homem viaja e confia seus bens aos servos: cinco talentos a um, dois a outro, um ao terceiro, segundo a capacidade de cada um. Os dois primeiros negociam e dobram o valor. O terceiro, com medo, enterra o talento. Quando o senhor volta, elogia os dois: 'Bem está, servo bom e fiel; sobre o pouco foste fiel, sobre muito te colocarei; entra no gozo do teu senhor.' O terceiro diz que o senhor é duro e devolve o talento. É chamado de servo mau e negligente." },
+    { "ref": "31–46", "titulo": "As ovelhas e os bodes", "texto": "Quando o Filho do Homem vier em glória, todas as nações serão reunidas diante dele, e Ele as separará. Aos da direita dirá: 'Vinde, benditos de meu Pai', porque tive fome e me destes de comer, sede e me destes de beber, era estrangeiro e me recebestes, estava nu, doente e preso, e cuidastes de mim. Eles perguntam quando fizeram isso. 'Quando o fizestes a um destes meus pequeninos irmãos, a mim o fizestes.' Aos da esquerda dirá o oposto: o que não fizeram aos pequeninos, não fizeram a Ele." }
+  ],
+  "palavras": [
+    { "termo": "prudentes", "original": "phronimoi", "lingua": "grego", "significado": "'Sensatas', que pensam à frente. A mesma palavra descreve o homem que construiu sua casa sobre a rocha (Mt 7.24)." },
+    { "termo": "talento", "original": "talanton", "lingua": "grego", "significado": "Originalmente uma medida de peso (cerca de 30 kg) de prata ou ouro. Na parábola, representa tudo o que Deus confia a cada um: dons, tempo, oportunidades, recursos e o próprio evangelho." },
+    { "termo": "negligente", "original": "oknēros", "lingua": "grego", "significado": "'Preguiçoso', 'hesitante'. O problema do terceiro servo não foi perder, mas não fazer nada por medo e por uma visão distorcida do seu senhor." },
+    { "termo": "pequeninos irmãos", "original": "adelphoi elachistoi", "lingua": "grego", "significado": "'Os menores dos irmãos'. Alguns entendem como os discípulos de Jesus em necessidade; outros, como todos os necessitados. Em ambos os casos, Jesus se identifica com os mais frágeis." }
+  ],
+  "cristo": "Jesus é o noivo esperado, o senhor que volta para pedir contas e o Rei-Pastor que julgará todas as nações. Ao mesmo tempo, Ele se identifica tanto com os pequeninos que servir a eles é servir a Ele. O Juiz do universo está presente no faminto, no estrangeiro e no preso.",
+  "conexoes": [
+    { "ref": "Ezequiel 34.17–24", "texto": "Deus julga entre ovelhas e bodes e coloca Davi como pastor." },
+    { "ref": "Provérbios 19.17", "texto": "Quem se compadece do pobre empresta ao Senhor." },
+    { "ref": "Lucas 19.11–27", "texto": "A parábola das minas, parecida com a dos talentos." },
+    { "ref": "Apocalipse 19.7–9", "texto": "As bodas do Cordeiro." },
+    { "ref": "Tiago 2.14–17", "texto": "A fé sem obras é morta." }
+  ],
+  "reflexao": [
+    "O 'óleo' não podia ser emprestado. Que preparação espiritual ninguém pode fazer por você?",
+    "Que 'talento' Deus confiou a você que está enterrado por medo?",
+    "Quem são os 'pequeninos irmãos' de Jesus perto de você hoje? Como você pode servi-los esta semana?"
+  ]
+}

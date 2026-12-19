@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus sobe a um monte e começa o Sermão do Monte, o mais famoso de seus ensinos. Ele chama de felizes os pobres de espírito, os que choram, os mansos e os perseguidos; diz que seus discípulos são o sal da terra e a luz do mundo; e mostra que veio cumprir a Lei, não aboli-la. Em seis exemplos ('Ouvistes que foi dito... eu, porém, vos digo'), leva a Lei até o coração: da ira, do desejo, das promessas, da vingança e até do amor pelos inimigos.",
+  "contexto": "O Sermão do Monte (Mateus 5–7) é o primeiro dos cinco grandes discursos de Jesus em Mateus, que muitos comparam aos cinco livros de Moisés. Como Moisés recebeu a Lei num monte, Jesus ensina num monte, mas falando com autoridade própria. Os escribas e fariseus eram vistos como modelos de justiça; dizer que a justiça dos discípulos devia ser maior que a deles era chocante. O 'olho por olho' (Êx 21.24) era uma lei para os juízes limitarem a punição, mas era usado para justificar a vingança pessoal.",
+  "cronologia": "No início do ministério na Galileia, por volta de 28 d.C., num monte perto do mar da Galileia; a tradição aponta uma colina perto de Cafarnaum. Lucas registra um sermão parecido, mais curto, 'num lugar plano' (Lc 6.17–49).",
+  "secoes": [
+    { "ref": "1–12", "titulo": "As bem-aventuranças", "texto": "Jesus declara felizes os que o mundo considera perdedores: os pobres de espírito, os que choram, os mansos, os que têm fome e sede de justiça, os misericordiosos, os limpos de coração, os pacificadores e os perseguidos por causa da justiça. Não são regras para conquistar o Reino, mas o retrato de quem já pertence a ele, e a promessa do que Deus fará por eles." },
+    { "ref": "13–16", "titulo": "Sal da terra e luz do mundo", "texto": "O sal dava sabor e conservava os alimentos; se perde o sabor, não serve para nada. A luz não se esconde debaixo de um cesto. Os discípulos devem viver de modo que os outros vejam suas boas obras e glorifiquem o Pai que está nos céus." },
+    { "ref": "17–20", "titulo": "Não vim revogar, mas cumprir", "texto": "Jesus não veio abolir a Lei e os Profetas, mas cumpri-los: tudo o que apontava para Ele se realiza nele. Nem um 'i' passará até que tudo se cumpra. E a justiça dos discípulos precisa exceder a dos escribas e fariseus: não uma justiça de aparência, mas do coração." },
+    { "ref": "21–32", "titulo": "A Lei que chega ao coração", "texto": "A Lei dizia 'não matarás'; Jesus diz que a ira e o desprezo já são assassinato no coração, e manda se reconciliar antes de levar oferta ao altar. A Lei dizia 'não adulterarás'; Jesus diz que olhar com desejo já é adultério no coração, e que é preciso cortar radicalmente o que leva ao pecado. Também protege o casamento, limitando o divórcio que os homens usavam com facilidade." },
+    { "ref": "33–48", "titulo": "Sim, sim; não, não", "texto": "Em vez de juramentos complicados, Jesus pede palavras confiáveis: 'sim, sim; não, não'. No lugar da vingança, oferecer a outra face, andar a segunda milha, dar a capa. E vai além: 'Amai a vossos inimigos e orai pelos que vos perseguem', como o Pai, que faz o sol nascer sobre bons e maus. A meta é ser 'perfeitos', completos no amor, como o Pai celeste." }
+  ],
+  "palavras": [
+    { "termo": "bem-aventurados", "original": "makarioi", "lingua": "grego", "significado": "'Felizes', 'abençoados', no sentido de uma felicidade que vem de Deus e não depende das circunstâncias. É uma declaração, não um desejo." },
+    { "termo": "manso", "original": "praus", "lingua": "grego", "significado": "Não é fraco, mas alguém com força sob controle, que não precisa se impor. Era usado para um cavalo domado. Moisés (Nm 12.3) e Jesus (Mt 11.29) são chamados mansos." },
+    { "termo": "cumprir", "original": "plēroō", "lingua": "grego", "significado": "'Encher', 'completar', 'levar à plenitude'. Jesus não descarta o Antigo Testamento: Ele é a realidade para a qual tudo apontava." },
+    { "termo": "perfeitos", "original": "teleioi", "lingua": "grego", "significado": "'Completos', 'maduros', 'que alcançaram o objetivo'. No contexto, é um amor completo, que não exclui nem os inimigos." }
+  ],
+  "cristo": "Jesus fala com uma autoridade que nenhum profeta teve: 'Eu, porém, vos digo.' Ele é o intérprete final da Lei, e também quem a cumpre por completo, vivendo cada bem-aventurança: manso, misericordioso, pacificador, perseguido por causa da justiça e amando os inimigos até a cruz.",
+  "conexoes": [
+    { "ref": "Êxodo 19–20", "texto": "Moisés no monte Sinai e os Dez Mandamentos." },
+    { "ref": "Isaías 61.1–3", "texto": "Boas notícias aos pobres, consolo aos que choram." },
+    { "ref": "Salmo 37.11", "texto": "Os mansos herdarão a terra." },
+    { "ref": "Lucas 6.20–36", "texto": "As bem-aventuranças e o amor aos inimigos no Sermão da Planície." },
+    { "ref": "Romanos 12.14–21", "texto": "Abençoai os que vos perseguem; vence o mal com o bem." }
+  ],
+  "debate": "Os versículos 31–32, sobre divórcio, são lidos de formas diferentes. Muitos evangélicos entendem que a 'infidelidade' (porneia) é uma exceção que permite o divórcio e um novo casamento; outros entendem a exceção de modo mais restrito. Também se discute como aplicar 'não resistais ao mal' (v. 39): a maioria entende que fala de vingança pessoal, e não da justiça pública ou da defesa dos fracos.",
+  "reflexao": [
+    "Qual bem-aventurança mais desafia o seu jeito de pensar sobre felicidade?",
+    "Há alguém com quem você precisa se reconciliar antes de 'levar sua oferta ao altar'?",
+    "Por quem você pode orar hoje, mesmo sendo alguém que lhe fez mal?"
+  ]
+}

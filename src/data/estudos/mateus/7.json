@@ -1,0 +1,30 @@
+{
+  "resumo": "Jesus encerra o Sermão do Monte. Ensina a não julgar com hipocrisia, a pedir, buscar e bater com confiança, e resume a Lei na regra de ouro: fazer aos outros o que queremos que nos façam. Fala da porta estreita, dos falsos profetas conhecidos pelos frutos e de quem diz 'Senhor, Senhor' sem fazer a vontade do Pai. Termina com a parábola das duas casas: uma na rocha, outra na areia. As multidões ficam maravilhadas com sua autoridade.",
+  "contexto": "Construir casas na Palestina exigia cuidado: os leitos secos dos riachos (wadis) pareciam bons terrenos no verão, mas viravam torrentes com as chuvas de inverno. Quem cavava até a rocha tinha uma casa firme. Os mestres judeus normalmente ensinavam citando outros rabinos; Jesus ensina com autoridade própria, e isso espanta o povo.",
+  "cronologia": "Final do Sermão do Monte, por volta de 28 d.C., na Galileia. Logo depois, ao descer do monte, Jesus começa uma série de milagres (Mt 8–9), mostrando com ações a autoridade que acabara de mostrar com palavras.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "Não julgueis", "texto": "Com a medida que julgarmos, seremos julgados. Jesus usa uma imagem exagerada: alguém com uma trave no olho querendo tirar um cisco do olho do irmão. Primeiro, tratar o próprio pecado. Ao mesmo tempo, pede discernimento: não dar o que é santo aos cães, nem pérolas aos porcos." },
+    { "ref": "7–12", "titulo": "Pedi, buscai, batei", "texto": "Deus é um Pai que ouve: quem pede recebe, quem busca encontra, a quem bate a porta se abre. Se pais imperfeitos dão coisas boas aos filhos, quanto mais o Pai celeste. E Jesus resume a Lei e os Profetas: 'Tudo o que vós quereis que os homens vos façam, fazei-lho também vós.'" },
+    { "ref": "13–23", "titulo": "Dois caminhos e os frutos", "texto": "Há uma porta larga e um caminho espaçoso que levam à perdição, e uma porta estreita e um caminho apertado que levam à vida. Cuidado com falsos profetas vestidos de ovelha: a árvore é conhecida pelos frutos. Nem todo o que diz 'Senhor, Senhor' entrará no Reino, mas quem faz a vontade do Pai. Até gente que fez milagres em nome de Jesus pode ouvir: 'Nunca vos conheci.'" },
+    { "ref": "24–29", "titulo": "A casa na rocha", "texto": "Quem ouve e pratica as palavras de Jesus é como quem constrói sobre a rocha: vêm a chuva, os rios e os ventos, e a casa não cai. Quem ouve e não pratica constrói na areia, e a ruína é grande. As multidões se admiram, porque Ele ensinava como quem tem autoridade, e não como os escribas." }
+  ],
+  "palavras": [
+    { "termo": "julgar", "original": "krinō", "lingua": "grego", "significado": "Pode significar avaliar, mas aqui tem o sentido de condenar com dureza e hipocrisia. Jesus não proíbe o discernimento (v. 6, 15–20), mas o espírito de condenação." },
+    { "termo": "trave", "original": "dokos", "lingua": "grego", "significado": "Uma viga de madeira, como as do telhado. Jesus, que era carpinteiro (ou construtor), usa uma imagem humorada e inesquecível." },
+    { "termo": "pedi, buscai, batei", "original": "aiteite, zēteite, krouete", "lingua": "grego", "significado": "Os verbos estão num tempo que indica ação contínua: 'continuem pedindo, continuem buscando, continuem batendo'. É uma oração perseverante." },
+    { "termo": "autoridade", "original": "exousia", "lingua": "grego", "significado": "Direito e poder de agir. Jesus não cita outros mestres; Ele fala em nome próprio, como o próprio Deus." }
+  ],
+  "cristo": "Jesus termina o sermão colocando-se no centro do julgamento final: é a Ele que dirão 'Senhor, Senhor', e é Ele quem dirá 'nunca vos conheci'. Suas palavras são a única rocha segura para construir a vida. Ele não é só um bom mestre de ética, mas o Senhor com autoridade divina.",
+  "conexoes": [
+    { "ref": "Romanos 2.1–4", "texto": "Quem julga os outros condena a si mesmo." },
+    { "ref": "Lucas 11.9–13", "texto": "O Pai dará o Espírito Santo aos que lhe pedirem." },
+    { "ref": "Deuteronômio 30.15–20", "texto": "Diante de ti estão a vida e a morte: escolhe a vida." },
+    { "ref": "Tiago 1.22–25", "texto": "Sede praticantes da palavra, e não somente ouvintes." },
+    { "ref": "Salmo 18.2", "texto": "O Senhor é a minha rocha." }
+  ],
+  "reflexao": [
+    "Qual é a 'trave' no seu olho que você precisa tratar antes de corrigir alguém?",
+    "Há algo que você parou de pedir a Deus? O que significaria continuar batendo?",
+    "Que palavra de Jesus você já ouviu muitas vezes, mas ainda não colocou em prática?"
+  ]
+}

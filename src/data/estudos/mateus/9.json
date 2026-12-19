@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus perdoa e cura um paralítico, chama o cobrador de impostos Mateus e janta com pecadores, explica por que seus discípulos não jejuam usando a imagem do vinho novo, ressuscita a filha de um chefe da sinagoga, cura uma mulher que sofria de hemorragia havia doze anos, dá vista a dois cegos e fala a um mudo. Ao ver as multidões cansadas como ovelhas sem pastor, sente compaixão e pede que orem por trabalhadores para a colheita.",
+  "contexto": "Cobradores de impostos (publicanos) trabalhavam para Roma ou para Herodes, cobravam a mais e eram vistos como traidores e ladrões. Comer junto era sinal de amizade e aceitação. A mulher com hemorragia era considerada impura pela Lei (Lv 15.25) e tornava impuro quem ela tocasse; por isso ela toca escondido. Nos funerais, até as famílias pobres contratavam flautistas e carpideiras.",
+  "cronologia": "Continuação do ministério na Galileia, por volta de 28 d.C., em Cafarnaum, que Mateus chama de 'sua cidade' (v. 1). O próprio autor do Evangelho aparece aqui, no relato do seu chamado (v. 9).",
+  "secoes": [
+    { "ref": "1–8", "titulo": "Os teus pecados estão perdoados", "texto": "Trazem um paralítico numa maca. Jesus vê a fé deles e diz primeiro: 'Filho, tem bom ânimo, perdoados te são os teus pecados.' Os escribas pensam: isso é blasfêmia, só Deus perdoa. Jesus responde: para que saibam que o Filho do Homem tem autoridade para perdoar, manda o homem se levantar e ir para casa. E ele vai." },
+    { "ref": "9–13", "titulo": "Misericórdia quero", "texto": "Jesus vê Mateus na coletoria e diz: 'Segue-me.' Ele se levanta e o segue. Depois, muitos publicanos e pecadores jantam com Jesus. Os fariseus criticam, e Jesus responde: os sãos não precisam de médico, mas os doentes. 'Misericórdia quero, e não sacrifício' (Os 6.6). Ele veio chamar pecadores." },
+    { "ref": "14–17", "titulo": "Vinho novo em odres novos", "texto": "Os discípulos de João perguntam por que os discípulos de Jesus não jejuam. Ele responde: os convidados de um casamento não ficam tristes enquanto o noivo está com eles; virá o dia em que o noivo será tirado. Remendo novo em roupa velha rasga; vinho novo em odres velhos arrebenta. O que Jesus traz não cabe nas formas antigas." },
+    { "ref": "18–26", "titulo": "Duas filhas restauradas", "texto": "Um chefe da sinagoga pede que Jesus imponha as mãos sobre a filha que acabara de morrer. No caminho, uma mulher que sangrava havia doze anos toca na borda do manto de Jesus. Ele se volta: 'Tem ânimo, filha, a tua fé te salvou.' Na casa, Jesus diz que a menina dorme, e riem dele. Ele a toma pela mão, e ela se levanta." },
+    { "ref": "27–34", "titulo": "Cegos e mudo", "texto": "Dois cegos seguem Jesus gritando: 'Filho de Davi, tem misericórdia de nós!' Jesus pergunta se creem que Ele pode fazer isso, toca seus olhos, e eles veem. Depois, liberta um homem mudo e endemoninhado, e ele fala. As multidões se admiram, mas os fariseus dizem que Ele expulsa demônios pelo príncipe dos demônios." },
+    { "ref": "35–38", "titulo": "Ovelhas sem pastor", "texto": "Jesus percorre cidades e aldeias ensinando, pregando e curando. Ao ver as multidões, sente compaixão, porque estavam aflitas e exaustas como ovelhas sem pastor. Diz aos discípulos: a seara é grande, mas os trabalhadores são poucos; rogai ao Senhor da seara que mande trabalhadores." }
+  ],
+  "palavras": [
+    { "termo": "perdoados", "original": "aphientai", "lingua": "grego", "significado": "De aphiēmi, 'soltar', 'deixar ir', 'cancelar uma dívida'. Os escribas tinham razão: só Deus perdoa pecados. Por isso a cena revela quem Jesus é." },
+    { "termo": "misericórdia", "original": "eleos / ḥesed", "lingua": "grego / hebraico", "significado": "Em Oseias 6.6, a palavra hebraica é hesed: amor fiel, bondade leal. Deus quer coração compassivo mais do que rituais corretos." },
+    { "termo": "odres", "original": "askoi", "lingua": "grego", "significado": "Bolsas de couro para guardar vinho. O vinho novo ainda fermenta e se expande; o couro velho, rígido, arrebenta." },
+    { "termo": "compaixão", "original": "splanchnizomai", "lingua": "grego", "significado": "Vem de 'entranhas'. É uma compaixão que se sente no estômago, profunda e física, e que leva à ação. Nos Evangelhos, quase sempre é usada para Jesus." }
+  ],
+  "cristo": "Jesus perdoa pecados, algo que só Deus pode fazer; é o médico dos pecadores, o noivo cuja presença é festa, o Filho de Davi que traz misericórdia e o Senhor da vida que levanta os mortos. É também o Pastor compassivo das ovelhas cansadas, que chama outros para a colheita.",
+  "conexoes": [
+    { "ref": "Oseias 6.6", "texto": "Misericórdia quero, e não sacrifício." },
+    { "ref": "Isaías 35.5–6", "texto": "Os olhos dos cegos se abrirão, e a língua do mudo cantará." },
+    { "ref": "Ezequiel 34.5–6", "texto": "Ovelhas dispersas por falta de pastor." },
+    { "ref": "Marcos 5.21–43", "texto": "Jairo e a mulher com hemorragia, com mais detalhes." },
+    { "ref": "Lucas 15.1–7", "texto": "Jesus recebe pecadores e come com eles." }
+  ],
+  "reflexao": [
+    "O paralítico precisava andar, mas Jesus começou pelo perdão. Do que você mais precisa hoje?",
+    "Jesus chamou Mateus, alguém desprezado por todos. Quem você tem dificuldade de ver como alguém que Jesus quer chamar?",
+    "Olhe para as pessoas ao seu redor com os olhos de Jesus: quem parece 'ovelha sem pastor'?"
+  ]
+}

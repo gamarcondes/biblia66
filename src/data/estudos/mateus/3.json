@@ -1,0 +1,29 @@
+{
+  "resumo": "João Batista aparece no deserto da Judeia pregando: 'Arrependei-vos, porque é chegado o Reino dos céus.' Multidões vão até ele para serem batizadas no Jordão, confessando seus pecados. Ele confronta fariseus e saduceus e anuncia alguém mais poderoso, que batizará com o Espírito Santo e com fogo. Então Jesus vem ser batizado; o Espírito desce sobre Ele como pomba, e a voz do Pai declara: 'Este é o meu Filho amado.'",
+  "contexto": "Fazia cerca de 400 anos que Israel não tinha um profeta. A roupa de pelos de camelo e o cinto de couro lembravam o profeta Elias (2Rs 1.8), e Malaquias tinha prometido que Elias viria antes do Dia do Senhor (Ml 4.5). O batismo já era usado para estrangeiros que se convertiam ao judaísmo; João batizar judeus era um choque: dizia que até eles precisavam recomeçar. Os fariseus eram rigorosos na Lei; os saduceus eram a elite sacerdotal.",
+  "cronologia": "Por volta de 27–28 d.C. Lucas data o início da pregação de João no 15º ano do imperador Tibério (Lc 3.1). Jesus tinha cerca de 30 anos (Lc 3.23). Entre o capítulo 2 e o 3 passam-se quase três décadas, sobre as quais Mateus não diz nada.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "A voz que clama no deserto", "texto": "João prega o arrependimento porque o Reino dos céus está próximo. Ele cumpre Isaías 40.3: a voz que prepara o caminho do Senhor. Vive de forma simples, comendo gafanhotos e mel silvestre. Gente de Jerusalém, da Judeia e da região do Jordão vem até ele, confessa seus pecados e é batizada." },
+    { "ref": "7–12", "titulo": "Frutos dignos de arrependimento", "texto": "Ao ver fariseus e saduceus, João os chama de 'raça de víboras'. Não basta dizer 'temos Abraão por pai': Deus pode fazer filhos de Abraão até das pedras. O machado já está na raiz das árvores. Ele batiza com água, mas vem alguém mais poderoso, que batizará com o Espírito Santo e com fogo e separará o trigo da palha." },
+    { "ref": "13–17", "titulo": "O batismo de Jesus", "texto": "Jesus vem da Galileia para ser batizado. João resiste: 'Eu careço de ser batizado por ti.' Jesus responde que convém cumprir toda a justiça. Ao sair da água, os céus se abrem, o Espírito desce como pomba, e o Pai fala: 'Este é o meu Filho amado, em quem me comprazo.' Pai, Filho e Espírito aparecem juntos na cena." }
+  ],
+  "palavras": [
+    { "termo": "arrependei-vos", "original": "metanoeite", "lingua": "grego", "significado": "Literalmente 'mudem de mente'. Não é só sentir remorso, mas dar meia-volta: mudar a direção da vida em direção a Deus." },
+    { "termo": "Reino dos céus", "original": "basileia tōn ouranōn", "lingua": "grego", "significado": "Expressão típica de Mateus, que por respeito judaico evita usar 'Deus' e diz 'céus'. Significa o mesmo que 'Reino de Deus': o reinado de Deus chegando com o Messias." },
+    { "termo": "batizar", "original": "baptizō", "lingua": "grego", "significado": "'Mergulhar', 'imergir'. Era um sinal público de purificação e de recomeço." },
+    { "termo": "me comprazo", "original": "eudokēsa", "lingua": "grego", "significado": "'Tenho prazer', 'aprovo plenamente'. As palavras do Pai unem o Salmo 2.7 ('Tu és meu Filho') e Isaías 42.1 ('o meu escolhido, em quem a minha alma se compraz'): Jesus é o Rei e também o Servo." }
+  ],
+  "cristo": "Jesus não tinha pecado, mas se coloca na fila dos pecadores para ser batizado, identificando-se com eles. É o início do caminho que o levaria à cruz. O Pai o declara Filho amado, e o Espírito o unge para a missão: Ele é o Messias, o Rei de Salmo 2 e o Servo de Isaías.",
+  "conexoes": [
+    { "ref": "Isaías 40.3–5", "texto": "Preparai o caminho do Senhor no deserto." },
+    { "ref": "Malaquias 3.1; 4.5–6", "texto": "O mensageiro que prepara o caminho, Elias antes do Dia do Senhor." },
+    { "ref": "Salmo 2.7", "texto": "Tu és meu Filho." },
+    { "ref": "Isaías 42.1", "texto": "O servo escolhido, sobre quem Deus põe o seu Espírito." },
+    { "ref": "Atos 2.1–4", "texto": "O batismo com o Espírito Santo e línguas como de fogo no Pentecostes." }
+  ],
+  "reflexao": [
+    "Que 'meia-volta' Deus pode estar pedindo na sua vida hoje?",
+    "Os religiosos confiavam em sua origem: 'temos Abraão por pai'. Em que você é tentado a confiar no lugar de Deus?",
+    "Jesus ouviu 'Filho amado' antes de fazer qualquer milagre. O que isso ensina sobre a nossa identidade em Deus?"
+  ]
+}

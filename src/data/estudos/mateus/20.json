@@ -1,0 +1,30 @@
+{
+  "resumo": "Jesus conta a parábola dos trabalhadores da vinha: o patrão paga o mesmo salário a quem trabalhou o dia todo e a quem trabalhou só uma hora, porque é generoso. Anuncia pela terceira vez sua morte e ressurreição. A mãe de Tiago e João pede para os filhos lugares de honra no Reino, e Jesus ensina que o maior deve ser servo, como o Filho do Homem, que veio servir e dar a vida em resgate por muitos. Saindo de Jericó, cura dois cegos que clamam por misericórdia.",
+  "contexto": "Na época da colheita, os donos de vinhas contratavam diaristas na praça. Um denário era o salário comum de um dia de trabalho. O dia de trabalho ia de cerca de 6h às 18h; a 'hora undécima' era às 17h, quando restava uma hora. Quem não era contratado ficava sem ter o que levar para casa. Jericó ficava a uns 25 km de Jerusalém, no caminho dos peregrinos que subiam para a Páscoa.",
+  "cronologia": "Na última viagem a Jerusalém, poucos dias antes da Páscoa de 30 d.C. Os cegos de Jericó são curados ao longo da estrada que sobe até Jerusalém; no capítulo seguinte, Jesus entra na cidade.",
+  "secoes": [
+    { "ref": "1–16", "titulo": "Os trabalhadores da vinha", "texto": "O dono contrata trabalhadores de manhã cedo por um denário, e volta às 9h, ao meio-dia, às 15h e às 17h para contratar mais. No fim do dia, paga primeiro aos últimos: um denário. Os primeiros esperam mais, recebem o mesmo e reclamam. O patrão responde: não fui injusto, combinamos um denário; não posso fazer o que quero com o que é meu? 'Ou é mau o teu olho porque eu sou bom?' Assim os últimos serão primeiros, e os primeiros, últimos." },
+    { "ref": "17–19", "titulo": "O terceiro anúncio", "texto": "Subindo para Jerusalém, Jesus chama os doze à parte e anuncia, com mais detalhes, que será entregue aos sacerdotes e escribas, condenado à morte, entregue aos gentios para ser escarnecido, açoitado e crucificado, e que ao terceiro dia ressuscitará." },
+    { "ref": "20–28", "titulo": "Quem quiser ser o maior", "texto": "A mãe de Tiago e João pede que eles se sentem à direita e à esquerda de Jesus no Reino. Jesus pergunta se podem beber o cálice que Ele vai beber. 'Podemos.' Eles beberão, mas os lugares são do Pai. Os outros dez ficam indignados. Jesus ensina: entre os gentios, os grandes dominam; entre vocês, quem quiser ser grande seja servo. 'O Filho do Homem não veio para ser servido, mas para servir, e para dar a sua vida em resgate de muitos.'" },
+    { "ref": "29–34", "titulo": "Os cegos de Jericó", "texto": "Dois cegos à beira do caminho clamam: 'Senhor, Filho de Davi, tem misericórdia de nós!' A multidão manda que se calem, mas eles gritam mais alto. Jesus para e pergunta: 'Que quereis que vos faça?' 'Que se abram os nossos olhos.' Movido de compaixão, Jesus toca seus olhos; eles veem e o seguem." }
+  ],
+  "palavras": [
+    { "termo": "olho mau", "original": "ophthalmos ponēros", "lingua": "grego", "significado": "Expressão semítica para inveja e mesquinhez. O problema dos primeiros trabalhadores não era injustiça, mas ressentimento diante da bondade com os outros." },
+    { "termo": "cálice", "original": "potērion", "lingua": "grego", "significado": "Imagem do sofrimento e, no Antigo Testamento, do juízo de Deus (Sl 75.8). Jesus pede que esse cálice passe no Getsêmani (Mt 26.39)." },
+    { "termo": "servo / escravo", "original": "diakonos / doulos", "lingua": "grego", "significado": "Diakonos é quem serve à mesa (daí 'diácono'); doulos é o escravo, o mais baixo da sociedade. Jesus usa os dois para descrever a grandeza no Reino." },
+    { "termo": "resgate", "original": "lytron", "lingua": "grego", "significado": "O preço pago para libertar um escravo ou prisioneiro. Jesus descreve sua morte como o pagamento que liberta muitos." }
+  ],
+  "cristo": "Jesus é o patrão generoso que dá a todos mais do que merecem, e o Filho do Homem que inverte a lógica do poder: veio servir e dar a vida como resgate. É também o Filho de Davi que para no caminho por dois mendigos cegos. A cruz anunciada três vezes é o centro de sua missão.",
+  "conexoes": [
+    { "ref": "Isaías 53.10–12", "texto": "O servo que dá a vida como oferta pelo pecado e leva o pecado de muitos." },
+    { "ref": "Marcos 10.35–45", "texto": "O pedido de Tiago e João em Marcos." },
+    { "ref": "Romanos 4.4–5", "texto": "A salvação como graça, não como salário." },
+    { "ref": "Filipenses 2.3–8", "texto": "Considerar os outros superiores; Cristo se fez servo." },
+    { "ref": "Marcos 10.46–52", "texto": "A cura do cego Bartimeu, em Jericó." }
+  ],
+  "reflexao": [
+    "Você já se incomodou com a bondade de Deus para com alguém que 'chegou por último'?",
+    "Como seria, na prática, buscar ser grande servindo, na sua família, trabalho ou igreja?",
+    "Se Jesus perguntasse 'que queres que eu te faça?', qual seria o seu pedido?"
+  ]
+}

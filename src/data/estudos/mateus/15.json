@@ -1,0 +1,30 @@
+{
+  "resumo": "Fariseus e escribas de Jerusalém acusam os discípulos de não lavar as mãos antes de comer, segundo a tradição. Jesus denuncia que eles usam tradições humanas para anular os mandamentos de Deus e ensina que o que contamina não é o que entra pela boca, mas o que sai do coração. Depois, numa região pagã, uma mulher cananeia insiste em pedir a cura da filha, e Jesus elogia sua grande fé. De volta à Galileia, Ele cura multidões e alimenta mais de quatro mil pessoas.",
+  "contexto": "A 'tradição dos anciãos' era um conjunto de regras orais que os fariseus acrescentavam à Lei, como lavagens rituais das mãos antes das refeições. 'Corbã' (Mc 7.11) era uma oferta prometida ao templo; alguns usavam essa promessa para não sustentar os pais idosos. Tiro e Sidom eram cidades fenícias, pagãs. Os cananeus eram os antigos inimigos de Israel; os judeus às vezes chamavam os gentios de 'cães'.",
+  "cronologia": "Por volta de 29 d.C., depois da multiplicação para os cinco mil. Jesus sai temporariamente do território judeu, indo para a região de Tiro e Sidom, e depois volta para perto do mar da Galileia, provavelmente pelo lado leste, de maioria gentia (Decápolis).",
+  "secoes": [
+    { "ref": "1–20", "titulo": "O que contamina o homem", "texto": "Os fariseus perguntam por que os discípulos não seguem a tradição de lavar as mãos. Jesus devolve: por que vocês transgridem o mandamento de Deus por causa da tradição? Mostra que eles anulavam o 'honra teu pai e tua mãe' com uma regra religiosa. Cita Isaías: 'Este povo honra-me com os seus lábios, mas o seu coração está longe de mim.' Depois explica: o que entra pela boca vai para o estômago; o que contamina sai do coração: maus pensamentos, homicídios, adultérios, furtos, falsos testemunhos." },
+    { "ref": "21–28", "titulo": "A fé da mulher cananeia", "texto": "Uma mulher cananeia clama: 'Senhor, Filho de Davi, tem misericórdia de mim! Minha filha está miseravelmente endemoninhada.' Jesus fica em silêncio, os discípulos querem mandá-la embora, e Jesus diz que foi enviado às ovelhas perdidas de Israel. Ela se ajoelha: 'Senhor, socorre-me.' Ele diz que não é bom tirar o pão dos filhos e lançá-lo aos cachorrinhos. Ela responde: 'Sim, Senhor, mas também os cachorrinhos comem das migalhas.' Jesus se admira: 'Ó mulher, grande é a tua fé.' A filha é curada." },
+    { "ref": "29–31", "titulo": "Glorificaram o Deus de Israel", "texto": "Junto ao mar da Galileia, Jesus sobe a um monte, e trazem coxos, cegos, mudos e aleijados. Ele cura a todos, e o povo, provavelmente em grande parte gentio, glorifica 'o Deus de Israel'." },
+    { "ref": "32–39", "titulo": "Sete pães para quatro mil", "texto": "A multidão está com Jesus há três dias e não tem o que comer. Ele tem compaixão. Com sete pães e alguns peixinhos, dá graças, parte e entrega aos discípulos. Comem quatro mil homens, além de mulheres e crianças, e sobram sete cestos." }
+  ],
+  "palavras": [
+    { "termo": "tradição", "original": "paradosis", "lingua": "grego", "significado": "'O que é transmitido'. Tradição não é ruim em si, mas se torna um problema quando passa a ter mais autoridade que a Palavra de Deus." },
+    { "termo": "contamina", "original": "koinoō", "lingua": "grego", "significado": "'Tornar comum', impuro. Jesus desloca a pureza do ritual externo para o coração." },
+    { "termo": "cachorrinhos", "original": "kynaria", "lingua": "grego", "significado": "Diminutivo de 'cão': os cãezinhos de casa, não os cães de rua. A mulher aproveita a imagem com inteligência e fé." },
+    { "termo": "cestos", "original": "spyrides", "lingua": "grego", "significado": "Cestos grandes, diferentes dos cestos menores (kophinoi) da primeira multiplicação. Foi num spyris que Paulo desceu pelo muro de Damasco (At 9.25)." }
+  ],
+  "cristo": "Jesus é o Senhor que interpreta a Lei e vê o coração. Ele foi enviado primeiro a Israel, mas sua misericórdia alcança também os gentios, como mostra a mulher cananeia e a multidão da Decápolis. O pão que Ele dá é para judeus e gentios, sinal do banquete do Reino aberto a todas as nações.",
+  "conexoes": [
+    { "ref": "Isaías 29.13", "texto": "Este povo me honra com os lábios, mas o coração está longe." },
+    { "ref": "Êxodo 20.12", "texto": "Honra teu pai e tua mãe." },
+    { "ref": "Jeremias 17.9", "texto": "Enganoso é o coração, mais do que todas as coisas." },
+    { "ref": "1 Reis 17.8–16", "texto": "Elias e a viúva de Sarepta, na região de Sidom." },
+    { "ref": "Marcos 7.1–30", "texto": "A tradição e a mulher siro-fenícia em Marcos." }
+  ],
+  "reflexao": [
+    "Que tradições religiosas, mesmo boas, podem estar ocupando o lugar do que Deus realmente pede?",
+    "Leia a lista do v. 19. O que ela revela sobre a necessidade de um coração novo?",
+    "A mulher persistiu mesmo diante do silêncio. Como você reage quando Deus parece calado?"
+  ]
+}

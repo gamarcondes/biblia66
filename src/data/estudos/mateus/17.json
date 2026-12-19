@@ -1,0 +1,31 @@
+{
+  "resumo": "Seis dias depois, Jesus leva Pedro, Tiago e João a um alto monte e se transfigura diante deles: seu rosto brilha como o sol, e Moisés e Elias conversam com Ele. Uma nuvem luminosa os cobre, e o Pai diz: 'Este é o meu Filho amado; a ele ouvi.' Ao descer, Jesus explica que Elias já veio na pessoa de João Batista. Depois liberta um menino epiléptico que os discípulos não conseguiram ajudar, anuncia de novo sua morte e ressurreição e paga o imposto do templo com uma moeda tirada da boca de um peixe.",
+  "contexto": "Moisés representava a Lei, e Elias, os Profetas: juntos, resumem o Antigo Testamento. Os dois tinham encontrado Deus num monte (Sinai/Horebe), e havia expectativa de que ambos teriam papel na chegada do Messias. A nuvem luminosa lembra a glória de Deus que guiava Israel e enchia o tabernáculo. O imposto do templo era de duas dracmas por ano, pago por todo homem judeu para a manutenção do templo.",
+  "cronologia": "Cerca de uma semana depois da confissão de Pedro, no outono de 29 d.C. O monte é tradicionalmente identificado como o Tabor, na Galileia, mas muitos estudiosos preferem o Hermom, perto de Cesareia de Filipe. O episódio do imposto acontece em Cafarnaum.",
+  "secoes": [
+    { "ref": "1–13", "titulo": "A transfiguração", "texto": "No monte, o rosto de Jesus resplandece como o sol e suas roupas ficam brancas como a luz. Moisés e Elias aparecem falando com Ele. Pedro, sem saber o que dizer, propõe fazer três tendas. Uma nuvem luminosa os cobre, e a voz do Pai repete o que disse no batismo, acrescentando: 'a ele ouvi'. Os discípulos caem com medo; Jesus os toca: 'Levantai-vos, e não temais.' Ao descer, manda que não contem a ninguém até a ressurreição e explica que Elias já veio: João Batista, que foi rejeitado, como o Filho do Homem também será." },
+    { "ref": "14–21", "titulo": "Fé como um grão de mostarda", "texto": "Um pai se ajoelha pedindo pelo filho, que sofre ataques e cai no fogo e na água; os discípulos não conseguiram curá-lo. Jesus lamenta a geração incrédula, repreende o demônio, e o menino fica curado. Os discípulos perguntam por que não puderam. Jesus responde: por causa da pouca fé. Se tivessem fé como um grão de mostarda, diriam a um monte 'passa daqui para acolá', e nada lhes seria impossível." },
+    { "ref": "22–23", "titulo": "O segundo anúncio", "texto": "Na Galileia, Jesus diz de novo que o Filho do Homem será entregue nas mãos dos homens, que o matarão, e que ao terceiro dia ressuscitará. Os discípulos ficam muito tristes." },
+    { "ref": "24–27", "titulo": "A moeda na boca do peixe", "texto": "Os cobradores perguntam a Pedro se seu mestre paga o imposto do templo. Jesus explica que os filhos do rei estão isentos: Ele é o Filho do dono do templo. Mesmo assim, para não escandalizar, manda Pedro pescar: no primeiro peixe, ele encontrará uma moeda suficiente para pagar por Jesus e por ele." }
+  ],
+  "palavras": [
+    { "termo": "transfigurou-se", "original": "metemorphōthē", "lingua": "grego", "significado": "Daí vem 'metamorfose'. A glória que estava escondida na humanidade de Jesus se mostra por um instante. Paulo usa o mesmo verbo para nossa transformação (Rm 12.2; 2Co 3.18)." },
+    { "termo": "tendas", "original": "skēnai", "lingua": "grego", "significado": "Pedro talvez pensasse na Festa dos Tabernáculos ou queria prolongar o momento. Mas a glória não podia ser 'acampada' ali: o caminho de Jesus seguia para a cruz." },
+    { "termo": "a ele ouvi", "original": "akouete autou", "lingua": "grego", "significado": "Ecoa Deuteronômio 18.15, sobre o profeta como Moisés: 'a ele ouvireis'. Jesus é a palavra final de Deus, acima da Lei e dos Profetas." },
+    { "termo": "estáter", "original": "statēr", "lingua": "grego", "significado": "Uma moeda de prata que valia quatro dracmas, exatamente o imposto de duas pessoas." }
+  ],
+  "cristo": "Na transfiguração, os discípulos veem por um instante a glória divina de Jesus, testemunhada pela Lei e pelos Profetas e confirmada pelo Pai. Ele é o Filho amado que deve ser ouvido acima de todos. Ainda assim, essa glória desce do monte em direção à cruz. Ele é o Filho do Rei, livre do imposto, que mesmo assim paga por si e por Pedro.",
+  "conexoes": [
+    { "ref": "Êxodo 34.29–35", "texto": "O rosto de Moisés resplandece depois de falar com Deus." },
+    { "ref": "Deuteronômio 18.15", "texto": "O profeta como Moisés: a ele ouvireis." },
+    { "ref": "Malaquias 4.5", "texto": "Elias virá antes do grande Dia do Senhor." },
+    { "ref": "2 Pedro 1.16–18", "texto": "Pedro lembra que foi testemunha ocular da majestade de Jesus no monte." },
+    { "ref": "Marcos 9.14–29", "texto": "O menino epiléptico em Marcos: 'Eu creio, ajuda a minha incredulidade.'" }
+  ],
+  "debate": "O v. 21 ('Mas esta casta não se expulsa senão pela oração e pelo jejum') não aparece em vários dos manuscritos mais antigos de Mateus, e muitas traduções o colocam entre colchetes ou em nota. Provavelmente foi copiado de Marcos 9.29. O ensino sobre a dependência de Deus na oração está claro de qualquer forma.",
+  "reflexao": [
+    "Pedro queria ficar no monte. Como equilibrar os momentos de 'monte' com a vida comum lá embaixo?",
+    "Deus disse: 'A ele ouvi.' Que vozes competem com a voz de Jesus na sua vida?",
+    "Sua fé é do tamanho de uma semente? Lembre que o que importa é o Deus em quem ela está."
+  ]
+}

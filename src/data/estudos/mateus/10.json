@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus escolhe doze apóstolos, dá a eles autoridade e os envia em missão às 'ovelhas perdidas da casa de Israel', pregando que o Reino está próximo e curando de graça. Ele os prepara com realismo: serão como ovelhas no meio de lobos, perseguidos e levados a tribunais. Mas não devem temer, porque o Pai cuida até dos pardais. Seguir Jesus exige tomar a cruz, e quem recebe seus enviados recebe a Ele.",
+  "contexto": "Este é o segundo grande discurso de Mateus, o 'discurso missionário'. Os doze lembram as doze tribos de Israel: Jesus está formando o novo povo de Deus. Viajar sem bolsa nem dinheiro obrigava os enviados a depender da hospitalidade, muito valorizada no Oriente. Sacudir o pó dos pés era o gesto que judeus faziam ao sair de território pagão; aplicá-lo a cidades judaicas era uma advertência forte.",
+  "cronologia": "Por volta de 28–29 d.C., no meio do ministério na Galileia. A primeira missão dos doze foi limitada a Israel (v. 5–6); depois da ressurreição, Jesus os enviaria a todas as nações (Mt 28.19). Parte do discurso (v. 17–23) olha mais à frente, para as perseguições que a igreja enfrentaria.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Os doze apóstolos", "texto": "Jesus chama doze discípulos e lhes dá autoridade sobre espíritos imundos e para curar doenças. A lista vai de Simão Pedro a Judas Iscariotes, e inclui gente muito diferente: pescadores, Mateus, o cobrador de impostos a serviço de Roma, e Simão, o zelote, ligado aos que se opunham a Roma." },
+    { "ref": "5–15", "titulo": "De graça recebestes, de graça dai", "texto": "Eles devem ir primeiro às ovelhas perdidas de Israel, pregando que o Reino dos céus está próximo, curando, ressuscitando e libertando. 'De graça recebestes, de graça dai.' Não levem dinheiro nem bagagem extra; fiquem com quem os receber dignamente. Quem rejeitar a mensagem terá um juízo pior que Sodoma." },
+    { "ref": "16–25", "titulo": "Ovelhas no meio de lobos", "texto": "Devem ser prudentes como serpentes e simples como pombas. Serão levados a tribunais e açoitados, mas o Espírito do Pai falará por eles. Famílias se dividirão, e serão odiados por causa do nome de Jesus. Quem perseverar até o fim será salvo. O discípulo não está acima do mestre: se chamaram o dono da casa de Belzebu, o que dirão dos seus?" },
+    { "ref": "26–33", "titulo": "Não temais", "texto": "Três vezes Jesus diz 'não temais'. Não temam os que matam o corpo, mas não podem matar a alma; temam a Deus. Dois pardais valem quase nada, e nenhum cai sem o Pai saber; até os cabelos da cabeça estão contados. Quem confessar Jesus diante dos homens, Ele o confessará diante do Pai." },
+    { "ref": "34–39", "titulo": "Tomar a cruz", "texto": "Jesus não veio trazer uma paz superficial, mas uma 'espada' que divide até famílias, porque segui-lo exige uma lealdade acima de tudo. Quem ama pai, mãe ou filhos mais do que a Ele não é digno dele. Quem não toma a sua cruz e o segue não é digno dele. Quem perde a vida por causa dele a encontra." },
+    { "ref": "40–42", "titulo": "Um copo de água fria", "texto": "Quem recebe os discípulos recebe Jesus, e quem recebe Jesus recebe o Pai. Até um copo de água fria dado a um dos pequeninos, por ser discípulo, não ficará sem recompensa." }
+  ],
+  "palavras": [
+    { "termo": "apóstolos", "original": "apostoloi", "lingua": "grego", "significado": "'Enviados'. Um apóstolo representava quem o enviou, com autoridade delegada. É a única vez que Mateus usa essa palavra." },
+    { "termo": "zelote", "original": "Kananaios", "lingua": "aramaico", "significado": "Do aramaico 'qan’an', 'zeloso'. Não tem relação com Canaã. Indicava alguém zeloso pela Lei, talvez ligado ao movimento que resistia a Roma." },
+    { "termo": "simples", "original": "akeraioi", "lingua": "grego", "significado": "'Sem mistura', 'puro', 'inocente'. Prudência sem malícia, pureza sem ingenuidade." },
+    { "termo": "Belzebu", "original": "Beelzeboul", "lingua": "grego (do hebraico)", "significado": "Provavelmente 'senhor da casa' ou 'senhor das moscas' (um deus filisteu, 2Rs 1.2). Usado como nome do príncipe dos demônios." }
+  ],
+  "cristo": "Jesus age como o Senhor que tem autoridade para dar autoridade, e envia seus mensageiros em seu nome. Ele é o critério do juízo final: confessá-lo ou negá-lo decide o destino. E é o primeiro a tomar a cruz e perder a vida, mostrando o caminho que pede dos discípulos.",
+  "conexoes": [
+    { "ref": "Marcos 6.7–13", "texto": "O envio dos doze em Marcos." },
+    { "ref": "Miqueias 7.6", "texto": "Os inimigos do homem são os da sua própria casa." },
+    { "ref": "Atos 4.1–22", "texto": "Pedro e João diante do tribunal, falando com ousadia." },
+    { "ref": "Mateus 28.18–20", "texto": "Depois da ressurreição, a missão se abre a todas as nações." },
+    { "ref": "Lucas 12.4–9", "texto": "Não temais os que matam o corpo; confessar o Filho do Homem." }
+  ],
+  "reflexao": [
+    "'De graça recebestes, de graça dai.' O que você recebeu de Deus que pode compartilhar?",
+    "O que significa, no seu dia a dia, tomar a sua cruz?",
+    "Que medo mais impede você de falar de Jesus? Como o cuidado de Deus com os pardais fala a esse medo?"
+  ]
+}

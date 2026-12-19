@@ -1,0 +1,31 @@
+{
+  "resumo": "Jesus continua o Sermão do Monte falando da vida com Deus em secreto. Esmola, oração e jejum não devem ser feitos para impressionar os outros, mas para o Pai, que vê em secreto. Ele ensina o Pai Nosso. Depois fala sobre dinheiro: ajuntar tesouros no céu, ter os olhos limpos e não servir a dois senhores. E termina com um convite à confiança: não andar ansiosos, porque o Pai alimenta as aves e veste os lírios; buscar primeiro o Reino de Deus.",
+  "contexto": "Esmola, oração e jejum eram as três grandes práticas de piedade judaica. Algumas pessoas oravam em pé nas esquinas na hora da oração para serem vistas, ou desfiguravam o rosto quando jejuavam. Jesus não critica as práticas, mas a motivação. 'Mamom' era uma palavra aramaica para riqueza e posses, aqui tratada quase como um ídolo que compete com Deus.",
+  "cronologia": "Continuação do Sermão do Monte, por volta de 28 d.C., na Galileia. Lucas registra o Pai Nosso em outro momento, quando os discípulos pedem que Jesus os ensine a orar (Lc 11.1–4), o que sugere que Jesus ensinou essa oração mais de uma vez.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Esmola em secreto", "texto": "Quem faz o bem para ser visto já recebeu sua recompensa: o aplauso. Ao dar, 'não saiba a tua mão esquerda o que faz a direita'. O Pai, que vê em secreto, recompensará." },
+    { "ref": "5–15", "titulo": "Como orar: o Pai Nosso", "texto": "A oração não é espetáculo, nem um amontoado de palavras para convencer Deus: Ele sabe do que precisamos antes de pedirmos. Jesus ensina um modelo: começar por Deus (seu nome, seu Reino, sua vontade) e depois pedir o pão de cada dia, o perdão e a proteção contra o mal. Ele destaca o perdão: quem recebe o perdão de Deus aprende a perdoar." },
+    { "ref": "16–18", "titulo": "Jejum sem plateia", "texto": "Quem jejua não deve fazer cara de sofrimento para ser notado. Deve se arrumar normalmente, para que o jejum seja visto só pelo Pai." },
+    { "ref": "19–24", "titulo": "Onde está o teu tesouro", "texto": "Tesouros na terra apodrecem, enferrujam ou são roubados; tesouros no céu são seguros. 'Onde estiver o vosso tesouro, aí estará também o vosso coração.' O olho é a lâmpada do corpo: um olhar generoso enche a vida de luz. Ninguém pode servir a dois senhores, a Deus e ao dinheiro." },
+    { "ref": "25–34", "titulo": "Não andeis ansiosos", "texto": "Olhem as aves: não plantam, e o Pai as alimenta. Olhem os lírios: nem Salomão se vestiu como eles. A ansiedade não acrescenta um minuto à vida. Os pagãos correm atrás dessas coisas, mas o Pai sabe do que precisamos. 'Buscai primeiro o Reino de Deus e a sua justiça, e todas estas coisas vos serão acrescentadas.' Basta a cada dia o seu mal." }
+  ],
+  "palavras": [
+    { "termo": "hipócritas", "original": "hypokritai", "lingua": "grego", "significado": "Era o nome dos atores de teatro, que usavam máscaras. Jesus descreve a religião como encenação para uma plateia." },
+    { "termo": "Pai", "original": "Abba / Patēr", "lingua": "aramaico / grego", "significado": "Jesus ensina os discípulos a chamar Deus de Pai, com a intimidade de filhos. 'Nosso' lembra que oramos como família." },
+    { "termo": "pão de cada dia", "original": "ton arton ton epiousion", "lingua": "grego", "significado": "A palavra 'epiousion' é rara e pode significar 'necessário', 'de hoje' ou 'de amanhã'. Lembra o maná, que vinha dia após dia: uma oração de dependência diária." },
+    { "termo": "ansiosos", "original": "merimnaō", "lingua": "grego", "significado": "'Preocupar-se', 'estar dividido'. A ansiedade puxa a mente para vários lados ao mesmo tempo. Aparece seis vezes nos vv. 25–34." }
+  ],
+  "cristo": "Jesus revela Deus como Pai e ensina os discípulos a se aproximarem dele como filhos. Ele mesmo viveu o que ensinou: orava em secreto, não buscava aplauso, não ajuntou tesouros na terra e confiou no Pai. Na cruz, pediu perdão pelos que o crucificavam, vivendo o 'perdoa-nos, assim como nós perdoamos'.",
+  "conexoes": [
+    { "ref": "Lucas 11.1–13", "texto": "O Pai Nosso e o ensino sobre a oração em Lucas." },
+    { "ref": "Mateus 18.21–35", "texto": "A parábola do servo que não perdoou." },
+    { "ref": "1 Timóteo 6.6–10, 17–19", "texto": "O amor ao dinheiro e as riquezas que permanecem." },
+    { "ref": "Filipenses 4.6–7", "texto": "Não andeis ansiosos; apresentai tudo a Deus em oração." },
+    { "ref": "1 Pedro 5.7", "texto": "Lançando sobre ele toda a vossa ansiedade." }
+  ],
+  "reflexao": [
+    "Que práticas espirituais você faz, em parte, para ser visto? Como mudar isso?",
+    "Reze o Pai Nosso devagar, parando em cada frase. Qual delas é mais difícil para você hoje?",
+    "O que mais deixa você ansioso? Como seria 'buscar primeiro o Reino' nessa área?"
+  ]
+}

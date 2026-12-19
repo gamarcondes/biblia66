@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus entra em Jerusalém montado num jumentinho, aclamado com ramos e gritos de 'Hosana ao Filho de Davi'. Ele expulsa os comerciantes do templo, cura cegos e coxos ali e recebe o louvor das crianças. Amaldiçoa uma figueira sem frutos, que seca. Os líderes questionam sua autoridade, e Ele responde com uma pergunta sobre João Batista e com duas parábolas: os dois filhos e os lavradores maus, que matam o filho do dono da vinha. A pedra rejeitada se tornará a pedra principal.",
+  "contexto": "Na Páscoa, Jerusalém recebia centenas de milhares de peregrinos. Montar num jumentinho cumpria Zacarias 9.9: o rei vinha em paz, não num cavalo de guerra. O pátio dos gentios no templo era ocupado por vendedores de animais e cambistas, que trocavam moedas romanas pela moeda do templo, muitas vezes com lucro abusivo. A figueira era símbolo de Israel nos profetas. Os 'principais sacerdotes e anciãos' eram a autoridade máxima do templo.",
+  "cronologia": "Início da última semana, por volta de abril de 30 d.C. A entrada triunfal acontece no domingo (Domingo de Ramos); a purificação do templo, a figueira e as discussões no templo ocupam os dias seguintes. Jesus passava as noites em Betânia, perto de Jerusalém (v. 17).",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Eis que o teu Rei vem", "texto": "Perto de Betfagé, Jesus manda buscar uma jumenta e um jumentinho, cumprindo Zacarias 9.9: o rei vem manso, montado num jumento. A multidão estende mantos e ramos no caminho e grita: 'Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor!' A cidade se agita: 'Quem é este?' 'Este é Jesus, o profeta de Nazaré da Galileia.'" },
+    { "ref": "12–17", "titulo": "Casa de oração", "texto": "Jesus entra no templo, expulsa quem vendia e comprava e derruba as mesas dos cambistas: 'A minha casa será chamada casa de oração; mas vós a tendes convertido em covil de ladrões.' Ali mesmo cura cegos e coxos. As crianças gritam 'Hosana ao Filho de Davi', e os líderes se indignam. Jesus cita o Salmo 8: da boca das crianças Deus tirou o perfeito louvor." },
+    { "ref": "18–22", "titulo": "A figueira seca", "texto": "Com fome, Jesus procura frutos numa figueira cheia de folhas e não encontra. Diz: 'Nunca mais nasça fruto de ti.' Ela seca. É uma parábola em ação sobre a religião de aparência, cheia de folhas e sem fruto. Aos discípulos admirados, Jesus fala do poder da oração com fé." },
+    { "ref": "23–27", "titulo": "Com que autoridade?", "texto": "No templo, os sacerdotes e anciãos perguntam com que autoridade Jesus faz essas coisas. Ele responde com outra pergunta: o batismo de João vinha do céu ou dos homens? Eles se veem presos: se disserem 'do céu', Ele perguntará por que não creram; se disserem 'dos homens', temem o povo. Respondem 'não sabemos', e Jesus também não lhes responde." },
+    { "ref": "28–32", "titulo": "Os dois filhos", "texto": "Um pai pede a dois filhos que trabalhem na vinha. Um diz 'não quero', mas depois se arrepende e vai. O outro diz 'eu vou, senhor', e não vai. Qual fez a vontade do pai? O primeiro. Assim, publicanos e prostitutas entram no Reino antes dos líderes, porque creram em João e se arrependeram, enquanto eles não." },
+    { "ref": "33–46", "titulo": "Os lavradores maus", "texto": "Um dono planta uma vinha e a arrenda. Na colheita, manda servos buscar os frutos, mas os lavradores os espancam e matam. Por fim manda o filho, e eles o matam para ficar com a herança. Que fará o dono? Os próprios ouvintes respondem: destruirá os maus e dará a vinha a outros. Jesus cita o Salmo 118: 'A pedra que os edificadores rejeitaram, essa foi posta por cabeça do ângulo.' O Reino será dado a um povo que dê frutos. Os líderes percebem que a parábola é sobre eles." }
+  ],
+  "palavras": [
+    { "termo": "manso", "original": "praus", "lingua": "grego", "significado": "A mesma palavra das bem-aventuranças (Mt 5.5) e de Mt 11.29. O Rei chega sem violência, com humildade." },
+    { "termo": "covil de ladrões", "original": "spēlaion lēstōn", "lingua": "grego", "significado": "Citação de Jeremias 7.11. Um covil é onde os ladrões se escondem depois de roubar: o templo tinha virado esconderijo de quem explorava o povo e vivia sem arrependimento." },
+    { "termo": "pedra angular", "original": "kephalē gōnias", "lingua": "grego", "significado": "'Cabeça do ângulo': a pedra principal, que sustenta e alinha a construção. A pedra que os construtores jogaram fora se torna a mais importante." },
+    { "termo": "Hosana", "original": "hôšî‘â-nā’", "lingua": "hebraico", "significado": "'Salva, por favor!'. Do Salmo 118.25, cantado pelos peregrinos na festa." }
+  ],
+  "cristo": "Jesus é o Rei humilde de Zacarias, o Filho de Davi que reivindica o templo, o Senhor que cura e recebe louvor. Na parábola, Ele se identifica como o Filho amado do dono da vinha, enviado depois dos profetas e morto pelos lavradores. E é a pedra rejeitada que Deus faz pedra angular.",
+  "conexoes": [
+    { "ref": "Zacarias 9.9", "texto": "O teu rei vem a ti, manso, montado num jumentinho." },
+    { "ref": "Isaías 56.7; Jeremias 7.11", "texto": "Casa de oração para todos os povos; covil de ladrões." },
+    { "ref": "Isaías 5.1–7", "texto": "O cântico da vinha que deu uvas bravas." },
+    { "ref": "Salmo 118.22–26", "texto": "A pedra rejeitada e o 'Bendito o que vem em nome do Senhor'." },
+    { "ref": "Atos 4.10–12", "texto": "Pedro anuncia Jesus como a pedra rejeitada que se tornou pedra angular." }
+  ],
+  "reflexao": [
+    "A mesma multidão que gritou 'Hosana' depois gritaria 'Crucifica-o'. Como evitar uma fé que muda com o clima?",
+    "Em que sua vida pode estar como a figueira: muitas folhas e pouco fruto?",
+    "Você é mais parecido com o filho que disse 'não' e foi, ou com o que disse 'sim' e não foi?"
+  ]
+}

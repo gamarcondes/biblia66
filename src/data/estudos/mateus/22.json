@@ -1,0 +1,31 @@
+{
+  "resumo": "Jesus conta a parábola do banquete de casamento: os convidados recusam, e o rei chama todos das ruas, mas expulsa quem entrou sem roupa de festa. Depois, grupos diferentes tentam pegá-lo com perguntas: fariseus e herodianos sobre o imposto a César; saduceus sobre a ressurreição; um mestre da Lei sobre o maior mandamento. Jesus responde a cada um com sabedoria e termina com uma pergunta que ninguém consegue responder: como o Cristo pode ser filho de Davi e, ao mesmo tempo, Senhor de Davi?",
+  "contexto": "Os herodianos apoiavam a dinastia de Herodes e o domínio romano; os fariseus se ressentiam do imposto pago a Roma. Uma pergunta sobre o imposto era uma armadilha: dizer 'sim' irritaria o povo, dizer 'não' seria rebelião contra Roma. O denário tinha a imagem do imperador Tibério e a inscrição 'filho do divino Augusto'. Os saduceus aceitavam só os cinco livros de Moisés e negavam a ressurreição; usavam a lei do levirato (Dt 25.5–10) para ridicularizá-la.",
+  "cronologia": "Na última semana, provavelmente na terça-feira, no templo de Jerusalém, poucos dias antes da crucificação. É o último grande confronto público entre Jesus e os líderes religiosos.",
+  "secoes": [
+    { "ref": "1–14", "titulo": "O banquete de casamento", "texto": "Um rei prepara a festa de casamento do filho, mas os convidados não querem vir; alguns vão cuidar dos negócios, outros maltratam e matam os servos. O rei castiga os assassinos e manda chamar todos que forem encontrados nas ruas, maus e bons. A sala se enche. Mas um homem entrou sem a roupa de festa e fica sem resposta; é lançado fora. 'Muitos são chamados, mas poucos escolhidos.'" },
+    { "ref": "15–22", "titulo": "A César o que é de César", "texto": "Fariseus e herodianos elogiam Jesus e perguntam se é lícito pagar imposto a César. Jesus percebe a malícia: 'Hipócritas, por que me experimentais?' Pede um denário: de quem é esta imagem? 'De César.' 'Dai, pois, a César o que é de César, e a Deus o que é de Deus.' Eles se maravilham e vão embora." },
+    { "ref": "23–33", "titulo": "O Deus dos vivos", "texto": "Os saduceus contam o caso de uma mulher que se casou, sucessivamente, com sete irmãos: de quem será esposa na ressurreição? Jesus responde: vocês erram por não conhecer as Escrituras nem o poder de Deus. Na ressurreição não se casa, mas serão como os anjos. E cita Moisés: Deus disse 'Eu sou o Deus de Abraão, de Isaque e de Jacó', e Ele não é Deus de mortos, mas de vivos." },
+    { "ref": "34–40", "titulo": "O grande mandamento", "texto": "Um doutor da Lei pergunta qual é o grande mandamento. Jesus responde: 'Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma e de todo o teu entendimento.' E o segundo é semelhante: 'Amarás o teu próximo como a ti mesmo.' Desses dois dependem toda a Lei e os Profetas." },
+    { "ref": "41–46", "titulo": "De quem é filho o Cristo?", "texto": "Agora é Jesus quem pergunta: de quem é filho o Cristo? 'De Davi.' Então como Davi, inspirado, o chama de 'Senhor' no Salmo 110? Se Davi o chama Senhor, como é seu filho? Ninguém consegue responder, e daquele dia em diante ninguém ousa mais interrogá-lo." }
+  ],
+  "palavras": [
+    { "termo": "roupa de festa", "original": "endyma gamou", "lingua": "grego", "significado": "Alguns pensam que o anfitrião fornecia as roupas. A imagem fala de que o convite é gratuito para todos, mas exige ser recebido de verdade, com uma vida transformada." },
+    { "termo": "imagem", "original": "eikōn", "lingua": "grego", "significado": "A moeda tinha a imagem de César; o ser humano tem a imagem de Deus (Gn 1.27). Dê a moeda a César, mas dê a si mesmo a Deus." },
+    { "termo": "amarás", "original": "agapēseis", "lingua": "grego", "significado": "Um amor que é decisão e entrega, não apenas sentimento. O primeiro mandamento vem do Shemá (Dt 6.5), a oração que todo judeu recitava diariamente; o segundo, de Levítico 19.18." },
+    { "termo": "Senhor", "original": "Adōnāy / Kyrios", "lingua": "hebraico / grego", "significado": "No Salmo 110.1, 'Disse o SENHOR ao meu Senhor'. Davi chama o Messias de seu Senhor, indicando que Ele é mais que um descendente humano." }
+  ],
+  "cristo": "Jesus é o Filho do Rei, em cuja festa todos são convidados. É o mestre que confunde todas as armadilhas e o intérprete perfeito das Escrituras. E é o Messias que é, ao mesmo tempo, filho de Davi e Senhor de Davi: plenamente humano e divino.",
+  "conexoes": [
+    { "ref": "Isaías 25.6–9", "texto": "O banquete que Deus prepara para todos os povos." },
+    { "ref": "Romanos 13.1–7", "texto": "Paulo sobre as autoridades e os impostos." },
+    { "ref": "Êxodo 3.6", "texto": "Eu sou o Deus de Abraão, de Isaque e de Jacó." },
+    { "ref": "Deuteronômio 6.4–5", "texto": "O Shemá: amarás o Senhor teu Deus de todo o coração." },
+    { "ref": "Salmo 110.1", "texto": "Disse o Senhor ao meu Senhor: assenta-te à minha direita." }
+  ],
+  "reflexao": [
+    "Que 'negócios' podem estar fazendo você recusar o convite de Deus para a festa?",
+    "O que significa, na prática, dar a Deus 'o que é de Deus', se você carrega a imagem dele?",
+    "Qual dos dois grandes mandamentos é mais difícil para você viver hoje?"
+  ]
+}

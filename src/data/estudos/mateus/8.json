@@ -1,0 +1,32 @@
+{
+  "resumo": "Depois do Sermão do Monte, Mateus mostra o poder de Jesus em ação: Ele toca e cura um leproso, cura à distância o servo de um centurião romano, cura a sogra de Pedro e muitos outros. Avisa sobre o custo de segui-lo, acalma uma tempestade com uma palavra e liberta dois homens endemoninhados, mandando os demônios para uma manada de porcos. A cidade, porém, pede que Ele vá embora.",
+  "contexto": "A lepra (termo que incluía várias doenças de pele) tornava a pessoa impura: ela vivia isolada e devia gritar 'imundo!' para ninguém se aproximar. Tocar num leproso tornava a pessoa impura. Um centurião comandava cerca de cem soldados romanos, as tropas de ocupação. A região dos gadarenos, do outro lado do mar, era território gentio; por isso havia criação de porcos, animais impuros para os judeus.",
+  "cronologia": "Por volta de 28 d.C., no ministério na Galileia, com base em Cafarnaum e viagens pelo mar da Galileia. Mateus agrupa os milagres dos capítulos 8 e 9 por tema, nem sempre em ordem cronológica: são dez milagres que mostram a autoridade de Jesus sobre doença, natureza, demônios e morte.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Se quiseres, podes", "texto": "Um leproso se ajoelha: 'Senhor, se quiseres, podes tornar-me limpo.' Jesus estende a mão, toca nele e diz: 'Quero; sê limpo.' Em vez de Jesus ficar impuro, o leproso fica limpo. Jesus o manda ao sacerdote, como a Lei pedia, para ser reintegrado à comunidade." },
+    { "ref": "5–13", "titulo": "A fé do centurião", "texto": "Um oficial romano pede pela cura do seu servo. Jesus se oferece para ir, mas o centurião diz que não é digno de recebê-lo: basta uma palavra, como ele mesmo dá ordens a seus soldados. Jesus se admira: não encontrou fé tão grande em Israel. Muitos virão do oriente e do ocidente para o banquete do Reino. O servo é curado naquela hora." },
+    { "ref": "14–17", "titulo": "Levou as nossas doenças", "texto": "Na casa de Pedro, Jesus toca a mão da sogra dele, que estava com febre, e ela se levanta para servi-los. À tarde, trazem muitos endemoninhados e doentes, e Ele cura todos. Mateus cita Isaías 53.4: 'Ele tomou sobre si as nossas enfermidades.'" },
+    { "ref": "18–22", "titulo": "O preço de seguir", "texto": "Um escriba quer seguir Jesus para onde for; Jesus avisa: as raposas têm covis, mas o Filho do Homem não tem onde reclinar a cabeça. Outro quer primeiro 'sepultar o pai', provavelmente esperar até a morte do pai para depois seguir; Jesus diz: 'Segue-me, e deixa os mortos sepultar os seus mortos.' Segui-lo exige prioridade total." },
+    { "ref": "23–27", "titulo": "Até o vento e o mar lhe obedecem", "texto": "Uma tempestade violenta cobre o barco de ondas, e Jesus dorme. Os discípulos o acordam: 'Senhor, salva-nos, que perecemos!' Ele repreende a pouca fé deles, depois repreende o vento e o mar, e vem uma grande bonança. Eles perguntam: 'Que homem é este?'" },
+    { "ref": "28–34", "titulo": "Libertação entre os gadarenos", "texto": "Dois endemoninhados muito violentos saem dos sepulcros. Os demônios reconhecem Jesus como Filho de Deus e pedem para entrar numa manada de porcos. Jesus diz 'Ide', e os porcos se precipitam no mar. A cidade inteira sai ao encontro de Jesus, mas para pedir que Ele saia de sua região." }
+  ],
+  "palavras": [
+    { "termo": "limpo", "original": "katharizō", "lingua": "grego", "significado": "'Purificar'. Não é só curar a pele, mas restaurar a pessoa à vida religiosa e social. Jesus cura a doença e a exclusão." },
+    { "termo": "Filho do Homem", "original": "ho huios tou anthrōpou", "lingua": "grego", "significado": "O título que Jesus mais usa para si mesmo. Pode significar apenas 'ser humano', mas aponta para a figura gloriosa de Daniel 7.13–14, que recebe um reino eterno. Aqui, paradoxalmente, ligado a não ter onde morar." },
+    { "termo": "pouca fé", "original": "oligopistoi", "lingua": "grego", "significado": "Palavra que aparece quase só em Mateus, sempre dirigida aos discípulos. Não é falta total de fé, mas uma fé pequena diante da crise." },
+    { "termo": "bonança", "original": "galēnē megalē", "lingua": "grego", "significado": "'Grande calma'. Mateus contrasta a 'grande tempestade' (v. 24, literalmente 'grande abalo') com a 'grande calma' que Jesus traz com uma palavra." }
+  ],
+  "cristo": "Jesus tem autoridade sobre a doença, a natureza e os poderes espirituais. Faz o que só Deus faz: acalma o mar com uma palavra (Sl 107.29). Ao tocar no impuro sem se contaminar e levar nossas enfermidades, Ele antecipa a cruz, onde levaria também nossos pecados.",
+  "conexoes": [
+    { "ref": "Levítico 13.45–46; 14.1–32", "texto": "As leis sobre a lepra e a purificação." },
+    { "ref": "Isaías 53.4", "texto": "Ele tomou sobre si as nossas enfermidades." },
+    { "ref": "Salmo 107.23–30", "texto": "Deus acalma a tempestade e leva os navegantes ao porto." },
+    { "ref": "Jonas 1", "texto": "Outro profeta dormindo num barco durante a tempestade." },
+    { "ref": "Marcos 5.1–20", "texto": "A libertação do endemoninhado em Marcos." }
+  ],
+  "reflexao": [
+    "O leproso não duvidava do poder de Jesus, mas da sua vontade. Você já orou assim: 'se quiseres'?",
+    "Que tempestade você está atravessando? O que significa saber que Jesus está no barco?",
+    "Os gadarenos preferiram os porcos a Jesus. O que, às vezes, preferimos a Ele?"
+  ]
+}
