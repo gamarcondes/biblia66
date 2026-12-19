@@ -1,0 +1,122 @@
+---
+import Base from "../../layouts/Base.astro";
+import Icon from "../../components/Icon.astro";
+import { BOOKS, GROUPS, type Book } from "../../data/books";
+
+export function getStaticPaths() {
+  return BOOKS.map((b) => ({ params: { slug: b.slug }, props: { book: b } }));
+}
+const { book } = Astro.props as { book: Book };
+const group = GROUPS[book.group];
+const prev = BOOKS[book.index - 1];
+const next = BOOKS[book.index + 1];
+const related = BOOKS.filter((b) => b.group === book.group && b.slug !== book.slug);
+const description = `${book.name}: ${book.theme}. Autor, data, resumo, onde Cristo aparece, temas, versículo-chave e os ${book.chapters} ${book.chapters === 1 ? "capítulo" : "capítulos"} para ler.`;
+const jsonLd = [
+  {
+    "@context": "https://schema.org", "@type": "Article", headline: `${book.name} — resumo e estudo`, description,
+    inLanguage: "pt-BR", about: { "@type": "Book", name: book.name, isPartOf: { "@type": "Book", name: "Bíblia" } },
+    publisher: { "@type": "Organization", name: "Bíblia66" },
+  },
+  {
+    "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Início", item: "https://compreendabiblia.com/" },
+      { "@type": "ListItem", position: 2, name: "Livros", item: "https://compreendabiblia.com/#livros" },
+      { "@type": "ListItem", position: 3, name: book.name, item: `https://compreendabiblia.com/livro/${book.slug}` },
+    ],
+  },
+];
+---
+<Base title={`${book.name} (${book.abbr}) — resumo, tema e estudo`} description={description} ogType="article" jsonLd={jsonLd}>
+  <article class="container narrow page">
+    <nav class="crumbs" aria-label="Trilha"><a href="/">Início</a> / <a href="/#livros">Livros</a> / <span>{book.name}</span></nav>
+    <p class={`eyebrow ${book.testament === "AT" ? "badge-at" : "badge-nt"}`}>
+      {book.testament === "AT" ? "Antigo Testamento" : "Novo Testamento"} · <a href={`/?group=${book.group}#livros`}>{group.name}</a> · Livro {book.index + 1} de 66
+    </p>
+    <h1>{book.name} <span class="abbr">({book.abbr})</span></h1>
+    <p class="theme">{book.theme}</p>
+
+    <dl class="facts card">
+      <div><dt>Autor</dt><dd>{book.author}</dd></div>
+      <div><dt>Data</dt><dd>{book.date}</dd></div>
+      <div><dt>Capítulos</dt><dd>{book.chapters}</dd></div>
+      <div><dt>Versículos</dt><dd>{book.verses.toLocaleString("pt-BR")}</dd></div>
+    </dl>
+
+    <a class="btn btn-primary btn-lg read" href={`/biblia/${book.slug}/1`}><Icon name="book" /> Ler {book.name}{book.chapters > 1 ? " desde o capítulo 1" : ""}</a>
+
+    <section class="block">
+      <h2>Resumo</h2>
+      <p>{book.summary}</p>
+    </section>
+    <section class="block christ card">
+      <h2><Icon name="cross" /> Cristo em {book.name}</h2>
+      <p>{book.christ}</p>
+    </section>
+    <section class="block">
+      <h2>Versículo-chave</h2>
+      <blockquote>
+        <p>“{book.keyText}”</p>
+        <a href={`/biblia/${book.slug}/${book.key[0]}#v${book.key[1]}`}>{book.keyRef}</a>
+      </blockquote>
+    </section>
+    <section class="block">
+      <h2>Temas</h2>
+      <p class="tags">{book.themes.map((t) => <a class="chip" href={`/?theme=${encodeURIComponent(t)}#livros`}>{t}</a>)}</p>
+    </section>
+    <section class="block">
+      <h2>Capítulos</h2>
+      <ol class="chapters">
+        {Array.from({ length: book.chapters }, (_, i) => (
+          <li><a href={`/biblia/${book.slug}/${i + 1}`} data-ch={`${book.slug}/${i + 1}`} aria-label={`${book.name} capítulo ${i + 1}`}>{i + 1}</a></li>
+        ))}
+      </ol>
+    </section>
+    {related.length > 0 && (
+      <section class="block">
+        <h2>Outros livros de {group.name}</h2>
+        <p class="tags">{related.map((b) => <a class="chip" href={`/livro/${b.slug}`}>{b.name}</a>)}</p>
+      </section>
+    )}
+    <nav class="pager" aria-label="Livros vizinhos">
+      {prev ? <a class="btn" href={`/livro/${prev.slug}`} rel="prev"><Icon name="left" size={16} /> {prev.name}</a> : <span />}
+      {next ? <a class="btn" href={`/livro/${next.slug}`} rel="next">{next.name} <Icon name="right" size={16} /></a> : <span />}
+    </nav>
+  </article>
+</Base>
+<style>
+  .page { padding-top: 32px; padding-bottom: 72px; }
+  .eyebrow a { text-decoration: none; }
+  h1 { font-size: clamp(2.8rem, 8vw, 4.4rem); }
+  .abbr { color: var(--muted); font-size: .5em; font-weight: 500; }
+  .theme { font-size: 1.25rem; margin-top: 8px; color: var(--muted); }
+  .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; margin: 28px 0 22px; padding: 6px; }
+  @media (min-width: 640px) { .facts { grid-template-columns: repeat(4, 1fr); } }
+  .facts div { padding: 12px 14px; }
+  dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+  dd { margin: 2px 0 0; font-weight: 600; }
+  .read { width: 100%; }
+  @media (min-width: 640px) { .read { width: auto; } }
+  .block { margin-top: 40px; }
+  .block h2 { font-size: 1.9rem; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+  .block > p { font-size: 1.08rem; }
+  .christ { padding: 24px; background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 40%, var(--border)); }
+  .christ h2 :global(svg) { color: var(--accent-ink); }
+  blockquote { margin: 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--accent); }
+  blockquote p { font-family: var(--serif); font-size: 1.6rem; line-height: 1.35; font-style: italic; }
+  blockquote a { display: inline-block; margin-top: 8px; color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags a { text-decoration: none; font-size: .85rem; padding: 5px 12px; }
+  .tags a:hover { border-color: var(--accent); color: var(--fg); }
+  .chapters { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 8px; }
+  .chapters a { display: grid; place-items: center; height: 48px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); text-decoration: none; font-weight: 500; }
+  .chapters a:hover { border-color: var(--accent); }
+  .chapters a.read-done { background: var(--accent-soft); border-color: var(--accent); color: var(--primary); }
+  .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 56px; }
+</style>
+<script>
+  try {
+    const read: Record<string, number> = JSON.parse(localStorage.getItem("b66:read") ?? "{}");
+    document.querySelectorAll<HTMLAnchorElement>("[data-ch]").forEach((a) => { if (read[a.dataset.ch!]) a.classList.add("read-done"); });
+  } catch {}
+</script>

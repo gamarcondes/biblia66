@@ -1,0 +1,61 @@
+---
+import { BOOKS, GROUPS, TOTAL_CHAPTERS, TOTAL_VERSES, type GroupId } from "../data/books";
+const at = BOOKS.filter((b) => b.testament === "AT");
+const nt = BOOKS.filter((b) => b.testament === "NT");
+const stats = [
+  { n: "66", l: "livros" },
+  { n: TOTAL_CHAPTERS.toLocaleString("pt-BR"), l: "capítulos" },
+  { n: TOTAL_VERSES.toLocaleString("pt-BR"), l: "versículos" },
+  { n: "~40", l: "autores" },
+  { n: "~1.500", l: "anos de escrita" },
+  { n: "3", l: "idiomas originais" },
+];
+const groups = (Object.keys(GROUPS) as GroupId[]).map((id) => ({
+  id, ...GROUPS[id], count: BOOKS.filter((b) => b.group === id).length,
+  chapters: BOOKS.filter((b) => b.group === id).reduce((n, b) => n + b.chapters, 0),
+}));
+---
+<section id="visao-geral" class="section" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Visão geral</p>
+      <h2>Uma biblioteca, uma história</h2>
+      <p>Escrita em hebraico, aramaico e grego, ao longo de cerca de 1.500 anos, por pastores, reis, profetas, pescadores e um médico — e com uma mensagem só.</p>
+    </div>
+    <ul class="stats reveal">
+      {stats.map((s) => <li class="card"><strong>{s.n}</strong><span>{s.l}</span></li>)}
+    </ul>
+
+    <div class="testaments">
+      {[{ t: "AT", name: "Antigo Testamento", books: at, desc: "A criação, a aliança com Israel, a Lei, os reis e os profetas que apontam para o Messias." },
+        { t: "NT", name: "Novo Testamento", books: nt, desc: "A vida de Jesus, o nascimento da igreja, as cartas apostólicas e a esperança da nova criação." }].map((x) => (
+        <article class="card tcard reveal">
+          <p class={`eyebrow ${x.t === "AT" ? "badge-at" : "badge-nt"}`}>{x.t}</p>
+          <h3>{x.name}</h3>
+          <p class="muted">{x.desc}</p>
+          <p class="tnums"><strong>{x.books.length}</strong> livros · <strong>{x.books.reduce((n, b) => n + b.chapters, 0)}</strong> capítulos</p>
+          <ul class="glist">
+            {groups.filter((g) => g.testament === x.t).map((g) => (
+              <li><a href={`/?group=${g.id}#livros`}><span>{g.name}</span><span class="muted">{g.count} {g.count === 1 ? "livro" : "livros"}</span></a></li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .stats { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 768px) { .stats { grid-template-columns: repeat(6, 1fr); } }
+  .stats li { padding: 18px 12px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+  .stats strong { font-family: var(--serif); font-size: 2.1rem; line-height: 1; color: var(--primary); }
+  .stats span { font-size: .82rem; color: var(--muted); }
+  .testaments { display: grid; gap: 16px; }
+  @media (min-width: 860px) { .testaments { grid-template-columns: 1fr 1fr; } }
+  .tcard { padding: 26px; display: flex; flex-direction: column; gap: 10px; }
+  .tcard h3 { font-size: 2rem; }
+  .tnums { font-size: .92rem; }
+  .glist { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
+  .glist a { display: flex; justify-content: space-between; padding: 10px 14px; border-radius: 12px; background: var(--bg-soft); text-decoration: none; border: 1px solid transparent; }
+  .glist a:hover { border-color: var(--accent); }
+</style>

@@ -1,0 +1,31 @@
+---
+import Icon from "./Icon.astro";
+---
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="pill"><Icon name="sparkles" size={14} /> Bíblia66 interativa</p>
+    <h1>Síntese dos <em>66 livros</em> da Bíblia</h1>
+    <p class="lead">Uma visão clara, teológica e cristocêntrica de toda a Escritura — da criação à consumação, em uma única história de redenção.</p>
+    <div class="cta">
+      <a href="/#livros" class="btn btn-primary btn-lg"><Icon name="book" /> Ver os 66 livros</a>
+      <a href="/biblia" class="btn btn-lg">Ler a Bíblia</a>
+    </div>
+    <a href="#visao-geral" class="scroll-hint">Explorar <Icon name="arrowDown" size={16} /></a>
+  </div>
+</section>
+<style>
+  .hero { position: relative; overflow: hidden; background:
+    radial-gradient(60% 50% at 70% 10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%),
+    radial-gradient(50% 40% at 10% 60%, color-mix(in srgb, var(--primary) 12%, transparent), transparent 70%); }
+  .hero-inner { text-align: center; padding: 72px 20px 56px; display: flex; flex-direction: column; align-items: center; }
+  @media (min-width: 768px) { .hero-inner { padding: 120px 20px 80px; } }
+  .pill { display: inline-flex; gap: 8px; align-items: center; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--border); color: var(--muted); }
+  .pill :global(svg) { color: var(--accent-ink); }
+  h1 { margin-top: 24px; font-size: clamp(2.8rem, 9vw, 5.6rem); line-height: 1; max-width: 900px; }
+  h1 em { font-style: italic; color: var(--accent); }
+  .lead { margin-top: 22px; max-width: 620px; font-size: clamp(1.05rem, 2.4vw, 1.25rem); color: var(--muted); }
+  .cta { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; width: 100%; }
+  @media (max-width: 480px) { .cta .btn { width: 100%; } }
+  @media (max-width: 767px) { .scroll-hint { display: none !important; } }
+  .scroll-hint { margin-top: 48px; display: inline-flex; flex-direction: column; align-items: center; gap: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+</style>

@@ -1,0 +1,171 @@
+---
+import "../styles/global.css";
+import Icon from "../components/Icon.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+  ogType?: string;
+  jsonLd?: object | object[];
+}
+const SITE = "Bíblia66";
+const DEFAULT_TITLE = "Bíblia66 — Os 66 livros da Bíblia explicados, para ler e estudar";
+const DEFAULT_DESC =
+  "Leia a Bíblia inteira em português e entenda cada um dos 66 livros: autor, data, tema, onde Cristo aparece, linha do tempo, plano de leitura, quiz e busca.";
+
+const { title, description = DEFAULT_DESC, noindex = false, ogType = "website", jsonLd } = Astro.props;
+const fullTitle = title ? `${title} — ${SITE}` : DEFAULT_TITLE;
+const path = Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "/").replace(/(.)\/$/, "$1");
+const canonical = new URL(path, Astro.site).href;
+const ogImage = new URL("/og.png", Astro.site).href;
+const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+
+const nav = [
+  { href: "/#livros", label: "Livros" },
+  { href: "/biblia", label: "Ler a Bíblia" },
+  { href: "/#linha-do-tempo", label: "Linha do tempo" },
+  { href: "/plano", label: "Plano de leitura" },
+  { href: "/#quiz", label: "Quiz" },
+  { href: "/#comparar", label: "Comparar" },
+  { href: "/busca", label: "Busca" },
+];
+const bottom = [
+  { href: "/", label: "Início", icon: "home" },
+  { href: "/biblia", label: "Bíblia", icon: "book" },
+  { href: "/plano", label: "Plano", icon: "calendar" },
+  { href: "/busca", label: "Busca", icon: "search" },
+  { href: "/#quiz", label: "Quiz", icon: "quiz" },
+] as const;
+const current = (href: string) =>
+  href === "/" ? path === "/" : !href.includes("#") && (path === href || path.startsWith(href + "/"));
+---
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#fbf7f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15120f" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        d.classList.remove("no-js");
+        try {
+          var t = localStorage.getItem("b66:theme");
+          if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) d.classList.add("dark");
+          var s = localStorage.getItem("b66:reader-size");
+          if (s) d.style.setProperty("--reader-size", s + "rem");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topnav">
+      <div class="container">
+        <a href="/" class="logo" aria-label="Bíblia66, página inicial">Bíblia<span>66</span></a>
+        <nav class="navlinks" aria-label="Principal">
+          {nav.map((n) => <a href={n.href} aria-current={current(n.href) ? "page" : undefined}>{n.label}</a>)}
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Alternar tema claro/escuro">
+          <span class="theme-sun"><Icon name="sun" /></span><span class="theme-moon"><Icon name="moon" /></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/" class="logo">Bíblia<span>66</span></a>
+            <p style="margin-top:10px;max-width:340px">Uma visão clara e cristocêntrica dos 66 livros da Escritura, da criação à consumação.</p>
+          </div>
+          <div>
+            <h2 class="f-title">Explorar</h2>
+            <ul>
+              <li><a href="/#livros">Os 66 livros</a></li>
+              <li><a href="/biblia">Ler a Bíblia</a></li>
+              <li><a href="/#linha-do-tempo">Linha do tempo</a></li>
+              <li><a href="/#jornada">A grande história</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="f-title">Estudar</h2>
+            <ul>
+              <li><a href="/plano">Plano de leitura</a></li>
+              <li><a href="/busca">Busca na Bíblia</a></li>
+              <li><a href="/#quiz">Quiz</a></li>
+              <li><a href="/#comparar">Comparar livros</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="f-title">Sobre</h2>
+            <ul>
+              <li><a href="/sobre">Sobre e licenças</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-bottom">
+          Texto bíblico: <a href="/sobre#texto" style="text-decoration:underline">Bíblia Livre</a>, licença Creative Commons Atribuição (CC BY). © {new Date().getFullYear()} Bíblia66.
+        </p>
+      </div>
+    </footer>
+
+    <nav class="bottomnav" aria-label="Navegação rápida">
+      {bottom.map((n) => (
+        <a href={n.href} aria-current={current(n.href) ? "page" : undefined}>
+          <Icon name={n.icon} size={20} />
+          {n.label}
+        </a>
+      ))}
+    </nav>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <style>
+      .theme-moon { display: none; }
+      :global(.dark) .theme-sun { display: none; }
+      :global(.dark) .theme-moon { display: inline; }
+    </style>
+    <script>
+      const btn = document.getElementById("theme-toggle")!;
+      btn.addEventListener("click", () => {
+        const dark = document.documentElement.classList.toggle("dark");
+        try { localStorage.setItem("b66:theme", dark ? "dark" : "light"); } catch {}
+      });
+      // Animação de entrada ao rolar
+      const io = new IntersectionObserver(
+        (es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }),
+        { rootMargin: "0px 0px -8% 0px" }
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    </script>
+  </body>
+</html>

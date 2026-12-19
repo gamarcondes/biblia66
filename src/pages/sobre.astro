@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="Sobre o Bíblia66 e licenças" description="O que é o Bíblia66, de onde vem o texto bíblico (Bíblia Livre, CC BY) e como seus dados de leitura ficam só no seu aparelho.">
+  <article class="container narrow page prose">
+    <p class="eyebrow">Sobre</p>
+    <h1>Sobre o Bíblia66</h1>
+    <p>O Bíblia66 é um guia gratuito para entender a Bíblia como uma só história: os 66 livros, seu contexto, seus temas e como cada um aponta para Jesus Cristo. Você pode ler o texto completo, seguir um plano anual, pesquisar palavras e testar seus conhecimentos.</p>
+
+    <h2 id="texto">Texto bíblico</h2>
+    <p>O texto usado no site é a <strong>Bíblia Livre</strong> (BLIVRE), tradução em português de Diego Santos, Mário Sérgio e colaboradores, distribuída sob a licença <a href="https://creativecommons.org/licenses/by/3.0/br/" rel="license noopener" target="_blank">Creative Commons Atribuição 3.0 Brasil</a>. A versão digital foi obtida do projeto aberto <a href="https://github.com/scrollmapper/bible_databases" rel="noopener" target="_blank">bible_databases</a>. Nenhuma alteração foi feita no conteúdo dos versículos, apenas na formatação.</p>
+
+    <h2>Resumos e estudos</h2>
+    <p>Os resumos, temas, datas e notas "Cristo no livro" foram escritos para este site. Datas e autorias seguem a posição tradicional e são aproximadas; quando há debate, isso é indicado.</p>
+
+    <h2>Privacidade</h2>
+    <p>Não há cadastro. Capítulos lidos, grifos, tamanho da letra, tema e recorde do quiz ficam guardados apenas no seu navegador (armazenamento local) e não são enviados a nenhum servidor. Limpar os dados do navegador apaga esse progresso.</p>
+  </article>
+</Base>
+<style>
+  .page { padding-top: 40px; padding-bottom: 72px; }
+  h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); margin-bottom: 18px; }
+  .prose h2 { font-size: 1.9rem; margin: 36px 0 10px; }
+  .prose p { font-size: 1.06rem; margin-bottom: 12px; }
+  .prose a { color: var(--accent-ink); }
+</style>

@@ -1,0 +1,199 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Icon from "../../../components/Icon.astro";
+import { BOOKS, chapterText, type Book } from "../../../data/books";
+
+export function getStaticPaths() {
+  return BOOKS.flatMap((b) =>
+    Array.from({ length: b.chapters }, (_, i) => ({ params: { livro: b.slug, cap: String(i + 1) }, props: { book: b, ch: i + 1 } }))
+  );
+}
+const { book, ch } = Astro.props as { book: Book; ch: number };
+const verses = chapterText(book, ch);
+const prevBook = BOOKS[book.index - 1];
+const nextBook = BOOKS[book.index + 1];
+const prev = ch > 1 ? { href: `/biblia/${book.slug}/${ch - 1}`, label: `${book.name} ${ch - 1}` }
+  : prevBook ? { href: `/biblia/${prevBook.slug}/${prevBook.chapters}`, label: `${prevBook.name} ${prevBook.chapters}` } : null;
+const next = ch < book.chapters ? { href: `/biblia/${book.slug}/${ch + 1}`, label: `${book.name} ${ch + 1}` }
+  : nextBook ? { href: `/biblia/${nextBook.slug}/1`, label: `${nextBook.name} 1` } : null;
+const title = book.chapters === 1 ? book.name : `${book.name} ${ch}`;
+const first = verses[0];
+const description = `Leia ${title} na Bíblia Livre: ${first.length > 120 ? first.slice(0, 117).trimEnd() + "…" : first}`;
+const jsonLd = {
+  "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Bíblia", item: "https://compreendabiblia.com/biblia" },
+    { "@type": "ListItem", position: 2, name: book.name, item: `https://compreendabiblia.com/livro/${book.slug}` },
+    { "@type": "ListItem", position: 3, name: `Capítulo ${ch}`, item: `https://compreendabiblia.com/biblia/${book.slug}/${ch}` },
+  ],
+};
+const key = `${book.slug}/${ch}`;
+---
+<Base title={`Ler ${title} online`} description={description} ogType="article" jsonLd={jsonLd}>
+  <div class="reader-bar">
+    <div class="container narrow bar-inner">
+      <label class="sr-only" for="ch-select">Ir para capítulo</label>
+      <select id="ch-select" class="select ch-select">
+        {Array.from({ length: book.chapters }, (_, i) => <option value={i + 1} selected={i + 1 === ch}>{book.name} {i + 1}</option>)}
+      </select>
+      <div class="tools">
+        <button class="icon-btn" id="font-dec" type="button" aria-label="Diminuir letra"><span class="a-sm">A</span></button>
+        <button class="icon-btn" id="font-inc" type="button" aria-label="Aumentar letra"><span class="a-lg">A</span></button>
+      </div>
+    </div>
+  </div>
+
+  <article class="container narrow reader" data-key={key}>
+    <nav class="crumbs" aria-label="Trilha"><a href="/biblia">Bíblia</a> / <a href={`/livro/${book.slug}`}>{book.name}</a> / <span>Capítulo {ch}</span></nav>
+    <header>
+      <h1>{book.name} <span>{ch}</span></h1>
+      <p class="muted sub">{book.theme} · <a href={`/livro/${book.slug}`}>Sobre o livro</a></p>
+    </header>
+    <div class="text" id="text">
+      {verses.map((v, i) => (
+        <p class="v" id={`v${i + 1}`} data-v={i + 1} tabindex="0"><sup>{i + 1}</sup>{v}</p>
+      ))}
+    </div>
+
+    <div class="done">
+      <button class="btn btn-lg" id="mark-read" type="button" aria-pressed="false"><Icon name="check" /> <span>Marcar como lido</span></button>
+    </div>
+
+    <nav class="pager" aria-label="Capítulos vizinhos">
+      {prev ? <a class="btn" href={prev.href} rel="prev" id="prev-link"><Icon name="left" size={16} /> {prev.label}</a> : <span />}
+      {next ? <a class="btn btn-primary" href={next.href} rel="next" id="next-link">{next.label} <Icon name="right" size={16} /></a> : <span />}
+    </nav>
+    <p class="credit muted">Texto: Bíblia Livre (CC BY). <a href="/sobre#texto">Saiba mais</a>.</p>
+  </article>
+
+  <div class="vbar card" id="vbar" hidden role="toolbar" aria-label="Ações do versículo">
+    <span id="vbar-ref" class="vref"></span>
+    <button class="btn btn-sm" id="vb-hl" type="button"><Icon name="highlighter" size={16} /> Grifar</button>
+    <button class="btn btn-sm" id="vb-copy" type="button"><Icon name="copy" size={16} /> Copiar</button>
+    <button class="btn btn-sm" id="vb-share" type="button"><Icon name="share" size={16} /> Enviar</button>
+  </div>
+</Base>
+
+<style>
+  .reader-bar { position: sticky; top: 60px; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--border); }
+  .bar-inner { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding-top: 8px; padding-bottom: 8px; }
+  .ch-select { width: auto; max-width: 60%; padding: 8px 12px; }
+  .tools { display: flex; gap: 2px; }
+  .a-sm { font-family: var(--serif); font-size: 1rem; font-weight: 600; }
+  .a-lg { font-family: var(--serif); font-size: 1.45rem; font-weight: 600; }
+  .reader { padding-top: 28px; padding-bottom: 72px; }
+  h1 { font-size: clamp(2.6rem, 8vw, 4rem); }
+  h1 span { color: var(--accent); }
+  .sub { margin-top: 6px; }
+  .sub a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+  .text { margin-top: 32px; font-family: var(--serif); font-size: calc(var(--reader-size) * 1.12); line-height: 1.75; }
+  .v { margin: 0 0 .5em; padding: 2px 6px; margin-inline: -6px; border-radius: 6px; cursor: pointer; transition: background .15s; scroll-margin-top: 140px; }
+  .v:hover { background: var(--bg-soft); }
+  .v.sel { background: var(--accent-soft); }
+  .v.hl { background: var(--hl); }
+  .v:target { animation: flash 2s ease; }
+  @keyframes flash { 0%, 40% { background: var(--accent-soft); } 100% { background: transparent; } }
+  sup { font-family: var(--sans); font-size: .58em; font-weight: 600; color: var(--accent-ink); margin-right: 6px; vertical-align: .55em; }
+  .done { display: flex; justify-content: center; margin-top: 40px; }
+  .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+  .credit { margin-top: 36px; font-size: .8rem; text-align: center; }
+  .vbar { position: fixed; left: 50%; transform: translateX(-50%); bottom: 88px; z-index: 50; display: flex; gap: 6px; align-items: center; padding: 8px; border-radius: 999px; flex-wrap: nowrap; max-width: calc(100vw - 24px); overflow-x: auto; }
+  .vref { font-weight: 600; font-size: .85rem; padding: 0 8px; white-space: nowrap; }
+  @media (min-width: 1024px) { .vbar { bottom: 28px; } }
+</style>
+
+<script>
+  import { toast, store } from "../../../lib/toast";
+
+  const article = document.querySelector<HTMLElement>(".reader")!;
+  const key = article.dataset.key!;
+  const [slug] = key.split("/");
+  const bookName = document.querySelector(".crumbs a:nth-of-type(2)")!.textContent!;
+  const ch = key.split("/")[1];
+
+  // Navegação de capítulo
+  const sel = document.getElementById("ch-select") as HTMLSelectElement;
+  sel.addEventListener("change", () => (location.href = `/biblia/${slug}/${sel.value}`));
+  document.addEventListener("keydown", (e) => {
+    if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === "ArrowLeft") (document.getElementById("prev-link") as HTMLAnchorElement | null)?.click();
+    if (e.key === "ArrowRight") (document.getElementById("next-link") as HTMLAnchorElement | null)?.click();
+  });
+
+  // Tamanho da letra
+  const root = document.documentElement;
+  const getSize = () => parseFloat(getComputedStyle(root).getPropertyValue("--reader-size")) || 1.2;
+  const setSize = (s: number) => {
+    s = Math.min(1.8, Math.max(0.9, Math.round(s * 10) / 10));
+    root.style.setProperty("--reader-size", s + "rem");
+    try { localStorage.setItem("b66:reader-size", String(s)); } catch {}
+  };
+  document.getElementById("font-inc")!.addEventListener("click", () => setSize(getSize() + 0.1));
+  document.getElementById("font-dec")!.addEventListener("click", () => setSize(getSize() - 0.1));
+
+  // Lido
+  const markBtn = document.getElementById("mark-read")!;
+  const read = store.get<Record<string, number>>("b66:read", {});
+  const paintRead = () => {
+    const on = !!read[key];
+    markBtn.setAttribute("aria-pressed", String(on));
+    markBtn.querySelector("span")!.textContent = on ? "Capítulo lido" : "Marcar como lido";
+  };
+  markBtn.addEventListener("click", () => {
+    if (read[key]) delete read[key]; else { read[key] = Date.now(); toast("Capítulo marcado como lido"); }
+    store.set("b66:read", read);
+    paintRead();
+  });
+  paintRead();
+  try { localStorage.setItem("b66:last", JSON.stringify({ key, label: `${bookName} ${ch}`, at: Date.now() })); } catch {}
+
+  // Grifos e ações por versículo
+  const hl = store.get<Record<string, number[]>>("b66:hl", {});
+  const mine = new Set(hl[key] ?? []);
+  const verses = [...document.querySelectorAll<HTMLElement>(".v")];
+  verses.forEach((v) => { if (mine.has(+v.dataset.v!)) v.classList.add("hl"); });
+
+  const bar = document.getElementById("vbar")!;
+  const hlBtn = document.getElementById("vb-hl")!;
+  let current: HTMLElement | null = null;
+  const verseText = (v: HTMLElement) => v.textContent!.replace(/^\d+/, "").trim();
+  const ref = (v: HTMLElement) => `${bookName} ${ch}:${v.dataset.v}`;
+
+  function select(v: HTMLElement | null) {
+    current?.classList.remove("sel");
+    current = v === current ? null : v;
+    if (!current) { bar.hidden = true; return; }
+    current.classList.add("sel");
+    document.getElementById("vbar-ref")!.textContent = ref(current);
+    hlBtn.lastChild!.textContent = current.classList.contains("hl") ? " Tirar grifo" : " Grifar";
+    bar.hidden = false;
+  }
+  verses.forEach((v) => {
+    v.addEventListener("click", () => select(v));
+    v.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(v); } });
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") select(null); });
+
+  hlBtn.addEventListener("click", () => {
+    if (!current) return;
+    const n = +current.dataset.v!;
+    if (current.classList.toggle("hl")) mine.add(n); else mine.delete(n);
+    if (mine.size) hl[key] = [...mine].sort((a, b) => a - b); else delete hl[key];
+    store.set("b66:hl", hl);
+    select(null);
+  });
+  document.getElementById("vb-copy")!.addEventListener("click", async () => {
+    if (!current) return;
+    try { await navigator.clipboard.writeText(`“${verseText(current)}” — ${ref(current)} (Bíblia Livre)`); toast("Versículo copiado"); }
+    catch { toast("Não foi possível copiar"); }
+  });
+  document.getElementById("vb-share")!.addEventListener("click", async () => {
+    if (!current) return;
+    const url = `${location.origin}${location.pathname}#v${current.dataset.v}`;
+    const text = `“${verseText(current)}” — ${ref(current)}`;
+    if (navigator.share) {
+      try { await navigator.share({ title: ref(current), text, url }); } catch (e) { if ((e as DOMException).name !== "AbortError") toast("Não foi possível enviar"); }
+    } else {
+      try { await navigator.clipboard.writeText(`${text}\n${url}`); toast("Link do versículo copiado"); } catch { toast("Não foi possível copiar"); }
+    }
+  });
+</script>

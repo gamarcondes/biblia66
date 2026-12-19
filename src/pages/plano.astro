@@ -1,0 +1,133 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import { buildPlan } from "../data/plan";
+const plan = buildPlan();
+const MONTH = 30.42;
+const months = Array.from({ length: 12 }, (_, m) => plan.filter((d) => Math.min(11, Math.floor((d.day - 1) / MONTH)) === m));
+const data = plan.map((d) => d.items.map((i) => `${i.slug}/${i.ch}`));
+---
+<Base title="Plano de leitura da Bíblia em 1 ano" description="Leia a Bíblia inteira em 365 dias, cerca de 3 capítulos por dia, de Gênesis a Apocalipse. Marque o que leu; o progresso fica salvo no seu aparelho, sem cadastro.">
+  <div class="container narrow page">
+    <div class="section-head" style="margin-bottom:28px">
+      <p class="eyebrow">Plano de leitura</p>
+      <h1>A Bíblia inteira em um ano</h1>
+      <p>De Gênesis a Apocalipse em 365 leituras, equilibradas pelo tamanho dos capítulos (cerca de 15 minutos por dia).</p>
+    </div>
+
+    <div class="card today" id="today">
+      <div class="t-head">
+        <div>
+          <p class="eyebrow" id="t-day">Dia 1</p>
+          <h2 id="t-label">{plan[0].label}</h2>
+        </div>
+        <a class="btn btn-primary" id="t-go" href={`/biblia/${plan[0].items[0].slug}/${plan[0].items[0].ch}`}><Icon name="book" /> Ler agora</a>
+      </div>
+      <div class="progress" aria-hidden="true"><span id="t-bar" style="width:0%"></span></div>
+      <p class="muted small" id="t-stats">Nenhuma leitura concluída ainda.</p>
+      <div class="t-actions">
+        <button class="btn btn-sm" id="t-done" type="button"><Icon name="check" size={16} /> Concluir leitura de hoje</button>
+        <button class="btn btn-sm" id="t-reset" type="button"><Icon name="refresh" size={16} /> Recomeçar plano</button>
+      </div>
+    </div>
+
+    <div class="months">
+      {months.map((days, m) => (
+        <details class="month" open={m === 0}>
+          <summary>Mês {m + 1} <span class="muted">· dias {days[0].day}–{days[days.length - 1].day}</span><span class="mprog muted" data-m={m}></span></summary>
+          <ol class="days">
+            {days.map((d) => (
+              <li data-day={d.day}>
+                <label>
+                  <input type="checkbox" data-day={d.day} />
+                  <span class="dn">Dia {d.day}</span>
+                  <a href={`/biblia/${d.items[0].slug}/${d.items[0].ch}`}>{d.label}</a>
+                </label>
+              </li>
+            ))}
+          </ol>
+        </details>
+      ))}
+    </div>
+  </div>
+</Base>
+<script type="application/json" id="plan-data" set:html={JSON.stringify(data)} />
+<style>
+  .page { padding-top: 40px; padding-bottom: 72px; }
+  h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); }
+  .today { padding: 24px; display: grid; gap: 14px; margin-bottom: 28px; background: linear-gradient(135deg, var(--card), var(--accent-soft)); }
+  .t-head { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center; }
+  .t-head h2 { font-size: 1.9rem; }
+  .small { font-size: .88rem; }
+  .t-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .month { background: var(--card); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 10px; }
+  .month summary { padding: 14px 18px; cursor: pointer; font-weight: 600; display: flex; gap: 6px; flex-wrap: wrap; }
+  .mprog { margin-left: auto; font-weight: 500; }
+  .days { list-style: none; margin: 0; padding: 0 10px 10px; }
+  .days label { display: grid; grid-template-columns: 22px 62px 1fr; gap: 10px; align-items: center; padding: 9px 8px; border-radius: 10px; cursor: pointer; }
+  .days label:hover { background: var(--bg-soft); }
+  .days li.is-today label { background: var(--accent-soft); }
+  .days input { width: 18px; height: 18px; accent-color: var(--primary); }
+  .dn { font-size: .82rem; color: var(--muted); }
+  .days a { text-decoration: none; }
+  .days li.done a { color: var(--muted); text-decoration: line-through; }
+</style>
+<script>
+  import { store, toast } from "../lib/toast";
+  const plan: string[][] = JSON.parse(document.getElementById("plan-data")!.textContent!);
+  const read = store.get<Record<string, number>>("b66:read", {});
+  const labels = [...document.querySelectorAll<HTMLAnchorElement>(".days a")].map((a) => a.textContent!);
+  const boxes = [...document.querySelectorAll<HTMLInputElement>(".days input")];
+
+  const isDone = (d: number) => plan[d - 1].every((k) => read[k]);
+  const nextDay = () => { for (let d = 1; d <= plan.length; d++) if (!isDone(d)) return d; return 0; };
+
+  function paint() {
+    let done = 0;
+    boxes.forEach((b) => {
+      const d = +b.dataset.day!, ok = isDone(d);
+      b.checked = ok; if (ok) done++;
+      b.closest("li")!.classList.toggle("done", ok);
+    });
+    document.querySelectorAll<HTMLElement>(".mprog").forEach((el) => {
+      const li = [...el.closest("details")!.querySelectorAll("li")];
+      const n = li.filter((x) => x.classList.contains("done")).length;
+      el.textContent = n ? `${n}/${li.length}` : "";
+    });
+    const today = nextDay();
+    document.querySelectorAll(".is-today").forEach((x) => x.classList.remove("is-today"));
+    const pct = Math.round((done / plan.length) * 100);
+    (document.getElementById("t-bar") as HTMLElement).style.width = pct + "%";
+    const chapters = Object.keys(read).length;
+    document.getElementById("t-stats")!.textContent = done
+      ? `${done} de ${plan.length} dias concluídos (${pct}%) · ${chapters} capítulos lidos no total`
+      : chapters ? `${chapters} capítulos já lidos fora do plano.` : "Nenhuma leitura concluída ainda.";
+    if (!today) {
+      document.getElementById("t-day")!.textContent = "Plano concluído";
+      document.getElementById("t-label")!.textContent = "Parabéns! Você leu a Bíblia inteira.";
+      (document.getElementById("t-go") as HTMLElement).hidden = true;
+      (document.getElementById("t-done") as HTMLElement).hidden = true;
+      return;
+    }
+    document.querySelector(`li[data-day="${today}"]`)?.classList.add("is-today");
+    document.getElementById("t-day")!.textContent = `Dia ${today} de ${plan.length}`;
+    document.getElementById("t-label")!.textContent = labels[today - 1];
+    const first = plan[today - 1].find((k) => !read[k]) ?? plan[today - 1][0];
+    (document.getElementById("t-go") as HTMLAnchorElement).href = `/biblia/${first}`;
+  }
+
+  function setDay(d: number, on: boolean) {
+    plan[d - 1].forEach((k) => { if (on) read[k] ||= Date.now(); else delete read[k]; });
+    store.set("b66:read", read);
+    paint();
+  }
+  boxes.forEach((b) => b.addEventListener("change", () => setDay(+b.dataset.day!, b.checked)));
+  document.getElementById("t-done")!.addEventListener("click", () => { const d = nextDay(); if (d) { setDay(d, true); toast(`Dia ${d} concluído!`); } });
+  document.getElementById("t-reset")!.addEventListener("click", () => {
+    if (!confirm("Apagar todo o progresso de leitura deste aparelho?")) return;
+    for (const k of Object.keys(read)) delete read[k];
+    store.set("b66:read", read);
+    paint();
+  });
+  paint();
+</script>

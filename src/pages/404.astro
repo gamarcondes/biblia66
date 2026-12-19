@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="Página não encontrada" noindex description="A página que você procura não existe.">
+  <div class="container narrow page">
+    <p class="eyebrow">Erro 404</p>
+    <h1>Esta página não existe</h1>
+    <p class="muted">“Buscai, e achareis” — mas não aqui. Talvez o endereço esteja errado ou a página tenha mudado.</p>
+    <div class="cta"><a class="btn btn-primary" href="/">Ir para o início</a><a class="btn" href="/biblia">Ler a Bíblia</a><a class="btn" href="/busca">Buscar</a></div>
+  </div>
+</Base>
+<style>
+  .page { padding: 96px 20px; text-align: center; }
+  h1 { font-size: clamp(2.4rem, 7vw, 3.6rem); margin-bottom: 12px; }
+  .cta { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+</style>

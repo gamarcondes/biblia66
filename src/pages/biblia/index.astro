@@ -1,0 +1,75 @@
+---
+import Base from "../../layouts/Base.astro";
+import { BOOKS, GROUPS, type GroupId } from "../../data/books";
+const groups = Object.keys(GROUPS) as GroupId[];
+---
+<Base title="Ler a Bíblia online — todos os livros e capítulos" description="Leia a Bíblia completa online em português (Bíblia Livre): escolha o livro e o capítulo, grife versículos e acompanhe seu progresso.">
+  <div class="container page">
+    <div class="section-head" style="margin-bottom:28px">
+      <p class="eyebrow">Ler a Bíblia</p>
+      <h1>Escolha um livro</h1>
+      <p>Toque no livro para ver os capítulos. Seu progresso fica salvo neste aparelho.</p>
+    </div>
+    <div class="card last" id="last" hidden>
+      <span class="muted">Continuar de onde parou:</span> <a id="last-link" class="btn btn-primary btn-sm" href="#"></a>
+    </div>
+    {["AT", "NT"].map((t) => (
+      <section class="testament">
+        <h2>{t === "AT" ? "Antigo Testamento" : "Novo Testamento"}</h2>
+        {groups.filter((g) => GROUPS[g].testament === t).map((g) => (
+          <div class="grp">
+            <h3>{GROUPS[g].name}</h3>
+            <div class="blist">
+              {BOOKS.filter((b) => b.group === g).map((b) => (
+                <details class="bk" data-slug={b.slug} data-n={b.chapters}>
+                  <summary><span>{b.name}</span><span class="prog muted">{b.chapters} cap.</span></summary>
+                  <ol class="chs">
+                    {Array.from({ length: b.chapters }, (_, i) => <li><a href={`/biblia/${b.slug}/${i + 1}`} data-ch={`${b.slug}/${i + 1}`}>{i + 1}</a></li>)}
+                  </ol>
+                  <a class="about" href={`/livro/${b.slug}`}>Sobre {b.name} →</a>
+                </details>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .page { padding-top: 40px; padding-bottom: 72px; }
+  h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); }
+  .last { padding: 14px 18px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; max-width: 560px; margin: 0 auto 32px; }
+  .testament { margin-top: 36px; }
+  .testament > h2 { font-size: 2.2rem; margin-bottom: 8px; }
+  .grp h3 { font-family: var(--sans); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-ink); margin: 24px 0 10px; }
+  .blist { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); align-items: start; }
+  .bk { background: var(--card); border: 1px solid var(--border); border-radius: 14px; }
+  .bk[open] { grid-column: 1 / -1; }
+  .bk summary { padding: 13px 16px; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; font-weight: 500; list-style: none; }
+  .bk summary::-webkit-details-marker { display: none; }
+  .bk.complete summary { color: var(--primary); }
+  .chs { list-style: none; margin: 0; padding: 0 16px 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 6px; }
+  .chs a { display: grid; place-items: center; height: 44px; border-radius: 10px; border: 1px solid var(--border); text-decoration: none; }
+  .chs a:hover { border-color: var(--accent); }
+  .chs a.read-done { background: var(--accent-soft); border-color: var(--accent); color: var(--primary); }
+  .about { display: inline-block; padding: 4px 16px 14px; color: var(--accent-ink); text-decoration: none; font-size: .9rem; }
+</style>
+<script>
+  try {
+    const read: Record<string, number> = JSON.parse(localStorage.getItem("b66:read") ?? "{}");
+    document.querySelectorAll<HTMLAnchorElement>("[data-ch]").forEach((a) => { if (read[a.dataset.ch!]) a.classList.add("read-done"); });
+    document.querySelectorAll<HTMLElement>(".bk").forEach((d) => {
+      const n = +d.dataset.n!, slug = d.dataset.slug!;
+      let r = 0; for (let i = 1; i <= n; i++) if (read[`${slug}/${i}`]) r++;
+      if (r) d.querySelector(".prog")!.textContent = `${r}/${n} lidos`;
+      if (r === n) d.classList.add("complete");
+    });
+    const last = JSON.parse(localStorage.getItem("b66:last") ?? "null");
+    if (last?.key) {
+      const a = document.getElementById("last-link") as HTMLAnchorElement;
+      a.href = `/biblia/${last.key}`; a.textContent = last.label;
+      document.getElementById("last")!.hidden = false;
+    }
+  } catch {}
+</script>

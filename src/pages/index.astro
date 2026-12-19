@@ -1,0 +1,52 @@
+---
+import Base from "../layouts/Base.astro";
+import Hero from "../components/Hero.astro";
+import Overview from "../components/Overview.astro";
+import Library from "../components/Library.astro";
+import Timeline from "../components/Timeline.astro";
+import Story from "../components/Story.astro";
+import Quiz from "../components/Quiz.astro";
+import Comparator from "../components/Comparator.astro";
+import Icon from "../components/Icon.astro";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Bíblia66",
+    url: "https://compreendabiblia.com",
+    inLanguage: "pt-BR",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: "https://compreendabiblia.com/busca?q={search_term_string}",
+      "query-input": "required name=search_term_string",
+    },
+  },
+  { "@context": "https://schema.org", "@type": "EducationalOrganization", name: "Bíblia66", url: "https://compreendabiblia.com" },
+];
+---
+<Base jsonLd={jsonLd}>
+  <Hero />
+  <Overview />
+  <Library />
+  <Timeline />
+  <Story />
+  <section class="section">
+    <div class="container narrow">
+      <div class="card plan-cta reveal">
+        <div>
+          <p class="eyebrow">Plano de leitura</p>
+          <h2>Leia a Bíblia inteira em um ano</h2>
+          <p class="muted">Cerca de 3 capítulos por dia, com o progresso salvo no seu aparelho. Sem cadastro.</p>
+        </div>
+        <a href="/plano" class="btn btn-primary btn-lg"><Icon name="calendar" /> Começar o plano</a>
+      </div>
+    </div>
+  </section>
+  <Quiz />
+  <Comparator />
+</Base>
+<style>
+  .plan-cta { padding: 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; background: linear-gradient(135deg, var(--card), var(--accent-soft)); }
+  .plan-cta h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: 8px; }
+</style>

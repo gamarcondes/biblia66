@@ -1,0 +1,31 @@
+---
+import { STORY } from "../data/history";
+---
+<section id="jornada" class="section" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">A grande história</p>
+      <h2>Da criação à consumação, em nove atos</h2>
+      <p>Os 66 livros contam uma só narrativa: Deus redimindo um povo para si por meio de Jesus Cristo.</p>
+    </div>
+    <ol class="story">
+      {STORY.map((s) => (
+        <li class="card reveal">
+          <span class="n">{s.n}</span>
+          <div>
+            <h3>{s.title}</h3>
+            <p class="ref">{s.ref}</p>
+            <p class="muted">{s.text}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+<style>
+  .story { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .story li { padding: 22px; display: flex; gap: 16px; }
+  .n { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--primary); font-family: var(--serif); font-size: 1.5rem; font-weight: 600; }
+  .story h3 { font-size: 1.6rem; }
+  .ref { font-size: .8rem; color: var(--accent-ink); font-weight: 600; margin: 2px 0 6px; }
+</style>

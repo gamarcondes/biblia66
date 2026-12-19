@@ -1,0 +1,39 @@
+---
+import { TIMELINE } from "../data/history";
+import { bySlug } from "../data/books";
+---
+<section id="linha-do-tempo" class="section">
+  <div class="container narrow">
+    <div class="section-head reveal">
+      <p class="eyebrow">Linha do tempo</p>
+      <h2>Onde cada livro se encaixa na história</h2>
+      <p>Datas aproximadas, seguindo a cronologia tradicional. Toque num livro para abri-lo.</p>
+    </div>
+    <ol class="tl">
+      {TIMELINE.map((e) => (
+        <li class={`reveal ${e.t}`}>
+          <p class="when">{e.when}</p>
+          <h3>{e.title}</h3>
+          <p class="muted">{e.text}</p>
+          {e.books.length > 0 && (
+            <p class="tl-books">
+              {e.books.map((s) => { const b = bySlug(s)!; return <a class="chip" href={`/livro/${s}`}>{b.name}</a>; })}
+            </p>
+          )}
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+<style>
+  .tl { list-style: none; margin: 0; padding: 0 0 0 28px; position: relative; }
+  .tl::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--at), var(--accent) 65%, var(--nt)); border-radius: 2px; }
+  .tl li { position: relative; padding: 0 0 34px; }
+  .tl li::before { content: ""; position: absolute; left: -27px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--at); }
+  .tl li.NT::before { border-color: var(--nt); }
+  .when { font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--accent-ink); }
+  .tl h3 { font-size: 1.7rem; margin: 2px 0 6px; }
+  .tl-books { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tl-books a { text-decoration: none; }
+  .tl-books a:hover { border-color: var(--accent); color: var(--fg); }
+</style>

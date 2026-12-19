@@ -1,0 +1,123 @@
+---
+import { BOOKS, GROUPS } from "../data/books";
+import Icon from "./Icon.astro";
+const data = BOOKS.map((b) => ({ n: b.name, t: b.theme, g: GROUPS[b.group].name, c: b.chapters, k: b.keyText, kr: b.keyRef }));
+---
+<section id="quiz" class="section">
+  <div class="container narrow">
+    <div class="section-head reveal">
+      <p class="eyebrow">Quiz</p>
+      <h2>Quanto você conhece os 66 livros?</h2>
+      <p>Dez perguntas sorteadas a cada rodada: versículos, temas, grupos e capítulos.</p>
+    </div>
+    <div class="card quiz" id="quiz-box">
+      <div class="q-head">
+        <span class="muted" id="q-step">Pergunta 1 de 10</span>
+        <span class="muted">Acertos: <strong id="q-score">0</strong></span>
+      </div>
+      <div class="progress"><span id="q-bar" style="width:0%"></span></div>
+      <p class="q-text" id="q-text">Carregando…</p>
+      <div class="q-opts" id="q-opts"></div>
+      <p class="q-fb" id="q-fb" aria-live="polite"></p>
+      <div class="q-foot">
+        <button class="btn btn-primary" id="q-next" type="button" hidden>Próxima <Icon name="right" size={16} /></button>
+      </div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="quiz-data" set:html={JSON.stringify(data)} />
+<style>
+  .quiz { padding: 24px; display: grid; gap: 16px; }
+  @media (min-width: 640px) { .quiz { padding: 32px; } }
+  .q-head { display: flex; justify-content: space-between; font-size: .88rem; }
+  .q-text { font-family: var(--serif); font-size: clamp(1.4rem, 3.6vw, 1.85rem); font-weight: 600; line-height: 1.25; }
+  .q-text :global(blockquote) { margin: 10px 0 0; font-style: italic; font-weight: 500; font-size: .9em; color: var(--muted); }
+  .q-opts { display: grid; gap: 10px; }
+  @media (min-width: 640px) { .q-opts { grid-template-columns: 1fr 1fr; } }
+  .q-opts :global(button) { text-align: left; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--border); background: var(--bg); cursor: pointer; font-size: 1rem; transition: border-color .15s, background .15s; }
+  .q-opts :global(button:hover:not(:disabled)) { border-color: var(--accent); }
+  .q-opts :global(button.ok) { background: #e3f4e6; border-color: #3c8d50; color: #1d4d29; }
+  .q-opts :global(button.bad) { background: #fbe4e1; border-color: #c2483a; color: #6d1d14; }
+  :global(.dark) .q-opts :global(button.ok) { background: #173523; color: #b9e8c4; }
+  :global(.dark) .q-opts :global(button.bad) { background: #3d1915; color: #f3c2bb; }
+  .q-fb { min-height: 1.5em; font-size: .95rem; }
+  .q-foot { display: flex; justify-content: flex-end; gap: 10px; }
+</style>
+<script>
+  type B = { n: string; t: string; g: string; c: number; k: string; kr: string };
+  const books: B[] = JSON.parse(document.getElementById("quiz-data")!.textContent!);
+  const $ = (id: string) => document.getElementById(id)!;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  const shuffle = <T,>(a: T[]) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const pick = <T,>(a: T[], n: number) => shuffle(a).slice(0, n);
+
+  type Q = { html: string; options: string[]; answer: string; explain: string };
+  function make(): Q {
+    const b = books[Math.floor(Math.random() * books.length)];
+    const others = (f: (x: B) => string) => pick([...new Set(books.map(f).filter((v) => v !== f(b)))], 3);
+    switch (Math.floor(Math.random() * 4)) {
+      case 0:
+        return { html: `De qual livro é este versículo?<blockquote>“${esc(b.k)}”</blockquote>`, options: shuffle([b.n, ...others((x) => x.n)]), answer: b.n, explain: `${b.kr}.` };
+      case 1:
+        return { html: `Qual livro tem como tema “${esc(b.t)}”?`, options: shuffle([b.n, ...others((x) => x.n)]), answer: b.n, explain: `${b.n}: ${b.t}.` };
+      case 2:
+        return { html: `Em qual grupo está o livro de ${esc(b.n)}?`, options: shuffle([b.g, ...others((x) => x.g)]), answer: b.g, explain: `${b.n} faz parte de ${b.g}.` };
+      default: {
+        const wrong = new Set<number>();
+        while (wrong.size < 3) { const d = Math.max(1, b.c + (Math.floor(Math.random() * 13) - 6)); if (d !== b.c) wrong.add(d); }
+        return { html: `Quantos capítulos tem ${esc(b.n)}?`, options: shuffle([b.c, ...wrong].map(String)), answer: String(b.c), explain: `${b.n} tem ${b.c} ${b.c === 1 ? "capítulo" : "capítulos"}.` };
+      }
+    }
+  }
+
+  const TOTAL = 10;
+  let i = 0, score = 0, current: Q, phase: "q" | "a" | "end" = "q";
+  const next = $("q-next") as HTMLButtonElement;
+
+  function render() {
+    current = make();
+    phase = "q";
+    $("q-step").textContent = `Pergunta ${i + 1} de ${TOTAL}`;
+    $("q-bar").style.width = `${(i / TOTAL) * 100}%`;
+    $("q-text").innerHTML = current.html;
+    $("q-fb").textContent = "";
+    next.hidden = true;
+    const box = $("q-opts");
+    box.innerHTML = "";
+    current.options.forEach((o) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = o;
+      btn.addEventListener("click", () => answer(btn, o));
+      box.appendChild(btn);
+    });
+  }
+  function answer(btn: HTMLButtonElement, o: string) {
+    const all = [...$("q-opts").querySelectorAll("button")];
+    all.forEach((b) => { b.disabled = true; if (b.textContent === current.answer) b.classList.add("ok"); });
+    const right = o === current.answer;
+    if (right) score++; else btn.classList.add("bad");
+    $("q-score").textContent = String(score);
+    $("q-fb").textContent = (right ? "Certo! " : "Não foi dessa vez. ") + current.explain;
+    phase = "a";
+    next.hidden = false;
+    next.innerHTML = i + 1 < TOTAL ? "Próxima →" : "Ver resultado";
+    next.focus({ preventScroll: true });
+  }
+  function finish() {
+    $("q-bar").style.width = "100%";
+    let best = 0; try { best = Math.max(score, +(localStorage.getItem("b66:quiz-best") ?? 0)); localStorage.setItem("b66:quiz-best", String(best)); } catch {}
+    const msg = score >= 9 ? "Excelente! Você conhece bem as Escrituras." : score >= 6 ? "Muito bom! Continue explorando." : "Bom começo — que tal ler as páginas dos livros?";
+    $("q-step").textContent = "Resultado";
+    $("q-text").innerHTML = `Você acertou ${score} de ${TOTAL}.<blockquote>${msg} Seu recorde: ${best}.</blockquote>`;
+    $("q-opts").innerHTML = "";
+    $("q-fb").textContent = "";
+    next.innerHTML = "Jogar de novo";
+    phase = "end";
+  }
+  next.addEventListener("click", () => {
+    if (phase === "a") { if (i + 1 < TOTAL) { i++; render(); } else finish(); }
+    else if (phase === "end") { i = 0; score = 0; $("q-score").textContent = "0"; render(); }
+  });
+  render();
+</script>

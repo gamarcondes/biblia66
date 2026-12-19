@@ -1,0 +1,150 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import { BOOKS } from "../data/books";
+---
+<Base title="Busca na Bíblia — concordância" description="Pesquise palavras e expressões em todos os 31.104 versículos da Bíblia em português, com filtro por testamento e livro.">
+  <div class="container narrow page">
+    <div class="section-head" style="margin-bottom:24px">
+      <p class="eyebrow">Concordância</p>
+      <h1>Busca na Bíblia</h1>
+      <p>Encontre qualquer palavra ou expressão nos 31.104 versículos. Acentos são opcionais. Use aspas para buscar a frase exata.</p>
+    </div>
+    <form class="card sform" id="sform" role="search">
+      <div class="srow">
+        <label class="sr-only" for="sq">Buscar</label>
+        <input id="sq" name="q" class="input" type="search" placeholder='Ex.: graça, "pão da vida", Abraão' autocomplete="off" minlength="2" required />
+        <button class="btn btn-primary" type="submit"><Icon name="search" /> Buscar</button>
+      </div>
+      <div class="srow2">
+        <select id="st" class="select" aria-label="Testamento">
+          <option value="all">Bíblia toda</option><option value="AT">Antigo Testamento</option><option value="NT">Novo Testamento</option>
+        </select>
+        <select id="sb" class="select" aria-label="Livro">
+          <option value="all">Todos os livros</option>
+          {BOOKS.map((b) => <option value={b.slug}>{b.name}</option>)}
+        </select>
+      </div>
+    </form>
+    <p class="muted status" id="sstatus" aria-live="polite"></p>
+    <div class="by" id="sby" hidden></div>
+    <ol class="results" id="sres"></ol>
+    <button class="btn more" id="smore" type="button" hidden>Mostrar mais resultados</button>
+  </div>
+</Base>
+<style>
+  .page { padding-top: 40px; padding-bottom: 72px; }
+  h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); }
+  .sform { padding: 16px; display: grid; gap: 10px; }
+  .srow { display: flex; gap: 8px; }
+  .srow2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .status { margin: 20px 0 10px; }
+  .by { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+  .by :global(button) { cursor: pointer; }
+  .by :global(button[aria-pressed="true"]) { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .results { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .results :global(li) { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+  .results :global(a) { font-weight: 600; color: var(--accent-ink); text-decoration: none; font-size: .9rem; }
+  .results :global(p) { font-family: var(--serif); font-size: 1.15rem; line-height: 1.5; margin-top: 4px; }
+  .results :global(mark) { background: var(--hl); color: inherit; border-radius: 3px; padding: 0 1px; }
+  .more { margin: 20px auto 0; display: flex; }
+</style>
+<script>
+  type Data = { b: [string, string, "AT" | "NT"][]; t: string[][][] };
+  type Hit = { bi: number; c: number; v: number; text: string };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const form = $<HTMLFormElement>("sform"), q = $<HTMLInputElement>("sq"), st = $<HTMLSelectElement>("st"), sb = $<HTMLSelectElement>("sb");
+  const status = $("sstatus"), res = $<HTMLOListElement>("sres"), more = $<HTMLButtonElement>("smore"), by = $("sby");
+  const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  let data: Data | null = null, normText: string[][][] = [];
+  let hits: Hit[] = [], shown = 0, terms: string[] = [], bookFilter = -1;
+  const PAGE = 50;
+
+  async function load() {
+    if (data) return data;
+    status.textContent = "Carregando o texto bíblico (só na primeira busca)…";
+    const r = await fetch("/dados/biblia.json");
+    data = (await r.json()) as Data;
+    normText = data.t.map((b) => b.map((c) => c.map(norm)));
+    return data;
+  }
+
+  function parse(raw: string) {
+    const out: string[] = [];
+    raw.replace(/"([^"]+)"|(\S+)/g, (_, phrase, word) => { const t = norm((phrase ?? word).trim()); if (t.length >= 2) out.push(t); return ""; });
+    return out;
+  }
+
+  // Marca os termos no texto original preservando acentos (mapeia índices normalizados → originais).
+  function mark(text: string) {
+    const map: number[] = []; let n = "";
+    for (let i = 0; i < text.length; i++) { const c = norm(text[i]); for (const _ of c) map.push(i); n += c; }
+    const ranges: [number, number][] = [];
+    for (const t of terms) { let i = n.indexOf(t); while (i !== -1) { ranges.push([map[i], map[i + t.length - 1] + 1]); i = n.indexOf(t, i + t.length); } }
+    ranges.sort((a, b) => a[0] - b[0]);
+    let out = "", last = 0;
+    for (const [s, e] of ranges) { if (s < last) continue; out += esc(text.slice(last, s)) + "<mark>" + esc(text.slice(s, e)) + "</mark>"; last = e; }
+    return out + esc(text.slice(last));
+  }
+
+  function renderMore() {
+    const list = bookFilter < 0 ? hits : hits.filter((h) => h.bi === bookFilter);
+    const frag = document.createDocumentFragment();
+    for (const h of list.slice(shown, shown + PAGE)) {
+      const [slug, name] = data!.b[h.bi];
+      const li = document.createElement("li");
+      li.innerHTML = `<a href="/biblia/${slug}/${h.c}#v${h.v}">${esc(name)} ${h.c}:${h.v}</a><p>${mark(h.text)}</p>`;
+      frag.appendChild(li);
+    }
+    res.appendChild(frag);
+    shown = Math.min(list.length, shown + PAGE);
+    more.hidden = shown >= list.length;
+  }
+
+  function renderBy() {
+    const counts = new Map<number, number>();
+    hits.forEach((h) => counts.set(h.bi, (counts.get(h.bi) ?? 0) + 1));
+    by.hidden = counts.size < 2;
+    by.innerHTML = "";
+    const mk = (label: string, bi: number) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.textContent = label;
+      b.setAttribute("aria-pressed", String(bookFilter === bi));
+      b.addEventListener("click", () => { bookFilter = bi; res.innerHTML = ""; shown = 0; renderBy(); renderMore(); });
+      by.appendChild(b);
+    };
+    mk(`Todos (${hits.length})`, -1);
+    [...counts].forEach(([bi, n]) => mk(`${data!.b[bi][1]} (${n})`, bi));
+  }
+
+  async function run(push = true) {
+    terms = parse(q.value);
+    if (!terms.length) { status.textContent = "Digite ao menos 2 letras."; return; }
+    const d = await load();
+    hits = []; bookFilter = -1;
+    d.b.forEach(([slug, , t], bi) => {
+      if (st.value !== "all" && t !== st.value) return;
+      if (sb.value !== "all" && slug !== sb.value) return;
+      normText[bi].forEach((ch, ci) => ch.forEach((v, vi) => {
+        if (terms.every((term) => v.includes(term))) hits.push({ bi, c: ci + 1, v: vi + 1, text: d.t[bi][ci][vi] });
+      }));
+    });
+    res.innerHTML = ""; shown = 0;
+    status.textContent = hits.length ? `${hits.length.toLocaleString("pt-BR")} ${hits.length === 1 ? "versículo encontrado" : "versículos encontrados"}.` : "Nenhum versículo encontrado. Tente outra palavra.";
+    renderBy(); renderMore();
+    if (push) {
+      const p = new URLSearchParams({ q: q.value.trim() });
+      if (st.value !== "all") p.set("t", st.value);
+      if (sb.value !== "all") p.set("livro", sb.value);
+      history.replaceState(null, "", `?${p}`);
+    }
+  }
+
+  form.addEventListener("submit", (e) => { e.preventDefault(); run(); });
+  more.addEventListener("click", renderMore);
+  const p = new URLSearchParams(location.search);
+  if (p.get("t") === "AT" || p.get("t") === "NT") st.value = p.get("t")!;
+  if (p.get("livro") && [...sb.options].some((o) => o.value === p.get("livro"))) sb.value = p.get("livro")!;
+  if (p.get("q")) { q.value = p.get("q")!; run(false); }
+</script>

@@ -1,0 +1,70 @@
+---
+import { BOOKS, GROUPS } from "../data/books";
+const data = BOOKS.map((b) => ({
+  slug: b.slug, n: b.name, te: b.testament === "AT" ? "Antigo Testamento" : "Novo Testamento", g: GROUPS[b.group].name,
+  a: b.author, d: b.date, c: b.chapters, v: b.verses, t: b.theme, th: b.themes, x: b.christ, k: b.keyText, kr: b.keyRef,
+}));
+---
+<section id="comparar" class="section" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Comparar</p>
+      <h2>Dois livros, lado a lado</h2>
+      <p>Escolha dois livros e veja contexto, temas em comum e como cada um aponta para Cristo.</p>
+    </div>
+    <div class="cmp-pick">
+      {[0, 1].map((i) => (
+        <div>
+          <label class="sr-only" for={`cmp-${i}`}>Livro {i + 1}</label>
+          <select id={`cmp-${i}`} class="select">
+            {BOOKS.map((b) => <option value={b.slug} selected={i === 0 ? b.slug === "genesis" : b.slug === "apocalipse"}>{b.name}</option>)}
+          </select>
+        </div>
+      ))}
+    </div>
+    <div class="card cmp-table" id="cmp-out"></div>
+  </div>
+</section>
+<script type="application/json" id="cmp-data" set:html={JSON.stringify(data)} />
+<style>
+  .cmp-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 900px; margin: 0 auto 16px; }
+  .cmp-table { max-width: 900px; margin: 0 auto; overflow: hidden; }
+  .cmp-table :global(.row) { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--border); }
+  .cmp-table :global(.row:first-child) { border-top: 0; }
+  .cmp-table :global(.label) { grid-column: 1 / -1; padding: 12px 16px 0; font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: var(--accent-ink); font-weight: 600; }
+  .cmp-table :global(.cell) { padding: 6px 16px 14px; font-size: .95rem; }
+  .cmp-table :global(.cell + .cell) { border-left: 1px solid var(--border); }
+  .cmp-table :global(.title) { font-family: var(--serif); font-size: 1.7rem; font-weight: 600; }
+  .cmp-table :global(.title a) { text-decoration: none; }
+  .cmp-table :global(.common) { background: var(--accent-soft); color: var(--primary); border-color: var(--accent); }
+  .cmp-table :global(.tags) { display: flex; flex-wrap: wrap; gap: 6px; }
+  .cmp-table :global(em) { color: var(--muted); }
+</style>
+<script>
+  type D = { slug: string; n: string; te: string; g: string; a: string; d: string; c: number; v: number; t: string; th: string[]; x: string; k: string; kr: string };
+  const data: D[] = JSON.parse(document.getElementById("cmp-data")!.textContent!);
+  const s0 = document.getElementById("cmp-0") as HTMLSelectElement;
+  const s1 = document.getElementById("cmp-1") as HTMLSelectElement;
+  const out = document.getElementById("cmp-out")!;
+  const esc = (s: string | number) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  function render() {
+    const a = data.find((d) => d.slug === s0.value)!, b = data.find((d) => d.slug === s1.value)!;
+    const common = new Set(a.th.filter((t) => b.th.includes(t)));
+    const tags = (d: D) => `<div class="tags">${d.th.map((t) => `<span class="chip ${common.has(t) ? "common" : ""}">${esc(t)}</span>`).join("")}</div>`;
+    const rows: [string, (d: D) => string][] = [
+      ["", (d) => `<div class="title"><a href="/livro/${d.slug}">${esc(d.n)}</a></div>`],
+      ["Testamento e grupo", (d) => `${esc(d.te)} · ${esc(d.g)}`],
+      ["Autor", (d) => esc(d.a)],
+      ["Data", (d) => esc(d.d)],
+      ["Tamanho", (d) => `${d.c} cap. · ${d.v.toLocaleString("pt-BR")} versículos`],
+      ["Tema central", (d) => esc(d.t)],
+      [common.size ? `Temas (${common.size} em comum)` : "Temas", tags],
+      ["Cristo no livro", (d) => esc(d.x)],
+      ["Versículo-chave", (d) => `<em>“${esc(d.k)}”</em><br><small>${esc(d.kr)}</small>`],
+    ];
+    out.innerHTML = rows.map(([l, f]) => `<div class="row">${l ? `<div class="label">${esc(l)}</div>` : ""}<div class="cell">${f(a)}</div><div class="cell">${f(b)}</div></div>`).join("");
+  }
+  s0.addEventListener("change", render);
+  s1.addEventListener("change", render);
+  render();
+</script>

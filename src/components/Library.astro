@@ -1,0 +1,219 @@
+---
+import { BOOKS, GROUPS, THEMES } from "../data/books";
+import Icon from "./Icon.astro";
+const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+---
+<section id="livros" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Biblioteca</p>
+      <h2>Os 66 livros, à sua disposição</h2>
+      <p>Filtre por testamento, grupo ou tema, ou busque por palavra-chave. Cada livro tem sua própria página.</p>
+    </div>
+
+    <form class="filters card" id="lib-filters" role="search" onsubmit="return false">
+      <label class="sr-only" for="f-q">Buscar livro</label>
+      <div class="f-search">
+        <Icon name="search" />
+        <input id="f-q" class="input" type="search" placeholder="Buscar: Romanos, graça, Moisés…" autocomplete="off" />
+      </div>
+      <div class="f-row">
+        <div class="seg" role="group" aria-label="Testamento">
+          <button type="button" class="btn btn-sm" data-t="all" aria-pressed="true">Todos</button>
+          <button type="button" class="btn btn-sm" data-t="AT" aria-pressed="false">Antigo</button>
+          <button type="button" class="btn btn-sm" data-t="NT" aria-pressed="false">Novo</button>
+        </div>
+        <label class="sr-only" for="f-group">Grupo</label>
+        <select id="f-group" class="select">
+          <option value="all">Todos os grupos</option>
+          {Object.entries(GROUPS).map(([id, g]) => <option value={id}>{g.name} ({g.testament})</option>)}
+        </select>
+        <label class="sr-only" for="f-theme">Tema</label>
+        <select id="f-theme" class="select">
+          <option value="all">Todos os temas</option>
+          {[...THEMES].sort((a, b) => a.localeCompare(b, "pt")).map((t) => <option value={t}>{t}</option>)}
+        </select>
+      </div>
+    </form>
+
+    <div class="lib-bar">
+      <p class="muted" aria-live="polite"><strong id="lib-count">66</strong> livros</p>
+      <div class="lib-actions">
+        <button type="button" class="btn btn-sm" id="lib-clear" hidden>Limpar filtros</button>
+        <button type="button" class="btn btn-sm" id="lib-share"><Icon name="share" size={16} /> Compartilhar</button>
+        <div class="seg" role="group" aria-label="Visualização">
+          <button type="button" class="btn btn-sm" data-view="grid" aria-pressed="true"><Icon name="grid" size={16} /> Grade</button>
+          <button type="button" class="btn btn-sm" data-view="shelf" aria-pressed="false"><Icon name="library" size={16} /> Estante</button>
+        </div>
+      </div>
+    </div>
+
+    <ul class="books" id="books">
+      {BOOKS.map((b) => (
+        <li
+          class={`book g-${b.group}`}
+          data-t={b.testament}
+          data-g={b.group}
+          data-themes={b.themes.join("|")}
+          data-s={norm([b.name, b.abbr, b.author, b.theme, b.summary, b.christ, ...b.themes, GROUPS[b.group].name].join(" "))}
+        >
+          <a href={`/livro/${b.slug}`} class="book-link">
+            <div class="book-top">
+              <span class="book-abbr">{b.abbr}</span>
+              <span class={`chip ${b.testament === "AT" ? "badge-at" : "badge-nt"}`}>{GROUPS[b.group].name}</span>
+            </div>
+            <h3 class="book-name">{b.name}</h3>
+            <p class="book-theme">{b.theme}</p>
+            <p class="book-meta muted">{b.chapters} {b.chapters === 1 ? "capítulo" : "capítulos"} · {b.date}</p>
+            <span class="spine-name" aria-hidden="true">{b.name}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="empty muted" id="lib-empty" hidden>Nenhum livro encontrado com esses filtros.</p>
+  </div>
+</section>
+
+<style>
+  .filters { padding: 16px; display: grid; gap: 12px; max-width: 980px; margin: 0 auto; }
+  .f-search { position: relative; }
+  .f-search :global(svg) { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+  .f-search input { padding-left: 42px; }
+  .f-row { display: grid; gap: 10px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .f-row { grid-template-columns: auto 1fr 1fr; align-items: center; } }
+  .seg { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+  .lib-bar { max-width: 980px; margin: 18px auto 26px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  .lib-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .books { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .book[hidden] { display: none; }
+  .book-link { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 20px; text-decoration: none; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: transform .2s, border-color .2s; position: relative; overflow: hidden; }
+  .book-link::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--gc); }
+  .book-link:hover { transform: translateY(-3px); border-color: var(--gc); }
+  .book-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .book-abbr { font-family: var(--serif); font-size: 1.1rem; font-weight: 600; color: var(--gc); }
+  .book-name { font-size: 1.65rem; }
+  .book-theme { font-size: 0.95rem; }
+  .book-meta { font-size: 0.8rem; margin-top: auto; padding-top: 6px; }
+  .spine-name { display: none; }
+  @media (max-width: 559px) {
+    .books:not(.shelf) { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .books:not(.shelf) .book-link { padding: 14px 14px 12px 16px; gap: 4px; }
+    .books:not(.shelf) .chip { display: none; }
+    .books:not(.shelf) .book-name { font-size: 1.35rem; }
+    .books:not(.shelf) .book-theme { font-size: .82rem; line-height: 1.35; }
+    .books:not(.shelf) .book-meta { font-size: .72rem; }
+  }
+  .empty { text-align: center; padding: 60px 0; }
+
+  .g-pentateuco { --gc: #9a5b2a; } .g-historicos { --gc: #b07a2a; } .g-poeticos { --gc: #8a6d1f; }
+  .g-profetas-maiores { --gc: #9b3d2e; } .g-profetas-menores { --gc: #b25a3c; }
+  .g-evangelhos { --gc: #2f6b70; } .g-atos { --gc: #3c7d5b; } .g-paulinas { --gc: #3f5f8f; }
+  .g-gerais { --gc: #5b5196; } .g-apocalipse { --gc: #7a3e70; }
+  :global(.dark) .g-pentateuco { --gc: #d08a50; } :global(.dark) .g-historicos { --gc: #d9a24a; } :global(.dark) .g-poeticos { --gc: #c9a540; }
+  :global(.dark) .g-profetas-maiores { --gc: #d9705e; } :global(.dark) .g-profetas-menores { --gc: #e08a68; }
+  :global(.dark) .g-evangelhos { --gc: #6fb3b8; } :global(.dark) .g-atos { --gc: #74b892; } :global(.dark) .g-paulinas { --gc: #7f9fd0; }
+  :global(.dark) .g-gerais { --gc: #9d92d6; } :global(.dark) .g-apocalipse { --gc: #c27ab6; }
+  :global(.dark) .books.shelf .book-link { color: #15120f; }
+
+  /* Estante */
+  .books.shelf { display: flex; flex-wrap: wrap; gap: 4px 3px; align-items: flex-end; padding: 18px 14px 0; background: linear-gradient(transparent calc(100% - 14px), color-mix(in srgb, var(--primary) 35%, var(--border)) 0); border-radius: 12px; }
+  .books.shelf .book-link { width: 44px; height: calc(130px + var(--h, 0px)); padding: 10px 0; align-items: center; justify-content: space-between; background: var(--gc); border: 0; border-radius: 4px 4px 2px 2px; color: #fff; box-shadow: inset -3px 0 0 rgb(0 0 0 / .15), inset 3px 0 0 rgb(255 255 255 / .12); }
+  .books.shelf .book-link::before { display: none; }
+  .books.shelf .book-link:hover { transform: translateY(-8px); }
+  .books.shelf .book-top, .books.shelf .book-name, .books.shelf .book-theme, .books.shelf .book-meta { display: none; }
+  .books.shelf .spine-name { display: block; writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--serif); font-weight: 600; font-size: 0.98rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 100%; }
+</style>
+
+<script>
+  import { toast } from "../lib/toast";
+
+  const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+  const list = document.getElementById("books")!;
+  const items = [...list.querySelectorAll<HTMLLIElement>(".book")];
+  const q = document.getElementById("f-q") as HTMLInputElement;
+  const group = document.getElementById("f-group") as HTMLSelectElement;
+  const theme = document.getElementById("f-theme") as HTMLSelectElement;
+  const tBtns = [...document.querySelectorAll<HTMLButtonElement>("[data-t]")].filter((b) => b.tagName === "BUTTON");
+  const vBtns = [...document.querySelectorAll<HTMLButtonElement>("[data-view]")];
+  const count = document.getElementById("lib-count")!;
+  const empty = document.getElementById("lib-empty")!;
+  const clear = document.getElementById("lib-clear")!;
+
+  // Altura variada das lombadas, proporcional ao número de capítulos
+  items.forEach((li) => {
+    const m = li.querySelector(".book-meta")?.textContent?.match(/^(\d+)/);
+    const n = m ? +m[1] : 1;
+    (li.querySelector(".book-link") as HTMLElement).style.setProperty("--h", `${Math.round(Math.sqrt(n) * 7)}px`);
+  });
+
+  const valid = {
+    t: new Set(["all", "AT", "NT"]),
+    g: new Set([...group.options].map((o) => o.value)),
+    th: new Set([...theme.options].map((o) => o.value)),
+  };
+  let testament = "all";
+
+  function readUrl() {
+    const p = new URLSearchParams(location.search);
+    q.value = p.get("q") ?? "";
+    testament = valid.t.has(p.get("testament") ?? "") ? p.get("testament")! : "all";
+    group.value = valid.g.has(p.get("group") ?? "") ? p.get("group")! : "all";
+    theme.value = valid.th.has(p.get("theme") ?? "") ? p.get("theme")! : "all";
+  }
+
+  function apply(updateUrl = true) {
+    const nq = norm(q.value);
+    let n = 0;
+    for (const li of items) {
+      const ok =
+        (testament === "all" || li.dataset.t === testament) &&
+        (group.value === "all" || li.dataset.g === group.value) &&
+        (theme.value === "all" || li.dataset.themes!.split("|").includes(theme.value)) &&
+        (!nq || li.dataset.s!.includes(nq));
+      li.hidden = !ok;
+      if (ok) n++;
+    }
+    tBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === testament)));
+    count.textContent = String(n);
+    empty.hidden = n > 0;
+    const active = nq || testament !== "all" || group.value !== "all" || theme.value !== "all";
+    clear.hidden = !active;
+    if (updateUrl) {
+      const p = new URLSearchParams();
+      if (q.value.trim()) p.set("q", q.value.trim());
+      if (testament !== "all") p.set("testament", testament);
+      if (group.value !== "all") p.set("group", group.value);
+      if (theme.value !== "all") p.set("theme", theme.value);
+      const s = p.toString();
+      history.replaceState(null, "", s ? `?${s}#livros` : location.pathname + (location.hash || ""));
+    }
+  }
+
+  q.addEventListener("input", () => apply());
+  group.addEventListener("change", () => apply());
+  theme.addEventListener("change", () => apply());
+  tBtns.forEach((b) => b.addEventListener("click", () => { testament = b.dataset.t!; apply(); }));
+  clear.addEventListener("click", () => { q.value = ""; testament = "all"; group.value = "all"; theme.value = "all"; apply(); });
+
+  function setView(v: string) {
+    list.classList.toggle("shelf", v === "shelf");
+    vBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+    try { localStorage.setItem("b66:view", v); } catch {}
+  }
+  vBtns.forEach((b) => b.addEventListener("click", () => setView(b.dataset.view!)));
+  try { if (localStorage.getItem("b66:view") === "shelf") setView("shelf"); } catch {}
+
+  document.getElementById("lib-share")!.addEventListener("click", async () => {
+    const url = location.href;
+    if (navigator.share) {
+      try { await navigator.share({ title: "Bíblia66 — Biblioteca", url }); }
+      catch (e) { if ((e as DOMException).name !== "AbortError") toast("Não foi possível compartilhar."); }
+      return;
+    }
+    try { await navigator.clipboard.writeText(url); toast("Link copiado!"); }
+    catch { toast("Não foi possível copiar o link."); }
+  });
+
+  readUrl();
+  apply(false);
+</script>
