@@ -1,0 +1,31 @@
+{
+  "resumo": "Deus manda Noé entrar na arca com a família, porque o achou justo naquela geração. Ele deve levar sete casais dos animais limpos e um casal dos impuros. Aos seiscentos anos de Noé, as fontes do grande abismo se rompem e as janelas do céu se abrem: chove quarenta dias e quarenta noites. Noé, a família e os animais entram na arca, 'e o SENHOR a fechou por fora'. As águas cobrem até os montes mais altos e prevalecem 150 dias. Morre tudo o que tinha fôlego de vida sobre a terra; ficam só Noé e os que estavam com ele na arca.",
+  "contexto": "O dilúvio é descrito como uma 'descriação': as águas de cima e de baixo, separadas no segundo dia da criação (1.6–8), voltam a se juntar, e o mundo volta ao estado de caos aquático de Gênesis 1.2. A distinção entre animais limpos e impuros, que seria detalhada na lei de Moisés, já aparece aqui porque os limpos seriam usados para sacrifício depois do dilúvio.",
+  "cronologia": "O dilúvio começa no ano 600 da vida de Noé, no segundo mês, no dia 17. Pelas somas do texto hebraico, isso ficaria cerca de 1.656 anos depois da criação de Adão. As águas prevalecem 150 dias.",
+  "secoes": [
+    { "ref": "1–5", "titulo": "Entra na arca", "texto": "O SENHOR diz a Noé: 'Entra tu e toda a tua casa na arca, porque te hei visto justo diante de mim nesta geração.' Ele deve levar sete pares de cada animal limpo e de cada ave, e um par dos animais impuros, para conservar a semente sobre a terra. Em sete dias, choverá quarenta dias e quarenta noites. Noé faz tudo como o SENHOR mandou." },
+    { "ref": "6–10", "titulo": "A família e os animais entram", "texto": "Noé tinha seiscentos anos quando veio o dilúvio. Ele entra na arca com os filhos, a mulher e as noras, por causa das águas. Os animais, limpos e impuros, e as aves vêm de dois em dois até Noé, macho e fêmea, como Deus ordenou. Depois de sete dias, as águas do dilúvio vêm sobre a terra." },
+    { "ref": "11–16", "titulo": "O SENHOR fechou a porta", "texto": "No ano 600 de Noé, no segundo mês, aos 17 dias, todas as fontes do grande abismo se rompem e as janelas dos céus se abrem. Chove quarenta dias e quarenta noites. Naquele mesmo dia, Noé, Sem, Cam, Jafé, a mulher de Noé e as três noras entram na arca, com todos os animais segundo a sua espécie. 'E o SENHOR a fechou por fora.' Deus mesmo garante a segurança dos que estão dentro, e a porta da graça se fecha para os de fora." },
+    { "ref": "17–24", "titulo": "As águas prevalecem", "texto": "O dilúvio dura quarenta dias sobre a terra. As águas crescem e levantam a arca, que flutua sobre elas. As águas sobem tanto que cobrem os altos montes debaixo de todo o céu, quinze côvados acima deles. Morre toda carne que se move sobre a terra: aves, gado, animais e todos os homens. 'Ficou somente Noé, e os que com ele estavam na arca.' As águas prevalecem sobre a terra 150 dias." }
+  ],
+  "palavras": [
+    { "termo": "dilúvio", "original": "mabbul", "lingua": "hebraico", "significado": "Termo quase exclusivo para o dilúvio de Noé. Fora de Gênesis, aparece só no Salmo 29.10: 'O SENHOR se assentou sobre o dilúvio'." },
+    { "termo": "grande abismo", "original": "tehom rabbah", "lingua": "hebraico", "significado": "As águas profundas de Gênesis 1.2. A ordem da criação é desfeita." },
+    { "termo": "janelas dos céus", "original": "’arubbot hashamayim", "lingua": "hebraico", "significado": "Imagem poética de comportas abertas no céu. Linguagem do ponto de vista de quem observa." },
+    { "termo": "fechou", "original": "wayyisgor", "lingua": "hebraico", "significado": "Trancar, fechar. Quem fecha a porta é o próprio SENHOR, não Noé." }
+  ],
+  "cristo": "Jesus usa o dilúvio para alertar sobre o juízo repentino (Lc 17.26–27). Como a arca, Cristo é o único refúgio seguro, e quem está nele está guardado por Deus (Jo 10.28–29). Jesus também fala de uma porta que um dia será fechada (Mt 25.10; Lc 13.25) e diz: 'Eu sou a porta; se alguém entrar por mim, salvar-se-á' (Jo 10.9).",
+  "conexoes": [
+    { "ref": "Lucas 17.26–27", "texto": "Comiam, bebiam, casavam, até o dia em que Noé entrou na arca." },
+    { "ref": "2 Pedro 3.5–7", "texto": "O mundo de então pereceu afogado; os céus e a terra de agora estão reservados para o fogo." },
+    { "ref": "Salmo 29.10", "texto": "O SENHOR se assentou como rei sobre o dilúvio." },
+    { "ref": "Isaías 54.9", "texto": "Como jurei que as águas de Noé não mais inundariam a terra." },
+    { "ref": "João 10.7–9", "texto": "Eu sou a porta." }
+  ],
+  "debate": "Evangélicos discordam sobre a extensão do dilúvio. Uns o entendem como global, cobrindo todo o planeta, e explicam muitas camadas geológicas por ele. Outros o entendem como um dilúvio regional enorme, que cobriu todo o mundo conhecido e habitado da época, já que 'toda a terra' às vezes tem sentido limitado na Bíblia (ex.: Gn 41.57). Ambos afirmam que o dilúvio foi um evento histórico de juízo divino e que Deus salvou Noé e sua família.",
+  "reflexao": [
+    "Deus fechou a porta da arca. Que segurança isso traz a quem está em Cristo?",
+    "O que o dilúvio ensina sobre a seriedade do pecado e a paciência de Deus, que esperou tanto tempo?",
+    "Você conhece alguém que ainda está 'do lado de fora'? Como pode ser um 'pregador da justiça' para essa pessoa?"
+  ]
+}

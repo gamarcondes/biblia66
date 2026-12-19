@@ -1,0 +1,34 @@
+{
+  "resumo": "Deus descansa no sétimo dia e o abençoa. Depois, o texto volta à criação do ser humano com mais detalhes: Deus forma o homem do pó da terra e sopra nele o fôlego de vida, planta o jardim do Éden e o coloca ali para cultivá-lo e guardá-lo, com uma única proibição: não comer da árvore do conhecimento do bem e do mal. Como não é bom que o homem esteja só, Deus forma a mulher da sua costela e a traz a ele. Os dois se tornam uma só carne e estão nus, sem vergonha.",
+  "contexto": "O capítulo 1 mostra Deus como o Criador poderoso de todo o universo; o capítulo 2 aproxima a câmera e mostra o mesmo Deus, agora chamado 'SENHOR Deus' (Yahweh Elohim), trabalhando com as mãos e conversando com o homem. No mundo antigo, outros povos diziam que os humanos foram criados para servir de escravos aos deuses. Gênesis mostra o contrário: o ser humano recebe vida, um jardim, trabalho com sentido, uma companheira e comunhão com Deus.",
+  "cronologia": "No início da história humana, antes da queda. A Bíblia não dá uma data; os cristãos discordam sobre a idade da terra e o modo da criação, mas concordam que Deus criou tudo e que Adão e Eva estão no começo da humanidade.",
+  "secoes": [
+    { "ref": "1–3", "titulo": "O sétimo dia", "texto": "Os céus e a terra ficam prontos. No sétimo dia, Deus conclui sua obra e descansa. Ele abençoa e santifica esse dia. O descanso de Deus não é cansaço: é a satisfação de quem terminou uma obra perfeita. Esse dia se torna o modelo do sábado para Israel e aponta para o descanso eterno com Deus." },
+    { "ref": "4–7", "titulo": "Do pó, com o fôlego de Deus", "texto": "Antes de haver plantas no campo e alguém para cultivar o solo, uma névoa regava a terra. Então o SENHOR Deus forma o homem do pó da terra e sopra em suas narinas o fôlego de vida, e o homem se torna um ser vivente. Somos ao mesmo tempo frágeis (pó) e preciosos (fôlego de Deus)." },
+    { "ref": "8–14", "titulo": "O jardim do Éden", "texto": "Deus planta um jardim no Éden, ao oriente, e coloca ali o homem. Faz brotar árvores bonitas e boas para comer, e no meio do jardim a árvore da vida e a árvore do conhecimento do bem e do mal. Um rio sai do Éden e se divide em quatro: Pisom, Giom, Tigre e Eufrates. Os dois últimos ligam o relato à Mesopotâmia, berço das primeiras civilizações." },
+    { "ref": "15–17", "titulo": "Trabalho e um limite", "texto": "Deus coloca o homem no jardim 'para o lavrar e o guardar'. O trabalho existe antes do pecado e faz parte do propósito humano. Deus dá liberdade generosa: 'De toda árvore do jardim comerás livremente', com uma só exceção: a árvore do conhecimento do bem e do mal, 'porque no dia em que dela comeres, certamente morrerás'. O limite lembra que o ser humano é criatura e vive em confiança no Criador." },
+    { "ref": "18–20", "titulo": "Não é bom estar só", "texto": "Pela primeira vez, algo 'não é bom': que o homem esteja só. Deus diz: 'Far-lhe-ei uma ajudadora que lhe seja idônea.' Traz os animais ao homem, que dá nome a cada um, exercendo o domínio que recebeu. Mas entre eles não há ninguém que lhe corresponda." },
+    { "ref": "21–25", "titulo": "Osso dos meus ossos", "texto": "Deus faz o homem dormir, tira uma de suas costelas e com ela forma a mulher, e a traz ao homem. Ele exclama, no primeiro poema da Bíblia: 'Esta é agora osso dos meus ossos e carne da minha carne; esta será chamada varoa, porque do varão foi tomada.' Por isso o homem deixa pai e mãe, se une à sua mulher, e os dois se tornam uma só carne. Estão nus e não se envergonham: não há nada a esconder entre eles nem diante de Deus." }
+  ],
+  "palavras": [
+    { "termo": "homem / terra", "original": "’adam / ’adamah", "lingua": "hebraico", "significado": "Um jogo de palavras: o ser humano ('adam) é tirado do solo ('adamah). Adão é 'o terroso', ligado à terra que deve cultivar." },
+    { "termo": "fôlego de vida", "original": "nishmat chayyim", "lingua": "hebraico", "significado": "O sopro que dá vida. Só sobre o ser humano o texto diz que Deus soprou pessoalmente." },
+    { "termo": "Éden", "original": "‘eden", "lingua": "hebraico", "significado": "Provavelmente 'delícia' ou 'lugar de abundância'. Um lugar de alegria e da presença de Deus." },
+    { "termo": "ajudadora idônea", "original": "‘ezer kenegdo", "lingua": "hebraico", "significado": "'Ajuda que corresponde a ele', literalmente 'diante dele'. 'Ezer' não indica inferioridade: a palavra é usada para o próprio Deus como socorro de Israel (Sl 121.1–2)." },
+    { "termo": "lavrar e guardar", "original": "‘abad / shamar", "lingua": "hebraico", "significado": "Servir/cultivar e guardar/proteger. Os mesmos verbos depois descrevem o serviço dos levitas no tabernáculo: o Éden era como um primeiro santuário." }
+  ],
+  "cristo": "Jesus cita Gênesis 2.24 para ensinar sobre o casamento (Mt 19.4–6), e Paulo diz que esse mistério aponta para Cristo e a Igreja (Ef 5.31–32). Adão é chamado 'figura daquele que havia de vir' (Rm 5.14): assim como de Adão adormecido veio a esposa, do lado ferido de Cristo nasce a Igreja. Jesus também é o 'último Adão', espírito vivificante (1Co 15.45), e o Senhor do sábado, que dá o verdadeiro descanso (Mt 11.28; Hb 4.9–10).",
+  "conexoes": [
+    { "ref": "Êxodo 20.8–11", "texto": "O mandamento do sábado se baseia no descanso de Deus na criação." },
+    { "ref": "Salmo 103.14", "texto": "Ele sabe que somos pó." },
+    { "ref": "Mateus 19.4–6", "texto": "Jesus usa este texto para falar do casamento." },
+    { "ref": "1 Coríntios 15.45–49", "texto": "O primeiro Adão e o último Adão." },
+    { "ref": "Apocalipse 22.1–2", "texto": "O rio e a árvore da vida voltam na nova criação." }
+  ],
+  "debate": "Há diferentes leituras sobre a relação entre os capítulos 1 e 2. A maioria dos evangélicos vê o capítulo 2 como um zoom no sexto dia, não como um segundo relato contraditório. Também se discute se a 'costela' e o 'pó' descrevem o modo literal da criação ou usam linguagem figurada para ensinar a unidade e dignidade do homem e da mulher. Todos concordam que o texto ensina que Deus criou o ser humano de forma especial, homem e mulher, iguais em valor, feitos um para o outro.",
+  "reflexao": [
+    "Você vê seu trabalho como parte do propósito de Deus, ou só como uma necessidade?",
+    "O que significa para você ser ao mesmo tempo 'pó' e 'fôlego de Deus'?",
+    "Que lugar o descanso tem na sua semana? Ele expressa confiança em Deus?"
+  ]
+}

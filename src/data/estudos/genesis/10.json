@@ -1,0 +1,30 @@
+{
+  "resumo": "Chamado de 'Tábua das Nações', este capítulo lista os descendentes dos três filhos de Noé, que formam setenta povos espalhados pela terra 'depois do dilúvio'. De Jafé vêm povos do norte e das ilhas do Mediterrâneo; de Cam, povos do Egito, da África, da Arábia e de Canaã, incluindo Ninrode, o grande caçador e fundador de cidades como Babel e Nínive; de Sem, os povos semitas, como os de Arã e os descendentes de Héber, de quem vêm os hebreus.",
+  "contexto": "Nenhum outro texto antigo apresenta todas as nações como uma só família humana descendente de um mesmo pai. Para Israel, isso significava que todos os povos, até os inimigos, eram parentes e estavam dentro do interesse de Deus. Muitos nomes correspondem a povos conhecidos: Javã (gregos/jônios), Mizraim (Egito), Cuxe (Etiópia/Núbia), Assur (Assíria), Elão, Arã (arameus). O capítulo vem antes de Babel (cap. 11), mas explica o resultado da dispersão.",
+  "cronologia": "Abrange as gerações depois do dilúvio, até a divisão dos povos 'nos dias de Pelegue' (v. 25). Os povos listados existiam ao longo do segundo e do primeiro milênio a.C.",
+  "secoes": [
+    { "ref": "1–5", "titulo": "Os filhos de Jafé", "texto": "Estas são as gerações de Sem, Cam e Jafé, a quem nasceram filhos depois do dilúvio. Os filhos de Jafé são Gômer, Magogue, Madai, Javã, Tubal, Meseque e Tiras. São povos do norte, da Ásia Menor, da região do Mar Negro e das ilhas e costas do Mediterrâneo, como os medos (Madai) e os gregos (Javã). 'Por estes foram repartidas as ilhas das nações nas suas terras, cada qual segundo a sua língua.'" },
+    { "ref": "6–12", "titulo": "Ninrode, o poderoso caçador", "texto": "Os filhos de Cam são Cuxe, Mizraim, Pute e Canaã. Cuxe gera Ninrode, que começa a ser poderoso na terra, 'poderoso caçador diante da face do SENHOR'. O princípio do seu reino é Babel, Ereque, Acade e Calné, na terra de Sinar (Mesopotâmia). Dali vai à Assíria e edifica Nínive e outras cidades. Ninrode representa o surgimento dos primeiros impérios e do poder humano organizado." },
+    { "ref": "13–20", "titulo": "Egito e Canaã", "texto": "Mizraim (Egito) gera vários povos, entre eles os de onde saíram os filisteus. Canaã gera Sidom, os heteus, jebuseus, amorreus, girgaseus, heveus e outros, que se espalham pela terra que mais tarde seria prometida a Israel, de Sidom até Gaza e as cidades de Sodoma e Gomorra. Esses nomes vão aparecer muitas vezes no resto do Antigo Testamento." },
+    { "ref": "21–32", "titulo": "Os filhos de Sem", "texto": "Sem, 'pai de todos os filhos de Héber', também tem filhos: Elão, Assur, Arfaxade, Lude e Arã. Arfaxade gera Salá, e Salá gera Héber. Héber tem dois filhos: Pelegue, 'porquanto em seus dias se repartiu a terra', e Joctã, pai de vários povos da Arábia. 'Estas são as famílias dos filhos de Noé... e destes foram divididas as nações na terra depois do dilúvio.'" }
+  ],
+  "palavras": [
+    { "termo": "nações", "original": "goyim", "lingua": "hebraico", "significado": "Povos, nações. Mais tarde a palavra passa a indicar os não judeus, os 'gentios'." },
+    { "termo": "Ninrode", "original": "Nimrod", "lingua": "hebraico", "significado": "Soa como 'marad', 'rebelar-se'. A tradição judaica o viu como símbolo da rebeldia e do poder opressor." },
+    { "termo": "Héber", "original": "‘Eber", "lingua": "hebraico", "significado": "Antepassado dos 'hebreus' ('ivrim). O nome pode estar ligado a 'atravessar', 'do outro lado'." },
+    { "termo": "Pelegue", "original": "Peleg", "lingua": "hebraico", "significado": "'Divisão'. Provavelmente lembra a divisão dos povos depois de Babel." }
+  ],
+  "cristo": "A lista tem cerca de setenta nações, e Jesus enviou setenta (ou setenta e dois) discípulos (Lc 10.1), sinal de que sua missão alcança todos os povos. O plano de Deus é abençoar 'todas as famílias da terra' por meio da descendência de Abraão (Gn 12.3). Em Pentecostes, pessoas de muitas nações ouvem o evangelho em sua língua (At 2.5–11), e no fim haverá diante do trono gente de 'todas as nações, tribos, povos e línguas' (Ap 7.9).",
+  "conexoes": [
+    { "ref": "Atos 17.26", "texto": "De um só fez toda a geração dos homens." },
+    { "ref": "Deuteronômio 32.8", "texto": "Quando o Altíssimo distribuía as heranças às nações." },
+    { "ref": "Atos 2.5–11", "texto": "Gente de todas as nações ouve as grandezas de Deus em sua língua." },
+    { "ref": "Apocalipse 7.9", "texto": "Uma multidão de todas as nações diante do trono." },
+    { "ref": "Lucas 10.1", "texto": "Jesus envia setenta discípulos." }
+  ],
+  "reflexao": [
+    "Saber que toda a humanidade é uma só família muda sua visão sobre racismo e preconceito?",
+    "Por que você acha que Deus quis registrar até as nações que não fariam parte de Israel?",
+    "Que povo ou grupo próximo de você precisa ouvir o evangelho? Como você pode participar disso?"
+  ]
+}

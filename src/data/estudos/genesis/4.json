@@ -1,0 +1,30 @@
+{
+  "resumo": "Adão e Eva têm dois filhos: Caim, lavrador, e Abel, pastor. Os dois trazem ofertas a Deus, que se agrada de Abel e de sua oferta, mas não de Caim. Caim se irrita, e Deus o adverte de que o pecado está à porta, mas ele deve dominá-lo. Caim mata o irmão no campo. Deus pergunta 'Onde está Abel?', e Caim responde: 'Sou eu guardador do meu irmão?' Deus o condena a ser fugitivo, mas coloca nele um sinal de proteção. Os descendentes de Caim fundam cidades e desenvolvem a pecuária, a música e a metalurgia, mas a violência cresce, como mostra Lameque. Nasce Sete, e os homens começam a invocar o nome do SENHOR.",
+  "contexto": "Fora do Éden, o pecado se espalha rapidamente: da desobediência no capítulo 3 ao assassinato no capítulo 4. O conflito entre o agricultor e o pastor também reflete tensões antigas entre esses modos de vida. O capítulo mostra que o progresso cultural e técnico (cidades, música, ferramentas) não resolve o problema do coração humano.",
+  "cronologia": "A primeira geração depois da queda e as gerações seguintes, antes do dilúvio. Não há datas no texto; a genealogia mostra a passagem de várias gerações na linhagem de Caim.",
+  "secoes": [
+    { "ref": "1–7", "titulo": "Duas ofertas", "texto": "Eva dá à luz Caim e diz: 'Alcancei do SENHOR um varão.' Depois nasce Abel. Caim traz uma oferta dos frutos da terra; Abel traz das primícias do rebanho e da gordura delas. Deus se agrada de Abel e da sua oferta, mas não de Caim. Hebreus 11.4 explica que Abel ofereceu 'pela fé'; o problema estava no coração. Caim se ira, e Deus fala com ele: 'Se bem fizeres, não haverá aceitação para ti? E, se não fizeres bem, o pecado jaz à porta, e para ti será o seu desejo, e sobre ele dominarás.'" },
+    { "ref": "8–16", "titulo": "Sou eu guardador do meu irmão?", "texto": "Caim fala com Abel e, no campo, se levanta contra ele e o mata. Deus pergunta: 'Onde está Abel, teu irmão?' Caim mente: 'Não sei; sou eu guardador do meu irmão?' 'A voz do sangue do teu irmão clama a mim desde a terra.' Caim é amaldiçoado: a terra não lhe dará sua força, e ele será fugitivo e errante. Caim reclama que o castigo é pesado e teme ser morto. Deus coloca nele um sinal para que ninguém o mate. Caim sai da presença do SENHOR e habita na terra de Node, 'errância', ao oriente do Éden." },
+    { "ref": "17–24", "titulo": "A linhagem de Caim", "texto": "Caim tem um filho, Enoque, e constrói uma cidade. Seus descendentes desenvolvem a civilização: Jabal, pai dos que vivem em tendas com gado; Jubal, pai dos que tocam harpa e flauta; Tubalcaim, que trabalha o bronze e o ferro. Mas Lameque, o primeiro polígamo, se gaba diante das mulheres de ter matado um jovem que o feriu: 'Sete vezes Caim será vingado; mas Lameque, setenta vezes sete.' A cultura avança, e a violência também." },
+    { "ref": "25–26", "titulo": "Uma nova esperança", "texto": "Adão e Eva têm outro filho, Sete: 'Deus me deu outra semente em lugar de Abel.' Sete tem um filho, Enos. 'Então se começou a invocar o nome do SENHOR.' Em meio à violência, surge uma linhagem que busca a Deus, e por ela continua a promessa de Gênesis 3.15." }
+  ],
+  "palavras": [
+    { "termo": "Abel", "original": "Hebel", "lingua": "hebraico", "significado": "'Sopro', 'vapor'. A mesma palavra traduzida por 'vaidade' em Eclesiastes. Sua vida foi breve como um sopro." },
+    { "termo": "jaz à porta", "original": "robets", "lingua": "hebraico", "significado": "'Agachado', como uma fera pronta para dar o bote. O pecado espreita, mas pode ser dominado." },
+    { "termo": "guardador", "original": "shomer", "lingua": "hebraico", "significado": "Do mesmo verbo de 'guardar' o jardim (2.15). Caim recusa a responsabilidade pelo irmão." },
+    { "termo": "invocar o nome", "original": "qara’ beshem YHWH", "lingua": "hebraico", "significado": "Chamar pelo nome do SENHOR em oração e adoração. É o início do culto público a Deus." }
+  ],
+  "cristo": "O sangue de Abel clamou por justiça, mas Hebreus 12.24 diz que o sangue de Jesus 'fala melhores coisas que o de Abel': clama por perdão. Jesus foi morto injustamente por seus irmãos, como Abel. E à vingança de Lameque, 'setenta vezes sete', Jesus responde com o perdão 'até setenta vezes sete' (Mt 18.22).",
+  "conexoes": [
+    { "ref": "Hebreus 11.4", "texto": "Pela fé Abel ofereceu melhor sacrifício que Caim." },
+    { "ref": "1 João 3.11–15", "texto": "Não como Caim, que era do maligno e matou o irmão." },
+    { "ref": "Hebreus 12.24", "texto": "O sangue de Jesus fala melhor do que o de Abel." },
+    { "ref": "Mateus 23.35", "texto": "Desde o sangue do justo Abel." },
+    { "ref": "Tiago 1.14–15", "texto": "O desejo concebe o pecado, e o pecado gera a morte." }
+  ],
+  "reflexao": [
+    "Que 'pecado agachado à porta' você precisa dominar antes que ele domine você?",
+    "Você se sente 'guardador' das pessoas ao seu redor? Como isso se mostra na prática?",
+    "O que o contraste entre Lameque e Sete ensina sobre o verdadeiro progresso humano?"
+  ]
+}
