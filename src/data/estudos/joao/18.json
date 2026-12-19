@@ -1,0 +1,31 @@
+{
+  "resumo": "Jesus é preso num jardim além do ribeiro de Cedrom, depois que Judas leva soldados e guardas até lá. Ao dizer 'Sou eu', eles recuam e caem por terra. Jesus é levado a Anás e Caifás, enquanto Pedro o nega três vezes no pátio. Depois, diante do governador romano Pilatos, Jesus fala de um reino que não é deste mundo. Pilatos não vê culpa nele, mas o povo prefere que seja solto Barrabás.",
+  "contexto": "Os judeus estavam sob o domínio de Roma e não podiam executar ninguém por conta própria (v. 31); por isso os líderes levam Jesus ao governador Pôncio Pilatos, que governou a Judeia de 26 a 36 d.C. Anás tinha sido sumo sacerdote e continuava muito influente; Caifás, seu genro, era o sumo sacerdote daquele ano. Os líderes não entram no pretório (residência do governador) para não se contaminarem antes da Páscoa.",
+  "cronologia": "Da noite de quinta-feira até a manhã de sexta-feira, véspera da Páscoa, por volta de abril de 30 d.C. O julgamento romano começa 'de manhã cedo' (v. 28). João mostra uma parte do julgamento judaico que os outros Evangelhos não contam: o interrogatório diante de Anás.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Sou eu", "texto": "Judas chega com uma tropa e guardas, com lanternas e armas. Jesus vai ao encontro deles: 'A quem buscais?' 'A Jesus Nazareno.' 'Sou eu.' Eles recuam e caem por terra. Jesus pede que deixem os discípulos irem. Pedro corta a orelha de Malco, servo do sumo sacerdote, e Jesus o repreende: 'Não beberei eu o cálice que o Pai me deu?'" },
+    { "ref": "12–27", "titulo": "Jesus diante de Anás; Pedro no pátio", "texto": "Jesus é levado amarrado a Anás. Pedro entra no pátio com a ajuda de outro discípulo e, perguntado pela porteira, nega: 'Não sou.' Lá dentro, Jesus diz que sempre falou abertamente e leva uma bofetada. No pátio, junto ao fogo, Pedro nega mais duas vezes. E o galo canta." },
+    { "ref": "28–32", "titulo": "Levado a Pilatos", "texto": "De madrugada, levam Jesus a Pilatos. 'Que acusação trazeis contra este homem?' Os líderes dizem apenas que é um malfeitor e que precisam dos romanos para executá-lo. João vê nisso o cumprimento do que Jesus disse sobre o tipo de morte que teria: ser 'levantado', crucificado, uma execução romana." },
+    { "ref": "33–38", "titulo": "Meu reino não é deste mundo", "texto": "Pilatos pergunta: 'Tu és o Rei dos Judeus?' Jesus responde que seu reino não é deste mundo; se fosse, seus servos lutariam. Ele veio para dar testemunho da verdade, e quem é da verdade ouve sua voz. Pilatos responde com ceticismo: 'Que é a verdade?' E declara: 'Não acho nele crime algum.'" },
+    { "ref": "39–40", "titulo": "Barrabás", "texto": "Pilatos oferece soltar Jesus, segundo o costume da Páscoa. Mas o povo grita: 'Não este, mas Barrabás.' E Barrabás era um salteador." }
+  ],
+  "palavras": [
+    { "termo": "Sou eu", "original": "egō eimi", "lingua": "grego", "significado": "A mesma expressão de 'Eu sou' que Jesus usou ao longo do Evangelho. O recuo dos soldados mostra que Ele se entrega por vontade própria, não por fraqueza." },
+    { "termo": "cálice", "original": "potērion", "lingua": "grego", "significado": "No Antigo Testamento, o cálice muitas vezes representa o juízo de Deus contra o pecado (Is 51.17). Jesus aceita bebê-lo por nós." },
+    { "termo": "reino", "original": "basileia", "lingua": "grego", "significado": "Mais que um território, é o reinado de Deus. 'Não é deste mundo' não significa que não atua no mundo, mas que sua origem e seus métodos são outros." },
+    { "termo": "salteador", "original": "lēstēs", "lingua": "grego", "significado": "Podia indicar um bandido ou um rebelde armado contra Roma. Marcos diz que Barrabás tinha cometido homicídio numa revolta (Mc 15.7)." }
+  ],
+  "cristo": "Jesus está no controle mesmo quando é preso: identifica-se, protege os discípulos e escolhe beber o cálice. É o Rei verdadeiro, de um reino diferente, julgado por um governador que não reconhece a verdade diante dele. Barrabás, o culpado, é solto no lugar do inocente, um retrato do que a cruz faz por nós.",
+  "conexoes": [
+    { "ref": "2 Samuel 15.23", "texto": "Davi, traído, atravessa o ribeiro de Cedrom chorando." },
+    { "ref": "Isaías 53.7", "texto": "O servo não abriu a sua boca diante dos que o oprimiam." },
+    { "ref": "João 12.32–33", "texto": "Jesus disse de que morte havia de morrer." },
+    { "ref": "Daniel 7.13–14", "texto": "O Filho do Homem recebe um reino eterno." },
+    { "ref": "1 Pedro 3.18", "texto": "O justo pelos injustos, para nos levar a Deus." }
+  ],
+  "reflexao": [
+    "Pedro jurou fidelidade e falhou. Em que situações você também se sente fraco para confessar Jesus?",
+    "Jesus disse que seu reino não usa espadas. Como isso desafia o modo como defendemos nossa fé?",
+    "Pilatos estava diante da Verdade e perguntou 'que é a verdade?'. Como você responderia?"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "resumo": "O capítulo começa com uma mulher pega em adultério e levada a Jesus para ser condenada; Ele a livra dos acusadores e a manda não pecar mais. Depois, no templo, Jesus declara: 'Eu sou a luz do mundo.' Segue um debate intenso sobre quem é seu Pai, sobre verdade e liberdade, e sobre Abraão, que termina com a afirmação mais ousada de Jesus: 'Antes que Abraão existisse, eu sou.'",
+  "contexto": "A Lei de Moisés previa a morte para os dois envolvidos em adultério (Lv 20.10), mas os acusadores trazem só a mulher, o que mostra que queriam usar o caso como armadilha. Se Jesus mandasse soltá-la, desprezaria a Lei; se mandasse apedrejar, iria contra Roma, que reservava a si o direito de executar. O discurso da luz acontece no tesouro do templo, perto dos grandes candelabros acesos durante a Festa dos Tabernáculos.",
+  "cronologia": "Continuação da Festa dos Tabernáculos de João 7, por volta de outubro de 29 d.C., no templo de Jerusalém. A tensão com os líderes cresce até a tentativa de apedrejamento no fim do capítulo.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Quem não tem pecado", "texto": "Jesus se inclina e escreve no chão. Diante da insistência, responde: 'Aquele que dentre vós está sem pecado seja o primeiro que atire pedra contra ela.' Um a um, começando pelos mais velhos, todos vão embora. Jesus, o único sem pecado, não a condena; mas também não ignora o pecado: 'Vai-te, e não peques mais.'" },
+    { "ref": "12–20", "titulo": "A luz do mundo", "texto": "'Eu sou a luz do mundo; quem me segue não andará em trevas, mas terá a luz da vida.' Os fariseus dizem que um testemunho sobre si mesmo não vale. Jesus responde que Ele sabe de onde veio e para onde vai, e que o Pai também testemunha dele. Ninguém o prende, porque sua hora ainda não havia chegado." },
+    { "ref": "21–30", "titulo": "Se não crerdes que Eu Sou", "texto": "Jesus avisa: 'Se não crerdes que eu sou, morrereis em vossos pecados.' Quando perguntam 'Quem és tu?', Ele diz que, quando levantarem o Filho do Homem, saberão que 'Eu sou'. Muitos creem nele ao ouvir isso." },
+    { "ref": "31–47", "titulo": "A verdade vos libertará", "texto": "Aos que creram, Jesus diz: se permanecerem na sua palavra, conhecerão a verdade, e a verdade os libertará. Eles se ofendem: nunca foram escravos de ninguém. Jesus explica: quem comete pecado é escravo do pecado, mas, se o Filho os libertar, serão verdadeiramente livres. Ser descendente de Abraão não basta; os atos mostram quem é o pai de cada um." },
+    { "ref": "48–59", "titulo": "Antes de Abraão, Eu Sou", "texto": "Acusam Jesus de ser samaritano e endemoninhado. Ele diz que quem guarda sua palavra nunca verá a morte, e que Abraão se alegrou por ver o seu dia. 'Ainda não tens cinquenta anos, e viste Abraão?' A resposta: 'Antes que Abraão existisse, eu sou.' Eles entendem que Jesus usa para si o nome de Deus e pegam pedras para matá-lo." }
+  ],
+  "palavras": [
+    { "termo": "Eu sou", "original": "egō eimi", "lingua": "grego", "significado": "No v. 58, Jesus não diz 'eu era', mas 'eu sou', usando a forma do nome de Deus em Êxodo 3.14 ('EU SOU O QUE SOU'). Por isso os ouvintes reagem como diante de uma blasfêmia." },
+    { "termo": "luz do mundo", "original": "to phōs tou kosmou", "lingua": "grego", "significado": "Lembra a coluna de fogo que guiava Israel no deserto, celebrada com os candelabros da festa. Jesus é a luz que guia não só Israel, mas o mundo." },
+    { "termo": "verdade", "original": "alētheia", "lingua": "grego", "significado": "Em João, a verdade não é só uma ideia correta, mas a realidade de Deus revelada em Jesus (Jo 14.6). Conhecer a verdade é conhecê-lo." },
+    { "termo": "escravo", "original": "doulos", "lingua": "grego", "significado": "Jesus usa a escravidão como imagem do pecado: algo que domina a pessoa, não apenas um erro ocasional." }
+  ],
+  "cristo": "Jesus é o juiz justo que perdoa sem fingir que o pecado não existe, a luz do mundo, o Filho que liberta de verdade e o eterno 'Eu Sou', que existia antes de Abraão. O 'levantar' do Filho do Homem (v. 28) aponta mais uma vez para a cruz.",
+  "conexoes": [
+    { "ref": "Êxodo 3.14", "texto": "Deus revela seu nome a Moisés: 'EU SOU O QUE SOU'." },
+    { "ref": "Êxodo 13.21–22", "texto": "A coluna de fogo guiando Israel à noite." },
+    { "ref": "Isaías 9.2", "texto": "O povo que andava em trevas viu uma grande luz." },
+    { "ref": "Gênesis 22.8, 14", "texto": "Abraão confia que Deus proverá o cordeiro." },
+    { "ref": "Romanos 6.16–18", "texto": "Escravos do pecado ou servos da justiça." }
+  ],
+  "debate": "O relato da mulher adúltera (Jo 7.53–8.11) não aparece nos manuscritos gregos mais antigos de João, e em alguns aparece em outro lugar. Por isso muitas Bíblias o colocam entre colchetes. Muitos estudiosos, inclusive evangélicos, entendem que é um episódio verdadeiro da vida de Jesus, preservado pela tradição e incluído aqui depois. É um caso que as próprias Bíblias sinalizam com transparência.",
+  "reflexao": [
+    "Na história da mulher, com quem você mais se identifica: com ela ou com os acusadores?",
+    "Jesus disse 'nem eu te condeno' e 'não peques mais'. Por que precisamos ouvir as duas frases?",
+    "De que forma o pecado ainda tenta escravizar você, e o que significa ser 'verdadeiramente livre'?"
+  ]
+}

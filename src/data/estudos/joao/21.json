@@ -1,0 +1,30 @@
+{
+  "resumo": "Depois da ressurreição, sete discípulos voltam a pescar no mar da Galileia e passam a noite sem pegar nada. De manhã, Jesus, na praia, manda lançar a rede do lado direito, e ela se enche com 153 peixes grandes. Ele prepara um café da manhã para eles. Depois pergunta três vezes a Pedro: 'Amas-me?' e três vezes o comissiona: 'Apascenta as minhas ovelhas.' Anuncia como Pedro morreria e termina com o chamado: 'Segue-me.'",
+  "contexto": "Pedro, André, Tiago e João eram pescadores antes de seguir Jesus. Pescava-se à noite, com redes, no mar da Galileia (também chamado Tiberíades). Pedro tinha negado Jesus três vezes junto a uma fogueira de brasas (Jo 18.18); agora, junto a outra fogueira de brasas, ele é restaurado. O capítulo também corrige um boato que circulava entre os cristãos: que o discípulo amado não morreria.",
+  "cronologia": "Algum tempo depois da ressurreição, durante os 40 dias em que Jesus apareceu aos discípulos antes de subir ao céu (At 1.3). É a terceira aparição aos discípulos em grupo narrada por João (v. 14). A morte de Pedro anunciada nos vv. 18–19 aconteceu décadas depois; segundo a tradição, ele foi crucificado em Roma por volta de 64–67 d.C.",
+  "secoes": [
+    { "ref": "1–14", "titulo": "A rede cheia", "texto": "Pedro diz 'vou pescar', e outros vão com ele. Nada pegam a noite toda. Ao amanhecer, um homem na praia pergunta se têm algo para comer e manda lançar a rede do lado direito. A rede fica tão cheia que não conseguem puxá-la. O discípulo amado reconhece: 'É o Senhor!' Pedro se joga na água. Na praia, Jesus já tem brasas, peixe e pão, e diz: 'Vinde, comei.'" },
+    { "ref": "15–19", "titulo": "Amas-me?", "texto": "Depois de comerem, Jesus pergunta a Pedro: 'Simão, filho de Jonas, amas-me mais do que estes?' Três vezes Ele pergunta, e três vezes Pedro responde que sim, entristecido na terceira. A cada resposta, Jesus lhe confia o cuidado do rebanho. Anuncia que, na velhice, Pedro estenderia as mãos e seria levado para onde não queria, indicando sua morte para glória de Deus. E diz: 'Segue-me.'" },
+    { "ref": "20–23", "titulo": "Que te importa?", "texto": "Pedro vê o discípulo amado e pergunta: 'E deste, que será?' Jesus responde: 'Se eu quero que ele fique até que eu venha, que te importa a ti? Segue-me tu.' João esclarece que Jesus não disse que esse discípulo não morreria." },
+    { "ref": "24–25", "titulo": "O testemunho verdadeiro", "texto": "O discípulo amado é quem testemunha e escreveu essas coisas, e seu testemunho é verdadeiro. Jesus fez tantas outras coisas que, se fossem escritas, nem o mundo inteiro caberia os livros." }
+  ],
+  "palavras": [
+    { "termo": "amas", "original": "agapaō / phileō", "lingua": "grego", "significado": "Nas duas primeiras perguntas, Jesus usa agapaō; Pedro responde com phileō; na terceira, Jesus também usa phileō. Alguns veem nisso uma diferença de intensidade; muitos estudiosos entendem que João alterna os verbos como sinônimos, por estilo. Em todo caso, o ponto central é a tripla pergunta, que corresponde à tripla negação." },
+    { "termo": "brasas", "original": "anthrakia", "lingua": "grego", "significado": "Esta palavra aparece só duas vezes no Novo Testamento: na fogueira onde Pedro negou Jesus (Jo 18.18) e aqui. A cena da restauração repete o cenário da queda." },
+    { "termo": "apascenta", "original": "boske / poimaine", "lingua": "grego", "significado": "'Alimenta' e 'pastoreia'. O Bom Pastor (Jo 10) confia suas ovelhas a Pedro, que depois escreveria aos líderes: 'Apascentai o rebanho de Deus' (1Pe 5.2)." },
+    { "termo": "Segue-me", "original": "akolouthei moi", "lingua": "grego", "significado": "O mesmo chamado do início (Jo 1.43). Depois de tudo, inclusive da falha, o convite de Jesus continua o mesmo." }
+  ],
+  "cristo": "O Senhor ressuscitado continua cuidando dos seus de forma concreta: providencia peixes, acende o fogo e serve o café. Ele não descarta Pedro por sua falha, mas o restaura e o envia como pastor. Jesus é o Senhor da missão, que dá fruto quando obedecemos à sua palavra.",
+  "conexoes": [
+    { "ref": "Lucas 5.1–11", "texto": "A primeira pesca milagrosa, no chamado de Pedro." },
+    { "ref": "João 18.15–27", "texto": "As três negações junto à fogueira." },
+    { "ref": "1 Pedro 5.1–4", "texto": "Pedro exorta os líderes a pastorear o rebanho." },
+    { "ref": "2 Pedro 1.14", "texto": "Pedro sabe que em breve deixará seu corpo, como Jesus lhe anunciou." },
+    { "ref": "Atos 2.14–41", "texto": "O Pedro restaurado prega no Pentecostes." }
+  ],
+  "reflexao": [
+    "Depois de uma falha, você tende a 'voltar a pescar', voltar à vida antiga? Como Jesus vem ao seu encontro?",
+    "Se Jesus perguntasse hoje 'Amas-me?', o que você responderia, e o que essa resposta mudaria na sua semana?",
+    "Você se compara com o caminho dos outros, como Pedro fez? Ouça o 'segue-me tu'."
+  ]
+}

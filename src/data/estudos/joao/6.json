@@ -1,0 +1,33 @@
+{
+  "resumo": "Jesus alimenta mais de cinco mil pessoas com cinco pães e dois peixes e, à noite, anda sobre o mar. No dia seguinte, a multidão o procura querendo mais pão, e Ele se apresenta como 'o pão da vida', que desceu do céu. Suas palavras duras escandalizam muitos, que o abandonam; mas Pedro declara: 'Senhor, para quem iremos nós? Tu tens as palavras da vida eterna.'",
+  "contexto": "Os judeus lembravam do maná, o pão que Deus deu a Israel no deserto por meio de Moisés, e esperavam que o Messias repetisse esse milagre. Também se esperava um 'profeta como Moisés' (Dt 18.15). A multidão quer fazer Jesus rei à força (v. 15): o povo vivia sob o domínio romano e sonhava com um libertador político. Jesus recusa esse tipo de reino.",
+  "cronologia": "Perto da Páscoa (v. 4), provavelmente em 29 d.C., cerca de um ano antes da crucificação. A multiplicação acontece do lado leste do mar da Galileia (também chamado de Tiberíades), e o discurso do pão da vida é feito na sinagoga de Cafarnaum (v. 59). É o único milagre, além da ressurreição, narrado nos quatro Evangelhos.",
+  "secoes": [
+    { "ref": "1–15", "titulo": "Cinco pães e dois peixes", "texto": "Diante da multidão faminta, Jesus testa Filipe: onde comprar pão? Filipe calcula que nem 200 denários (quase o salário de 200 dias) dariam. André encontra um menino com cinco pães de cevada, o pão dos pobres, e dois peixinhos. Jesus dá graças e todos comem à vontade; sobram doze cestos. O povo quer fazê-lo rei, e Jesus se retira sozinho para o monte." },
+    { "ref": "16–21", "titulo": "Sou eu, não temais", "texto": "À noite, os discípulos atravessam o mar com vento forte. Veem Jesus andando sobre as águas e ficam com medo. Ele diz: 'Sou eu, não temais.' Quando o recebem no barco, chegam logo ao destino." },
+    { "ref": "22–40", "titulo": "Eu sou o pão da vida", "texto": "A multidão encontra Jesus em Cafarnaum. Ele diz que o procuram só porque comeram pão até se fartar. Pedem um sinal como o maná, e Jesus responde: o verdadeiro pão do céu é Ele mesmo. 'Eu sou o pão da vida; quem vem a mim não terá fome, e quem crê em mim nunca terá sede.' Todo o que o Pai lhe dá virá a Ele, e Ele não o lançará fora." },
+    { "ref": "41–59", "titulo": "Comer a carne e beber o sangue", "texto": "Os judeus murmuram: não é este o filho de José? Jesus vai mais fundo: o pão que Ele dará é a sua carne, entregue pela vida do mundo. Quem come sua carne e bebe seu sangue tem a vida eterna e permanece nele. A linguagem é forte de propósito: não basta admirar Jesus; é preciso recebê-lo por inteiro, contando com sua morte." },
+    { "ref": "60–71", "titulo": "A quem iremos?", "texto": "Muitos discípulos acham duro esse ensino e desistem de segui-lo. Jesus explica que suas palavras são espírito e vida. Pergunta aos doze se também querem ir. Pedro responde por todos com uma das confissões mais belas da Bíblia. Mesmo assim, Jesus sabe que um deles, Judas, o trairia." }
+  ],
+  "palavras": [
+    { "termo": "pão da vida", "original": "artos tēs zōēs", "lingua": "grego", "significado": "É o primeiro dos sete 'Eu sou' com imagem no Evangelho de João. Pão era o alimento básico de cada dia: Jesus diz que é tão essencial quanto isso." },
+    { "termo": "Sou eu", "original": "egō eimi", "lingua": "grego", "significado": "No mar (v. 20), a frase significa 'sou eu', mas também lembra o nome de Deus. No Antigo Testamento, só Deus 'anda sobre as ondas do mar' (Jó 9.8)." },
+    { "termo": "comer", "original": "trōgō", "lingua": "grego", "significado": "A partir do v. 54, João troca o verbo comum por este, que significa 'mastigar'. A palavra deixa a imagem ainda mais concreta e chocante." },
+    { "termo": "maná", "original": "mān", "lingua": "hebraico", "significado": "Vem da pergunta 'man hu?', 'que é isto?' (Êx 16.15). O maná alimentava por um dia; o pão que Jesus dá alimenta para a eternidade." },
+    { "termo": "escandalizar", "original": "skandalizō", "lingua": "grego", "significado": "Literalmente 'fazer tropeçar'. O ensino de Jesus foi uma pedra de tropeço para muitos (v. 61)." }
+  ],
+  "cristo": "Jesus é o novo e maior Moisés: alimenta o povo no deserto, atravessa as águas e dá o verdadeiro pão do céu. Ao falar de entregar sua carne 'pela vida do mundo' (v. 51), Ele aponta para a cruz. Recebê-lo pela fé é a única forma de ter vida eterna.",
+  "conexoes": [
+    { "ref": "Êxodo 16", "texto": "O maná no deserto." },
+    { "ref": "2 Reis 4.42–44", "texto": "Eliseu alimenta cem homens com vinte pães de cevada, e sobra." },
+    { "ref": "Salmo 77.19", "texto": "O caminho de Deus pelo mar e pelas grandes águas." },
+    { "ref": "Isaías 55.1–3", "texto": "'Por que gastais o dinheiro naquilo que não é pão?'" },
+    { "ref": "1 Coríntios 11.23–26", "texto": "A Ceia do Senhor: o pão e o cálice." }
+  ],
+  "debate": "Os cristãos leem os versículos 51–58 de formas diferentes. Católicos e ortodoxos veem aqui um ensino direto sobre a Eucaristia. Muitos evangélicos entendem que 'comer e beber' é uma imagem de crer e receber Cristo pela fé (compare o v. 35 com o v. 54), embora muitos reconheçam que o texto também ilumina o sentido da Ceia do Senhor. Todas as leituras concordam que a vida vem da morte de Jesus.",
+  "reflexao": [
+    "Você tem buscado Jesus pelo que Ele dá, ou por quem Ele é?",
+    "O que você tem colocado diante dele, mesmo parecendo pouco como cinco pães e dois peixes?",
+    "Quando o ensino de Jesus fica difícil, o que faz você continuar? Responda com a pergunta de Pedro."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "resumo": "Num sábado, em Jerusalém, Jesus cura um homem doente havia 38 anos junto ao tanque de Betesda. Os líderes religiosos se revoltam porque a cura foi num sábado e porque Jesus chama Deus de 'meu Pai', fazendo-se igual a Deus. Jesus responde com um longo discurso sobre sua relação com o Pai e sobre as testemunhas que confirmam quem Ele é.",
+  "contexto": "O tanque de Betesda ficava ao norte do templo, perto da Porta das Ovelhas. Arqueólogos encontraram ali um grande tanque com cinco pórticos (colunatas), como João descreve. O sábado era o sinal da aliança de Israel, e os mestres da época tinham criado muitas regras sobre o que era 'trabalho'; carregar uma esteira estava proibido. Mas eles mesmos reconheciam que Deus continua agindo no sábado, sustentando o mundo.",
+  "cronologia": "João fala apenas de 'uma festa dos judeus' (v. 1), sem dizer qual. Por isso a data é incerta: provavelmente por volta de 28 d.C., no começo do ministério. É a partir daqui que João registra a decisão dos líderes de perseguir e matar Jesus (v. 16–18).",
+  "secoes": [
+    { "ref": "1–9", "titulo": "Levanta-te e anda", "texto": "Muitos doentes esperavam junto ao tanque que a água se agitasse. Jesus vê um homem doente havia 38 anos e pergunta: 'Queres ficar são?' O homem fala de sua impotência: não tem ninguém que o ajude a entrar na água. Jesus manda: 'Levanta-te, toma o teu leito, e anda.' E imediatamente ele fica curado." },
+    { "ref": "10–18", "titulo": "Polêmica sobre o sábado", "texto": "Os líderes reclamam porque o homem carrega a esteira no sábado. Depois, Jesus o encontra no templo e o adverte a não pecar mais. Quando os líderes descobrem quem o curou, passam a perseguir Jesus. Ele responde: 'Meu Pai trabalha até agora, e eu trabalho também.' Eles entendem bem: Ele se fazia igual a Deus." },
+    { "ref": "19–30", "titulo": "O Filho faz o que vê o Pai", "texto": "Jesus explica sua relação única com o Pai: o Filho não faz nada por conta própria, mas o que vê o Pai fazer. O Pai ama o Filho e lhe deu autoridade para dar vida e para julgar. Quem ouve sua palavra e crê já passou da morte para a vida. Virá a hora em que os mortos ouvirão sua voz e ressuscitarão." },
+    { "ref": "31–47", "titulo": "As testemunhas de Jesus", "texto": "Como num tribunal, Jesus apresenta testemunhas: João Batista, as obras que Ele faz, o próprio Pai e as Escrituras. 'Examinais as Escrituras... e são elas que de mim testificam.' O problema não é falta de prova, mas de disposição: eles buscam a aprovação uns dos outros, e não a de Deus. Até Moisés, em quem confiam, escreveu sobre Jesus." }
+  ],
+  "palavras": [
+    { "termo": "Betesda", "original": "Bēthesda", "lingua": "aramaico", "significado": "Provavelmente 'casa da misericórdia'. Os manuscritos trazem variações do nome, mas a ironia é bonita: no lugar chamado misericórdia, a misericórdia de verdade chega com Jesus." },
+    { "termo": "trabalha", "original": "ergazomai", "lingua": "grego", "significado": "Jesus usa o mesmo verbo para o Pai e para si mesmo. Se Deus não para de sustentar e dar vida no sábado, o Filho também não." },
+    { "termo": "juízo", "original": "krisis", "lingua": "grego", "significado": "Pode significar julgamento e também condenação. Jesus diz que quem crê 'não entra em condenação' (v. 24)." },
+    { "termo": "testemunho", "original": "martyria", "lingua": "grego", "significado": "Palavra de tribunal: declaração que confirma um fato. É um tema central em João, e daí vem a palavra 'mártir'." }
+  ],
+  "cristo": "Jesus se apresenta como o Filho igual ao Pai em honra (v. 23), aquele que dá vida e que julgará todos, e como o centro das Escrituras: Moisés e os profetas falam dele (v. 39, 46). O homem curado depois de 38 anos é uma imagem do que Ele faz por quem não tem forças para se salvar.",
+  "conexoes": [
+    { "ref": "Gênesis 2.2–3", "texto": "O descanso de Deus no sétimo dia." },
+    { "ref": "Deuteronômio 2.14", "texto": "Os 38 anos de Israel vagando no deserto." },
+    { "ref": "Daniel 12.2", "texto": "Muitos que dormem no pó da terra ressuscitarão." },
+    { "ref": "Lucas 24.27", "texto": "Jesus explica o que Moisés e os profetas diziam a seu respeito." }
+  ],
+  "debate": "O final do v. 3 e o v. 4 (o anjo que agitava a água e curava o primeiro que entrasse) não aparecem nos manuscritos gregos mais antigos. Muitas traduções os colocam entre colchetes ou em nota de rodapé. Muitos estudiosos entendem que foram acrescentados depois, para explicar a crença popular do lugar. Seja como for, o relato deixa claro que quem cura é Jesus, não o tanque.",
+  "reflexao": [
+    "Jesus perguntou: 'Queres ficar são?' Existe algo em que você se acostumou a viver sem esperar mudança?",
+    "É possível ler a Bíblia e não chegar a Jesus (v. 39–40)? Como evitar isso?",
+    "De quem é a aprovação que você mais busca (v. 44)?"
+  ]
+}

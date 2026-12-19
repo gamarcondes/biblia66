@@ -1,0 +1,31 @@
+{
+  "resumo": "Pilatos manda açoitar Jesus; os soldados o coroam de espinhos e zombam dele. Apresentado ao povo ('Eis o homem!'), Jesus é rejeitado: 'Não temos rei senão César.' Pilatos o entrega para ser crucificado. No Gólgota, sobre a cruz, a placa diz 'Jesus Nazareno, Rei dos Judeus'. Jesus entrega sua mãe aos cuidados do discípulo amado, diz 'Está consumado' e morre. José de Arimateia e Nicodemos o sepultam num túmulo novo.",
+  "contexto": "A crucificação era a pena mais cruel e humilhante de Roma, reservada a escravos e rebeldes. O açoite romano, com tiras de couro com pedaços de osso ou metal, podia ser mortal por si só. O condenado carregava a trave da cruz até o local da execução. Uma placa indicava o crime. Os romanos costumavam deixar os corpos na cruz, mas a lei judaica pedia o sepultamento no mesmo dia (Dt 21.22–23), ainda mais antes de um sábado de festa.",
+  "cronologia": "Sexta-feira, 'dia da preparação da Páscoa', por volta da hora sexta (meio-dia, v. 14), provavelmente em abril de 30 d.C. Jesus morre enquanto, no templo, se preparavam os cordeiros da Páscoa. É sepultado antes do pôr do sol, quando começava o sábado.",
+  "secoes": [
+    { "ref": "1–16", "titulo": "Eis o homem", "texto": "Pilatos açoita Jesus; os soldados o vestem de púrpura, colocam uma coroa de espinhos e o esbofeteiam. Pilatos o mostra ao povo, talvez esperando compaixão: 'Eis o homem!' Mas gritam: 'Crucifica-o!' Quando ouve que Jesus se diz Filho de Deus, Pilatos fica com mais medo. Jesus diz que Pilatos não teria autoridade se não lhe fosse dada do alto. Sob a pressão ('se o soltas, não és amigo de César'), Pilatos cede. Os sacerdotes declaram: 'Não temos rei, senão César.'" },
+    { "ref": "17–27", "titulo": "No lugar da Caveira", "texto": "Jesus carrega a cruz até o Gólgota e é crucificado entre dois homens. A placa, em hebraico, latim e grego, anuncia ao mundo: 'Rei dos Judeus.' Os soldados repartem suas roupas e sorteiam a túnica sem costura, cumprindo o Salmo 22. Perto da cruz, Jesus confia Maria ao discípulo amado: 'Eis aí tua mãe.'" },
+    { "ref": "28–30", "titulo": "Está consumado", "texto": "Sabendo que tudo estava cumprido, Jesus diz: 'Tenho sede.' Dão-lhe vinagre num ramo de hissopo. Ele diz: 'Está consumado', inclina a cabeça e entrega o espírito. Não é um grito de derrota, mas de missão cumprida." },
+    { "ref": "31–37", "titulo": "Nenhum osso quebrado", "texto": "Para apressar a morte antes do sábado, os soldados quebram as pernas dos outros dois crucificados. Jesus já está morto; não quebram suas pernas, mas um soldado fura seu lado com uma lança, e sai sangue e água. João insiste que viu isso e testemunha, para que creiamos. Cumprem-se as Escrituras sobre o cordeiro da Páscoa e sobre o traspassado." },
+    { "ref": "38–42", "titulo": "O sepultamento", "texto": "José de Arimateia, discípulo em segredo, pede o corpo a Pilatos. Nicodemos, o mesmo que tinha ido a Jesus de noite, traz cerca de 30 kg de mirra e aloés, um sepultamento de rei. Envolvem o corpo em lençóis e o colocam num sepulcro novo num jardim perto dali." }
+  ],
+  "palavras": [
+    { "termo": "Está consumado", "original": "tetelestai", "lingua": "grego", "significado": "'Está terminado', 'está pago', 'está completo'. A palavra aparecia em recibos com o sentido de 'pago integralmente'. A obra que o Pai deu a Jesus estava completa." },
+    { "termo": "Gólgota", "original": "Gulgaltā", "lingua": "aramaico", "significado": "'Lugar da Caveira'. Em latim, Calvaria, de onde vem 'Calvário'. Ficava fora dos muros de Jerusalém, perto de uma estrada." },
+    { "termo": "Eis o homem", "original": "Idou ho anthrōpos", "lingua": "grego", "significado": "Pilatos queria mostrar um homem humilhado e inofensivo. João vê mais: ali está o homem verdadeiro, o segundo Adão." },
+    { "termo": "hissopo", "original": "hyssōpos", "lingua": "grego", "significado": "A planta usada para passar o sangue do cordeiro nos batentes das portas na primeira Páscoa (Êx 12.22). Mais um detalhe que liga Jesus ao cordeiro pascal." }
+  ],
+  "cristo": "Jesus é o Rei coroado de espinhos, o cordeiro da Páscoa de quem nenhum osso é quebrado, o traspassado de Zacarias e o justo sofredor do Salmo 22. Na cruz, Ele completa a obra da salvação. Mesmo morrendo, cuida da mãe. E é sepultado com honra de rei.",
+  "conexoes": [
+    { "ref": "Salmo 22.16–18", "texto": "Traspassaram minhas mãos; repartem minhas vestes." },
+    { "ref": "Êxodo 12.46", "texto": "Do cordeiro da Páscoa não se quebraria osso." },
+    { "ref": "Zacarias 12.10", "texto": "Olharão para aquele a quem traspassaram." },
+    { "ref": "Isaías 53.5, 9", "texto": "Traspassado pelas nossas transgressões; sepultado com o rico." },
+    { "ref": "Hebreus 10.12–14", "texto": "Com uma única oferta, aperfeiçoou para sempre os santificados." }
+  ],
+  "reflexao": [
+    "O que significa para você que Jesus disse 'Está consumado'? Há algo que você ainda tenta 'pagar' sozinho?",
+    "Pilatos e os sacerdotes cederam à pressão política. Onde você é tentado a trocar a verdade pela conveniência?",
+    "José e Nicodemos deixaram de ser discípulos 'em segredo'. O que isso inspira em você?"
+  ]
+}

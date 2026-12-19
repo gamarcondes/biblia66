@@ -1,0 +1,31 @@
+{
+  "resumo": "Jesus transforma água em vinho numa festa de casamento em Caná, o primeiro de seus 'sinais', e seus discípulos creem nele. Depois, em Jerusalém, Ele expulsa os comerciantes do templo e fala do templo do seu corpo, que seria destruído e levantado em três dias.",
+  "contexto": "Casamentos judeus duravam até uma semana, e a hospitalidade era uma questão de honra: deixar faltar vinho seria uma vergonha pública para a família. As talhas de pedra eram usadas para a purificação ritual, um costume de lavar mãos e utensílios. No templo, vendiam-se animais para os sacrifícios e trocava-se dinheiro romano pela moeda aceita no templo; esse comércio ocupava o pátio onde os não judeus podiam orar.",
+  "cronologia": "Logo depois do chamado dos primeiros discípulos, por volta de 27 d.C. Caná ficava na Galileia, perto de Nazaré. A cena do templo acontece na primeira Páscoa do ministério de Jesus narrada por João. O v. 20 diz que o templo estava em construção havia 46 anos: Herodes começou a reforma por volta de 20–19 a.C., o que nos leva a cerca de 27–28 d.C.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "O vinho novo de Caná", "texto": "O vinho acaba e Maria avisa Jesus. Ele responde que sua 'hora' ainda não chegou, mas Maria diz aos servos: 'Fazei tudo quanto ele vos disser.' Jesus manda encher seis talhas de água, cerca de 600 litros, e a água vira um vinho melhor que o primeiro. João chama isso de sinal: um milagre que aponta para quem Jesus é. A alegria e a fartura do Messias chegaram." },
+    { "ref": "12", "titulo": "Alguns dias em Cafarnaum", "texto": "Jesus desce com a família e os discípulos para Cafarnaum, à beira do mar da Galileia, que depois se tornaria a base do seu ministério." },
+    { "ref": "13–22", "titulo": "Zelo pela casa de Deus", "texto": "Na Páscoa, Jesus faz um chicote de cordas, expulsa os vendedores e derruba as mesas dos cambistas: 'Não façais da casa de meu Pai casa de negócio.' Quando pedem um sinal de autoridade, Ele diz: 'Derribai este templo, e em três dias o levantarei.' Só depois da ressurreição os discípulos entenderam que Ele falava do próprio corpo." },
+    { "ref": "23–25", "titulo": "Uma fé superficial", "texto": "Muitos creram ao ver os sinais, mas Jesus não se confiava a eles, porque conhecia o coração humano. Há uma fé que se impressiona com milagres sem se entregar de verdade." }
+  ],
+  "palavras": [
+    { "termo": "sinal", "original": "sēmeion", "lingua": "grego", "significado": "João não chama os milagres de 'prodígios', mas de 'sinais': placas que apontam para algo maior. O Evangelho é organizado em torno de sete sinais, e este é o primeiro." },
+    { "termo": "Mulher", "original": "gynai", "lingua": "grego", "significado": "Soa estranho em português, mas era uma forma respeitosa de tratamento. Jesus usa a mesma palavra para falar com Maria na cruz (Jo 19.26)." },
+    { "termo": "hora", "original": "hōra", "lingua": "grego", "significado": "Em João, 'a hora' de Jesus é o momento da sua morte e glorificação. Ela 'ainda não chegou' aqui e só 'chega' em João 12.23." },
+    { "termo": "templo", "original": "naos", "lingua": "grego", "significado": "No v. 19 João usa a palavra para o santuário, o lugar da presença de Deus. Jesus diz que essa presença agora está nele." }
+  ],
+  "cristo": "O vinho abundante aponta para as promessas da era do Messias, quando 'os montes destilarão mosto' (Am 9.13). As talhas da purificação ritual dão lugar a algo novo e melhor. No templo, Jesus se revela como o verdadeiro lugar de encontro com Deus: o santuário que seria destruído na cruz e levantado na ressurreição.",
+  "conexoes": [
+    { "ref": "Isaías 25.6", "texto": "O banquete de vinhos excelentes que Deus prepara para todos os povos." },
+    { "ref": "Amós 9.13–14", "texto": "Fartura de vinho como sinal da restauração." },
+    { "ref": "Salmo 69.9", "texto": "'O zelo da tua casa me consumirá', lembrado pelos discípulos." },
+    { "ref": "Malaquias 3.1–3", "texto": "O Senhor que vem repentinamente ao seu templo para purificar." },
+    { "ref": "Marcos 11.15–17", "texto": "A purificação do templo narrada na última semana." }
+  ],
+  "debate": "Mateus, Marcos e Lucas contam a purificação do templo na última semana de Jesus; João a coloca no início. Alguns estudiosos entendem que aconteceram duas purificações; outros, que João organizou o relato por tema, para mostrar logo no começo que Jesus substitui o templo. As duas leituras são comuns entre evangélicos.",
+  "reflexao": [
+    "Maria disse: 'Fazei tudo quanto ele vos disser.' Há algo que Jesus está pedindo e você ainda não fez?",
+    "O que, na sua vida ou na sua igreja, ocupa o lugar que deveria ser de oração?",
+    "Sua fé está presa aos 'sinais' que você vê, ou à pessoa de Jesus?"
+  ]
+}

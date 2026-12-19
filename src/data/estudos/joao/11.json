@@ -1,0 +1,31 @@
+{
+  "resumo": "Lázaro, amigo de Jesus, adoece e morre em Betânia. Jesus chega quatro dias depois, consola Marta com as palavras 'Eu sou a ressurreição e a vida', chora com Maria e, diante do túmulo, chama Lázaro para fora, e ele sai vivo. O maior dos sinais leva muitos a crer, mas também faz os líderes decidirem matar Jesus.",
+  "contexto": "Betânia ficava a cerca de 3 km de Jerusalém. Marta, Maria e Lázaro eram amigos próximos de Jesus (Lc 10.38–42). Os judeus sepultavam no mesmo dia, em cavernas fechadas com uma pedra. Havia uma crença popular de que a alma rondava o corpo por três dias; no quarto dia, a morte era vista como definitiva e a decomposição já começava. O luto público incluía choro, visitas e até carpideiras.",
+  "cronologia": "No inverno ou começo da primavera de 30 d.C., poucas semanas antes da última Páscoa. Jesus estava além do Jordão (Jo 10.40) e volta à Judeia sabendo do risco. Depois do Sinédrio decidir matá-lo, Ele se retira para Efraim, perto do deserto, até a Páscoa.",
+  "secoes": [
+    { "ref": "1–16", "titulo": "Aquele que amas está doente", "texto": "As irmãs mandam avisar: 'Senhor, eis que está enfermo aquele que tu amas.' Jesus ama os três, e mesmo assim espera dois dias antes de ir. Diz que a doença é 'para glória de Deus'. Os discípulos temem voltar à Judeia, onde quiseram apedrejá-lo. Tomé diz, com coragem e pessimismo: 'Vamos nós também, para morrermos com ele.'" },
+    { "ref": "17–27", "titulo": "Eu sou a ressurreição e a vida", "texto": "Marta vai ao encontro de Jesus: 'Se tu estivesses aqui, meu irmão não teria morrido.' Ela crê na ressurreição no último dia. Jesus a traz para o presente: 'Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá.' E pergunta: 'Crês tu isto?' Marta faz uma grande confissão: Ele é o Cristo, o Filho de Deus." },
+    { "ref": "28–37", "titulo": "Jesus chorou", "texto": "Maria se lança aos pés de Jesus com as mesmas palavras de Marta. Ao vê-la chorando, Jesus se comove profundamente e se perturba. Pergunta onde puseram Lázaro e chora. Uns dizem: 'Vede como o amava.' Outros questionam por que não impediu a morte." },
+    { "ref": "38–44", "titulo": "Lázaro, sai para fora", "texto": "Jesus manda tirar a pedra. Marta hesita: já cheira mal, são quatro dias. Jesus lembra: se crer, verá a glória de Deus. Ele ora em voz alta ao Pai, para que o povo creia, e clama: 'Lázaro, sai para fora.' O morto sai, com as faixas do sepultamento. 'Desligai-o, e deixai-o ir.'" },
+    { "ref": "45–57", "titulo": "Um morre pelo povo", "texto": "Muitos creem, mas outros avisam os fariseus. O Sinédrio se reúne com medo de que os romanos destruam o templo e a nação. O sumo sacerdote Caifás diz que convém que um homem morra pelo povo. João mostra a ironia: sem saber, Caifás profetizou que Jesus morreria pela nação e para reunir os filhos de Deus dispersos. A partir dali, planejam matá-lo." }
+  ],
+  "palavras": [
+    { "termo": "ressurreição", "original": "anastasis", "lingua": "grego", "significado": "'Levantar-se de novo'. Marta pensava num evento futuro; Jesus diz que a ressurreição é uma pessoa: Ele mesmo." },
+    { "termo": "comoveu-se", "original": "embrimaomai", "lingua": "grego", "significado": "Uma palavra forte, que indica indignação profunda, quase um bufar de revolta. Diante do túmulo, Jesus não sente só tristeza, mas também revolta contra a morte." },
+    { "termo": "chorou", "original": "dakryō", "lingua": "grego", "significado": "'Derramar lágrimas', um choro silencioso, diferente do lamento barulhento das carpideiras. É o versículo mais curto da Bíblia em muitas traduções (v. 35)." },
+    { "termo": "convém", "original": "sympherei", "lingua": "grego", "significado": "'É vantajoso'. Caifás fala por cálculo político; Deus usa suas palavras para anunciar a morte substitutiva de Jesus." }
+  ],
+  "cristo": "Jesus é plenamente humano, chora com quem chora, e plenamente Deus, chama os mortos com sua voz (Jo 5.25). Ressuscitar Lázaro é um ensaio da sua própria ressurreição e da ressurreição final. E é justamente esse ato de dar vida que leva Jesus à morte: Ele dá a vida pelo amigo, como havia dito.",
+  "conexoes": [
+    { "ref": "1 Reis 17.17–24", "texto": "Elias ressuscita o filho da viúva." },
+    { "ref": "Daniel 12.2", "texto": "A esperança da ressurreição dos que dormem no pó." },
+    { "ref": "João 5.25–29", "texto": "Os mortos ouvirão a voz do Filho de Deus." },
+    { "ref": "1 Coríntios 15.20–26", "texto": "Cristo, primícias dos que dormem; a morte, último inimigo." },
+    { "ref": "Romanos 12.15", "texto": "Chorai com os que choram." }
+  ],
+  "reflexao": [
+    "Jesus amava a família e mesmo assim demorou. Como lidar com as 'demoras' de Deus?",
+    "Jesus chorou mesmo sabendo que ia ressuscitar Lázaro. O que isso diz sobre a sua dor?",
+    "Responda a pergunta que Jesus fez a Marta: 'Crês tu isto?'"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "Durante a Festa dos Tabernáculos, Jesus sobe a Jerusalém discretamente e, no meio da festa, começa a ensinar no templo. A cidade se divide: uns dizem que Ele é bom, outros que engana o povo; uns o chamam de Profeta ou de Cristo, outros querem prendê-lo. No último dia, Jesus convida: 'Se alguém tem sede, venha a mim e beba.' Até os guardas enviados para prendê-lo voltam dizendo: 'Nunca homem algum falou assim.'",
+  "contexto": "A Festa dos Tabernáculos (ou das Cabanas) era uma das três grandes festas de peregrinação. Durante sete dias, as famílias moravam em cabanas para lembrar a peregrinação no deserto e agradeciam a colheita. Na época de Jesus, todos os dias um sacerdote levava água do tanque de Siloé e a derramava no altar, pedindo chuva e lembrando as promessas de águas que fluiriam de Jerusalém (Zc 14.8). Grandes candelabros iluminavam o pátio do templo à noite.",
+  "cronologia": "Cerca de seis meses antes da crucificação, em setembro ou outubro de 29 d.C. Desde João 5, os líderes de Jerusalém procuram matar Jesus (v. 1), por isso Ele evita a Judeia e segue para a festa só depois dos irmãos, sem chamar atenção.",
+  "secoes": [
+    { "ref": "1–9", "titulo": "Nem seus irmãos criam nele", "texto": "Os irmãos de Jesus o provocam: se Ele faz milagres, deveria se mostrar ao mundo na festa. João comenta que nem eles criam nele. Jesus responde que seu tempo ainda não chegou; o mundo o odeia porque Ele denuncia que suas obras são más. Mais tarde, depois da ressurreição, seus irmãos passariam a crer (At 1.14)." },
+    { "ref": "10–24", "titulo": "Ensino que vem de Deus", "texto": "Jesus sobe em segredo e, no meio da festa, ensina no templo. Todos se admiram: como sabe tanto sem ter estudado com os mestres? Ele responde que seu ensino vem do Pai. Defende a cura do sábado (Jo 5): se eles circuncidam no sábado, por que se irar quando Ele cura um homem inteiro? 'Não julgueis segundo a aparência.'" },
+    { "ref": "25–36", "titulo": "Seria este o Cristo?", "texto": "O povo discute: se as autoridades não o prendem, será que reconhecem que Ele é o Cristo? Mas 'sabemos de onde ele é'. Jesus diz que eles não conhecem quem o enviou. Os fariseus mandam guardas para prendê-lo, e Jesus fala de partir para onde eles não podem ir. Ninguém entende." },
+    { "ref": "37–39", "titulo": "Rios de água viva", "texto": "No último e grande dia da festa, depois de dias de cerimônias com água, Jesus se levanta e clama: 'Se alguém tem sede, venha a mim, e beba.' De quem crê fluirão rios de água viva. João explica: Ele falava do Espírito, que seria dado depois da glorificação de Jesus." },
+    { "ref": "40–53", "titulo": "Uma cidade dividida", "texto": "Uns dizem: 'É o Profeta.' Outros: 'É o Cristo.' Outros objetam que o Cristo viria de Belém, não da Galileia. Os guardas voltam de mãos vazias: 'Nunca homem algum falou assim.' Os fariseus desprezam o povo como ignorante. Nicodemos, o mesmo de João 3, pede que Jesus seja ouvido antes de ser condenado, e é ironizado." }
+  ],
+  "palavras": [
+    { "termo": "Tabernáculos", "original": "skēnopēgia", "lingua": "grego", "significado": "'Armar tendas'. Em hebraico, a festa se chama Sukkot, 'cabanas'. Lembrava como Deus cuidou de Israel no deserto." },
+    { "termo": "tempo", "original": "kairos", "lingua": "grego", "significado": "Não é o tempo do relógio, mas o momento certo, a ocasião oportuna. Jesus age conforme o tempo do Pai, não conforme a pressão dos outros." },
+    { "termo": "murmuração", "original": "gongysmos", "lingua": "grego", "significado": "Uma conversa em voz baixa, cheia de queixa e suspeita. Lembra a murmuração de Israel no deserto." },
+    { "termo": "rios", "original": "potamoi", "lingua": "grego", "significado": "Não um copo de água, mas rios. A imagem fala da abundância da vida que o Espírito traz." }
+  ],
+  "cristo": "No meio de uma festa que celebrava a água no deserto e pedia as chuvas, Jesus se apresenta como a própria fonte: Ele é a rocha de onde jorrou água para Israel (1Co 10.4) e quem cumpre as promessas de águas vivas saindo de Jerusalém. Ele é o Cristo, de fato nascido em Belém, embora o povo só soubesse que vinha da Galileia.",
+  "conexoes": [
+    { "ref": "Levítico 23.33–43", "texto": "As regras da Festa dos Tabernáculos." },
+    { "ref": "Isaías 12.3", "texto": "'Vós, com alegria, tirareis águas das fontes da salvação.'" },
+    { "ref": "Ezequiel 47.1–12", "texto": "O rio que sai do templo e dá vida a tudo por onde passa." },
+    { "ref": "Zacarias 14.8", "texto": "Águas vivas que sairão de Jerusalém." },
+    { "ref": "Miqueias 5.2", "texto": "O governante de Israel que nasceria em Belém." }
+  ],
+  "reflexao": [
+    "Os irmãos de Jesus conviveram com Ele e não creram. A proximidade com coisas de Deus garante fé?",
+    "Você costuma julgar pessoas 'segundo a aparência'? Como Jesus nos ensina a ver diferente?",
+    "Que sede você precisa levar até Jesus hoje?"
+  ]
+}

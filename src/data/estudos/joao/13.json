@@ -1,0 +1,31 @@
+{
+  "resumo": "Na noite da última ceia, Jesus se levanta da mesa, tira o manto e lava os pés dos discípulos, inclusive os de Judas. Depois explica: se o Senhor e Mestre fez isso, eles também devem servir uns aos outros. Anuncia que um deles o trairá, e Judas sai para a noite. Jesus então dá o novo mandamento, 'que vos ameis uns aos outros como eu vos amei', e avisa Pedro que ele o negaria três vezes.",
+  "contexto": "As estradas eram de terra, e as pessoas andavam de sandálias. Lavar os pés de quem chegava era tarefa dos escravos de menor posição; nem um discípulo devia lavar os pés de seu mestre. Nas refeições festivas, as pessoas se reclinavam em almofadas ao redor de uma mesa baixa, apoiadas no cotovelo esquerdo, o que explica o discípulo amado 'reclinado no peito' de Jesus.",
+  "cronologia": "Quinta-feira à noite, na véspera da crucificação, por volta de abril de 30 d.C., em Jerusalém. Os capítulos 13 a 17 de João formam o 'discurso de despedida', as últimas palavras de Jesus aos discípulos antes da prisão.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Amou-os até o fim", "texto": "Sabendo que sua hora havia chegado, Jesus 'amou os seus até o fim'. Tira o manto, cinge-se com uma toalha e lava os pés dos discípulos. Pedro protesta: 'Nunca me lavarás os pés.' Jesus responde: 'Se eu te não lavar, não tens parte comigo.' Quem já tomou banho só precisa lavar os pés: eles estavam limpos, mas não todos, por causa de Judas." },
+    { "ref": "12–20", "titulo": "Dei-vos o exemplo", "texto": "Jesus volta à mesa e explica: 'Vós me chamais Mestre e Senhor, e dizeis bem.' Se Ele lavou seus pés, eles devem lavar os pés uns dos outros. O servo não é maior que seu senhor. Felizes serão se praticarem isso." },
+    { "ref": "21–30", "titulo": "E era noite", "texto": "Profundamente perturbado, Jesus diz: 'Um de vós me há de trair.' O discípulo amado pergunta quem é, e Jesus indica: aquele a quem der o bocado molhado. Ele o dá a Judas, um gesto de honra e amizade. Satanás entra em Judas. Jesus diz: 'O que fazes, faze-o depressa.' Judas sai, 'e era já noite'." },
+    { "ref": "31–35", "titulo": "O novo mandamento", "texto": "Com a saída de Judas, o caminho da cruz está aberto, e Jesus fala da sua glorificação. Ele vai partir. Dá então um mandamento novo: amar uns aos outros como Ele os amou. 'Nisto todos conhecerão que sois meus discípulos, se vos amardes uns aos outros.'" },
+    { "ref": "36–38", "titulo": "Darei minha vida por ti?", "texto": "Pedro quer saber para onde Jesus vai e por que não pode segui-lo agora: 'Por ti darei a minha vida.' Jesus responde com tristeza: antes que o galo cante, Pedro o negará três vezes." }
+  ],
+  "palavras": [
+    { "termo": "até o fim", "original": "eis telos", "lingua": "grego", "significado": "Pode significar 'até o fim da vida' e também 'até o máximo', 'completamente'. Na cruz, Jesus dirá: 'Está consumado' (tetelestai), da mesma família de palavras." },
+    { "termo": "cingiu-se", "original": "diazōnnymi", "lingua": "grego", "significado": "Amarrar a toalha na cintura, como faziam os servos. O gesto lembra Filipenses 2.7: Ele 'tomou a forma de servo'." },
+    { "termo": "novo", "original": "kainos", "lingua": "grego", "significado": "Não apenas 'recente', mas novo em qualidade. O amor ao próximo já estava na Lei (Lv 19.18); o novo é a medida: 'como eu vos amei'." },
+    { "termo": "exemplo", "original": "hypodeigma", "lingua": "grego", "significado": "Um modelo a ser copiado. Jesus não apenas ensina o serviço; Ele o mostra com o próprio corpo." }
+  ],
+  "cristo": "O lava-pés é uma parábola em ação da encarnação e da cruz: o Senhor deixa a glória, se abaixa, serve e purifica. O 'se eu não te lavar, não tens parte comigo' aponta para a purificação que só Ele pode dar. E Ele faz isso sabendo quem o trairia e quem o negaria.",
+  "conexoes": [
+    { "ref": "Filipenses 2.5–8", "texto": "Cristo esvaziou-se e tomou a forma de servo." },
+    { "ref": "Salmo 41.9", "texto": "'Aquele que comia do meu pão levantou contra mim o calcanhar', citado por Jesus no v. 18." },
+    { "ref": "Marcos 10.45", "texto": "O Filho do Homem não veio para ser servido, mas para servir." },
+    { "ref": "1 João 3.16–18", "texto": "Amar de fato e de verdade, não só de palavra." },
+    { "ref": "João 21.15–19", "texto": "Depois da tripla negação, Pedro é restaurado com uma tripla pergunta." }
+  ],
+  "reflexao": [
+    "Quem seriam hoje as pessoas cujos 'pés' você tem mais dificuldade de lavar?",
+    "Como Pedro, você tem dificuldade de deixar Jesus servir você?",
+    "As pessoas da sua cidade conseguiriam reconhecer os discípulos de Jesus pelo amor entre eles?"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "Seis dias antes da Páscoa, Maria unge os pés de Jesus com um perfume caríssimo. No dia seguinte, Jesus entra em Jerusalém montado num jumentinho, aclamado pela multidão. Quando alguns gregos o procuram, Ele anuncia que sua hora chegou: como o grão de trigo, precisa morrer para dar muito fruto. O capítulo encerra o ministério público de Jesus com um resumo da sua mensagem e da incredulidade do povo.",
+  "contexto": "O nardo era um perfume importado da Índia; uma libra valia cerca de 300 denários, quase o salário de um ano de um trabalhador. Na entrada em Jerusalém, os ramos de palmeira eram símbolo de vitória nacional, usados desde os macabeus, e 'Hosana' ('salva agora!') vinha do Salmo 118, cantado nas festas. Os 'gregos' eram não judeus que adoravam o Deus de Israel e iam a Jerusalém nas festas.",
+  "cronologia": "A última semana de Jesus, por volta de abril de 30 d.C. (alguns estudiosos preferem 33 d.C.). A unção acontece em Betânia, seis dias antes da Páscoa; a entrada triunfal, no dia seguinte, que a tradição chama de Domingo de Ramos. O discurso final dos vv. 44–50 resume tudo o que Jesus vinha dizendo publicamente.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Um perfume derramado", "texto": "Num jantar em Betânia, com Lázaro à mesa, Maria derrama o perfume nos pés de Jesus e os enxuga com os cabelos; a casa se enche do aroma. Judas reclama do desperdício, dizendo que o dinheiro poderia ir aos pobres, mas João revela que ele era ladrão. Jesus defende Maria: ela o preparou para o sepultamento. Os líderes planejam matar também Lázaro." },
+    { "ref": "12–19", "titulo": "O Rei vem montado num jumentinho", "texto": "A multidão sai com ramos de palmeira gritando: 'Hosana! Bendito o Rei de Israel que vem em nome do Senhor.' Jesus monta num jumentinho, cumprindo Zacarias 9.9: um rei humilde, não um conquistador num cavalo de guerra. Os fariseus se desesperam: 'Eis que todo o mundo vai após ele.'" },
+    { "ref": "20–36", "titulo": "Chegou a hora", "texto": "Alguns gregos pedem para ver Jesus. Ele responde: 'É chegada a hora em que o Filho do Homem há de ser glorificado.' Se o grão de trigo não cair na terra e morrer, fica só; se morrer, dá muito fruto. Jesus confessa que sua alma está perturbada, mas não pede para fugir. Uma voz do céu responde ao Pai. Quando for 'levantado da terra', atrairá todos a si." },
+    { "ref": "37–43", "titulo": "Por que não creram?", "texto": "Apesar de tantos sinais, muitos não creram, cumprindo Isaías. Alguns líderes creram em segredo, mas não confessavam por medo de serem expulsos da sinagoga: 'Amavam mais a glória dos homens do que a glória de Deus.'" },
+    { "ref": "44–50", "titulo": "Eu vim como luz", "texto": "Jesus clama pela última vez em público: quem crê nele crê no Pai; quem o vê vê o Pai. Ele veio como luz, para que ninguém fique nas trevas. Não veio para julgar, mas para salvar; a própria palavra que Ele falou julgará quem a rejeitar. O que Ele diz é o que o Pai mandou, e esse mandamento é vida eterna." }
+  ],
+  "palavras": [
+    { "termo": "Hosana", "original": "hôšî‘â-nā’", "lingua": "hebraico", "significado": "'Salva, por favor!' ou 'Salva agora!'. Vem do Salmo 118.25. Com o tempo, virou também um grito de louvor." },
+    { "termo": "glorificado", "original": "doxazō", "lingua": "grego", "significado": "Em João, a glória de Jesus aparece de forma surpreendente na cruz. A 'glorificação' inclui sua morte, ressurreição e volta ao Pai." },
+    { "termo": "grão de trigo", "original": "kokkos tou sitou", "lingua": "grego", "significado": "Imagem da agricultura: a semente precisa 'morrer' no solo para virar planta e multiplicar. É a lógica da cruz e também do discipulado (v. 25)." },
+    { "termo": "atrairei", "original": "helkō", "lingua": "grego", "significado": "'Puxar', 'arrastar', como uma rede de peixes (Jo 21.6). Jesus crucificado atrai pessoas de todos os povos, judeus e gregos." }
+  ],
+  "cristo": "Maria unge o Rei antes do sepultamento; a multidão o recebe como o Rei humilde de Zacarias; os gregos que o procuram anunciam que Ele é para todas as nações. Jesus é a semente que morre para dar vida a muitos, e aquele que, levantado na cruz, atrai todos a si.",
+  "conexoes": [
+    { "ref": "Zacarias 9.9", "texto": "O rei justo e humilde, montado num jumentinho." },
+    { "ref": "Salmo 118.25–26", "texto": "'Hosana... bendito o que vem em nome do Senhor.'" },
+    { "ref": "Isaías 53.1; 6.10", "texto": "Os textos de Isaías citados sobre a incredulidade." },
+    { "ref": "Marcos 14.3–9", "texto": "A unção em Betânia contada por Marcos." },
+    { "ref": "1 Coríntios 15.36–38", "texto": "Paulo usa a imagem da semente para a ressurreição." }
+  ],
+  "reflexao": [
+    "Maria deu a Jesus o que tinha de mais valioso. O que seria 'derramar o perfume' na sua vida?",
+    "Que área da sua vida precisa 'morrer' como o grão de trigo para dar fruto?",
+    "Você já deixou de falar de Jesus por medo do que os outros iam pensar (v. 42–43)?"
+  ]
+}

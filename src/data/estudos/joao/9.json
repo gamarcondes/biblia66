@@ -1,0 +1,29 @@
+{
+  "resumo": "Jesus cura um homem que nasceu cego, passando lodo em seus olhos e mandando-o lavar-se no tanque de Siloé. O milagre gera uma investigação: vizinhos, fariseus e até os pais do homem são interrogados. Quanto mais o pressionam, mais firme o homem fica, até ser expulso da sinagoga. Jesus o encontra, e ele crê e o adora. O capítulo termina mostrando que os que dizem ver são os verdadeiros cegos.",
+  "contexto": "Na época, era comum pensar que doenças graves eram castigo por algum pecado específico, da própria pessoa ou dos pais. Também havia regras proibindo, no sábado, fazer massa ou aplicar remédios, e Jesus faz lodo e o aplica num sábado. Ser expulso da sinagoga significava ser excluído da vida religiosa e social da comunidade, um preço alto.",
+  "cronologia": "Logo depois da Festa dos Tabernáculos, no outono de 29 d.C., em Jerusalém. Curar um cego de nascença era algo nunca ouvido (v. 32), e o profeta Isaías associava abrir os olhos dos cegos à chegada da salvação de Deus (Is 35.5).",
+  "secoes": [
+    { "ref": "1–7", "titulo": "Para que se manifestem as obras de Deus", "texto": "Os discípulos perguntam: quem pecou, ele ou seus pais, para nascer cego? Jesus rejeita essa lógica: nem um nem outro, mas foi para que as obras de Deus se manifestassem nele. Repete que é a luz do mundo, faz lodo com saliva, unge os olhos do homem e o manda ao tanque de Siloé. Ele vai, lava-se e volta vendo." },
+    { "ref": "8–12", "titulo": "É ele mesmo?", "texto": "Os vizinhos discutem se é o mesmo homem que pedia esmolas. Ele insiste: 'Sou eu.' Conta o que aconteceu, mas não sabe onde Jesus está." },
+    { "ref": "13–34", "titulo": "O interrogatório", "texto": "Os fariseus se dividem: quem não guarda o sábado não pode vir de Deus; mas como um pecador faria tais sinais? Os pais, com medo da expulsão, dizem apenas: 'Perguntem a ele.' O homem, simples e corajoso, responde: 'Uma coisa sei: eu era cego e agora vejo.' Chega a ironizar: 'Quereis vós porventura fazer-vos também seus discípulos?' É insultado e expulso." },
+    { "ref": "35–41", "titulo": "Creio, Senhor", "texto": "Jesus o procura e pergunta se ele crê no Filho do Homem. 'Quem é ele, Senhor, para que nele creia?' 'Já o tens visto, e é aquele que fala contigo.' O homem diz 'Creio, Senhor' e o adora. Jesus conclui: veio para que os que não veem vejam, e os que veem se tornem cegos. Os fariseus perguntam se são cegos; Jesus diz que, por dizerem 'vemos', seu pecado permanece." }
+  ],
+  "palavras": [
+    { "termo": "Siloé", "original": "Silōam", "lingua": "grego (do hebraico Shiloach)", "significado": "João traduz: 'Enviado'. O homem é curado lavando-se no tanque chamado Enviado, por ordem de Jesus, o Enviado do Pai. Era também o tanque de onde saía a água da Festa dos Tabernáculos." },
+    { "termo": "expulso da sinagoga", "original": "aposynagōgos", "lingua": "grego", "significado": "Palavra que aparece só em João (9.22; 12.42; 16.2). Mostra o preço que muitos pagavam por confessar Jesus." },
+    { "termo": "pecado", "original": "hamartia", "lingua": "grego", "significado": "Literalmente 'errar o alvo'. Jesus inverte a pergunta inicial: o pecado mais grave não estava no cego, mas na recusa orgulhosa de ver." },
+    { "termo": "adorou", "original": "proskyneō", "lingua": "grego", "significado": "O homem se prostra diante de Jesus. Sua visão de Jesus cresce durante o capítulo: 'o homem chamado Jesus', 'profeta', 'vindo de Deus', e por fim 'Senhor', digno de adoração." }
+  ],
+  "cristo": "Jesus é a luz do mundo que abre olhos físicos e espirituais. O capítulo mostra um caminho de fé: quem reconhece que é cego passa a ver; quem acha que vê tudo fica na escuridão. O próprio Jesus vai atrás de quem foi rejeitado por causa dele.",
+  "conexoes": [
+    { "ref": "Gênesis 2.7", "texto": "Deus forma o homem do pó da terra." },
+    { "ref": "Isaías 35.5", "texto": "Na salvação de Deus, os olhos dos cegos serão abertos." },
+    { "ref": "Isaías 42.6–7", "texto": "O servo, luz para as nações, que abre os olhos dos cegos." },
+    { "ref": "2 Coríntios 4.4–6", "texto": "O deus deste século cega; Deus faz brilhar a luz do conhecimento em Cristo." }
+  ],
+  "reflexao": [
+    "Diante do sofrimento, você costuma procurar culpados? Como a resposta de Jesus muda isso?",
+    "O homem não sabia responder tudo, mas sabia o que Jesus fez por ele. Qual é o seu 'uma coisa sei'?",
+    "Em que área você pode estar dizendo 'eu vejo' e, por isso, não está aprendendo?"
+  ]
+}

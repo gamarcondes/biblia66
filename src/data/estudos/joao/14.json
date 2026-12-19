@@ -1,0 +1,30 @@
+{
+  "resumo": "Os discípulos estão abalados com o anúncio da partida de Jesus. Ele os consola: vai preparar lugar para eles na casa do Pai e voltará para buscá-los. Diante da dúvida de Tomé, declara: 'Eu sou o caminho, a verdade e a vida.' Promete o Espírito Santo, o Consolador, que estará com eles para sempre, e deixa sua paz: 'Não se turbe o vosso coração.'",
+  "contexto": "Nos casamentos judeus, depois do noivado o noivo voltava à casa do pai para preparar um lugar para a noiva, e depois vinha buscá-la. Muitos veem essa imagem por trás dos vv. 2–3. As casas de famílias grandes tinham vários cômodos ao redor de um pátio. 'Paz' (shalom) era a saudação comum, mas a paz que Jesus dá é diferente da paz que o mundo oferece.",
+  "cronologia": "Continuação da última ceia, na quinta-feira à noite antes da crucificação. No fim do capítulo, Jesus diz 'Levantai-vos, vamo-nos daqui' (v. 31), o que pode indicar que os capítulos 15–17 foram ditos a caminho do jardim do Getsêmani.",
+  "secoes": [
+    { "ref": "1–7", "titulo": "Eu sou o caminho", "texto": "'Não se turbe o vosso coração; credes em Deus, crede também em mim.' Na casa do Pai há muitas moradas; Jesus vai preparar lugar e voltará. Tomé confessa que não sabem o caminho. Jesus responde: 'Eu sou o caminho, e a verdade, e a vida; ninguém vem ao Pai, senão por mim.' Conhecê-lo é conhecer o Pai." },
+    { "ref": "8–14", "titulo": "Quem me vê a mim vê o Pai", "texto": "Filipe pede: 'Mostra-nos o Pai, o que nos basta.' Jesus responde com tristeza: 'Estou há tanto tempo convosco, e não me tendes conhecido?' Ele está no Pai e o Pai nele. Quem crê fará obras ainda maiores, porque Ele vai ao Pai, e tudo o que pedirem em seu nome Ele fará, para que o Pai seja glorificado." },
+    { "ref": "15–24", "titulo": "Outro Consolador", "texto": "Se o amam, guardarão seus mandamentos. Jesus pedirá ao Pai, e Ele dará 'outro Consolador', o Espírito da verdade, que estará com eles e neles. Não ficarão órfãos. Quem ama Jesus será amado pelo Pai, e o Pai e o Filho farão nele morada." },
+    { "ref": "25–31", "titulo": "Deixo-vos a paz", "texto": "O Espírito Santo, enviado pelo Pai em nome de Jesus, ensinará todas as coisas e fará lembrar tudo o que Ele disse. 'Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá.' Eles deveriam se alegrar porque Ele vai ao Pai. O príncipe deste mundo vem, mas não tem nada nele." }
+  ],
+  "palavras": [
+    { "termo": "moradas", "original": "monai", "lingua": "grego", "significado": "Da mesma raiz de 'permanecer' (menō). No v. 23, a mesma palavra descreve Deus fazendo 'morada' em quem o ama: há lugar para nós com Deus, e lugar para Deus em nós." },
+    { "termo": "caminho", "original": "hodos", "lingua": "grego", "significado": "Jesus não diz que mostra o caminho, mas que é o caminho. No livro de Atos, os primeiros cristãos eram chamados 'os do Caminho' (At 9.2)." },
+    { "termo": "Consolador", "original": "paraklētos", "lingua": "grego", "significado": "'Chamado para estar ao lado': advogado, defensor, conselheiro, ajudador. 'Outro' Consolador indica alguém como Jesus, que continuará sua presença." },
+    { "termo": "paz", "original": "eirēnē / šālôm", "lingua": "grego / hebraico", "significado": "Mais que ausência de conflito: inteireza, bem-estar, relação restaurada com Deus. É o presente de despedida de Jesus." }
+  ],
+  "cristo": "Jesus é o único caminho ao Pai e a revelação perfeita de Deus: quem o vê, vê o Pai. Sua partida não é abandono: Ele prepara lugar, envia o Espírito e voltará. O capítulo mostra o Pai, o Filho e o Espírito agindo juntos em favor dos discípulos.",
+  "conexoes": [
+    { "ref": "Atos 4.12", "texto": "Em nenhum outro há salvação." },
+    { "ref": "João 16.7–15", "texto": "Mais sobre a obra do Espírito." },
+    { "ref": "Atos 1.11", "texto": "Jesus voltará do mesmo modo como foi visto subir." },
+    { "ref": "Filipenses 4.7", "texto": "A paz de Deus, que excede todo entendimento." },
+    { "ref": "Romanos 8.15–16", "texto": "O Espírito de adoção: não somos órfãos." }
+  ],
+  "reflexao": [
+    "O que tem 'turbado' o seu coração ultimamente? Leia os vv. 1–3 pensando nisso.",
+    "Como você explicaria a alguém o que significa Jesus ser 'o caminho, a verdade e a vida'?",
+    "Que diferença faz saber que o Espírito Santo está ao seu lado como Consolador?"
+  ]
+}

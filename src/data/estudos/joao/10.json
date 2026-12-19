@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus se apresenta como a porta das ovelhas e como o Bom Pastor, que conhece suas ovelhas pelo nome e dá a vida por elas. Meses depois, na Festa da Dedicação, os líderes exigem que Ele diga claramente se é o Cristo. Jesus responde que suas ovelhas ouvem sua voz, que ninguém as arrancará da sua mão, e que Ele e o Pai são um. Tentam apedrejá-lo, e Ele se retira para além do Jordão, onde muitos creem.",
+  "contexto": "Pastorear era uma das profissões mais antigas de Israel. À noite, as ovelhas ficavam num aprisco, um cercado de pedras com uma só abertura; às vezes o próprio pastor dormia na entrada, servindo de porta. As ovelhas reconheciam a voz do seu pastor. No Antigo Testamento, os líderes de Israel eram chamados de pastores, e Deus denunciou os maus pastores que exploravam o rebanho (Ez 34).",
+  "cronologia": "Os vv. 1–21 continuam a conversa após a cura do cego (Jo 9), no outono de 29 d.C. Os vv. 22–39 acontecem na Festa da Dedicação, em dezembro, cerca de três meses depois. Essa festa (hoje chamada Hanukkah) lembrava a purificação do templo pelos macabeus em 164 a.C., depois de profanado pelo rei grego Antíoco IV.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "O pastor e o ladrão", "texto": "Quem entra no aprisco pulando o muro é ladrão; o pastor entra pela porta. Ele chama suas ovelhas pelo nome e vai à frente delas, e elas o seguem porque conhecem sua voz. Os ouvintes não entendem a comparação." },
+    { "ref": "7–10", "titulo": "Eu sou a porta", "texto": "Jesus explica: Ele é a porta. Quem entra por Ele será salvo, entrará e sairá, e achará pastagem. O ladrão vem para roubar, matar e destruir; Jesus veio para que tenham vida, e vida em abundância." },
+    { "ref": "11–18", "titulo": "Eu sou o Bom Pastor", "texto": "O Bom Pastor dá a vida pelas ovelhas; o empregado foge quando vê o lobo, porque as ovelhas não são dele. Jesus conhece as suas, e elas o conhecem. Ele tem outras ovelhas, 'não deste aprisco', e haverá um só rebanho e um só pastor. Ninguém tira sua vida: Ele a dá por si mesmo, e tem poder para retomá-la." },
+    { "ref": "19–21", "titulo": "Divisão de novo", "texto": "Uns dizem que Ele tem demônio e está louco. Outros respondem: essas não são palavras de endemoninhado; pode um demônio abrir os olhos dos cegos?" },
+    { "ref": "22–30", "titulo": "Eu e o Pai somos um", "texto": "No inverno, no pórtico de Salomão, cercam Jesus: 'Se és o Cristo, dize-o abertamente.' Ele diz que já falou, e suas obras dão testemunho. Eles não creem porque não são suas ovelhas. As ovelhas dele ouvem sua voz e o seguem; Ele lhes dá a vida eterna, e ninguém as arrancará da sua mão nem da mão do Pai. 'Eu e o Pai somos um.'" },
+    { "ref": "31–42", "titulo": "Vós sois deuses?", "texto": "Pegam pedras, acusando-o de blasfêmia por se fazer Deus. Jesus cita o Salmo 82, onde juízes humanos são chamados 'deuses': se a Escritura usa essa palavra para eles, por que é blasfêmia o Enviado do Pai dizer que é Filho de Deus? Ao menos creiam nas obras. Tentam prendê-lo, mas Ele escapa e vai para onde João batizava. Ali muitos creem nele." }
+  ],
+  "palavras": [
+    { "termo": "bom", "original": "kalos", "lingua": "grego", "significado": "Não é só 'bom' no sentido moral, mas também 'belo', 'nobre', 'verdadeiro'. Jesus é o pastor modelo, o pastor como deve ser." },
+    { "termo": "pastor", "original": "poimēn", "lingua": "grego", "significado": "Daí vem a palavra 'pastoral'. No Salmo 23 e em Ezequiel 34, o próprio Deus é o pastor de Israel; Jesus assume esse papel." },
+    { "termo": "Dedicação", "original": "enkainia", "lingua": "grego", "significado": "'Renovação', 'inauguração'. Em hebraico, Hanukkah. Na festa da dedicação do templo, Jesus se revela como aquele que o Pai 'santificou e enviou' (v. 36)." },
+    { "termo": "um", "original": "hen", "lingua": "grego", "significado": "A palavra está no neutro: não 'uma só pessoa', mas 'uma só coisa'. Pai e Filho são distintos, mas um em natureza, vontade e ação. Os ouvintes entendem que Jesus se faz igual a Deus." }
+  ],
+  "cristo": "Jesus é a única porta da salvação e o Bom Pastor prometido, que cumpre o que Deus disse em Ezequiel 34: 'Eu mesmo apascentarei as minhas ovelhas.' Ele entrega a vida voluntariamente e a retoma na ressurreição, reúne judeus e gentios num só rebanho e é um com o Pai.",
+  "conexoes": [
+    { "ref": "Salmo 23", "texto": "O Senhor é o meu pastor." },
+    { "ref": "Ezequiel 34.11–16, 23", "texto": "Deus promete buscar suas ovelhas e levantar um pastor da linhagem de Davi." },
+    { "ref": "Salmo 82.6", "texto": "O texto que Jesus cita: 'Eu disse: Vós sois deuses.'" },
+    { "ref": "Hebreus 13.20", "texto": "Jesus, o grande Pastor das ovelhas." },
+    { "ref": "1 Pedro 2.25", "texto": "Voltamos ao Pastor e Bispo de nossas almas." }
+  ],
+  "reflexao": [
+    "Você reconhece a voz de Jesus no meio de tantas outras vozes? Como aprender a distingui-la?",
+    "O que significa para você a promessa de que ninguém arrancará você da mão dele?",
+    "O que é 'vida em abundância' para Jesus, e como isso é diferente da ideia de uma vida sem problemas?"
+  ]
+}

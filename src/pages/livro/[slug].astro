@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Icon from "../../components/Icon.astro";
 import { BOOKS, GROUPS, type Book } from "../../data/books";
+import { getEstudo } from "../../data/estudos";
 
 export function getStaticPaths() {
   return BOOKS.map((b) => ({ params: { slug: b.slug }, props: { book: b } }));
@@ -11,6 +12,7 @@ const group = GROUPS[book.group];
 const prev = BOOKS[book.index - 1];
 const next = BOOKS[book.index + 1];
 const related = BOOKS.filter((b) => b.group === book.group && b.slug !== book.slug);
+const studyCount = Array.from({ length: book.chapters }, (_, i) => getEstudo(book.slug, i + 1)).filter(Boolean).length;
 const description = `${book.name}: ${book.theme}. Autor, data, resumo, onde Cristo aparece, temas, versículo-chave e os ${book.chapters} ${book.chapters === 1 ? "capítulo" : "capítulos"} para ler.`;
 const jsonLd = [
   {
@@ -66,10 +68,12 @@ const jsonLd = [
     </section>
     <section class="block">
       <h2>Capítulos</h2>
+      {studyCount > 0 && <p class="muted study-legend"><span class="dot" aria-hidden="true"></span> {studyCount === book.chapters ? "Todos os capítulos têm estudo" : `${studyCount} ${studyCount === 1 ? "capítulo tem" : "capítulos têm"} estudo`}</p>}
       <ol class="chapters">
-        {Array.from({ length: book.chapters }, (_, i) => (
-          <li><a href={`/biblia/${book.slug}/${i + 1}`} data-ch={`${book.slug}/${i + 1}`} aria-label={`${book.name} capítulo ${i + 1}`}>{i + 1}</a></li>
-        ))}
+        {Array.from({ length: book.chapters }, (_, i) => {
+          const has = !!getEstudo(book.slug, i + 1);
+          return <li><a class:list={[{ "has-study": has }]} href={`/biblia/${book.slug}/${i + 1}`} data-ch={`${book.slug}/${i + 1}`} aria-label={`${book.name} capítulo ${i + 1}${has ? ", com estudo" : ""}`}>{i + 1}</a></li>;
+        })}
       </ol>
     </section>
     {related.length > 0 && (
@@ -111,6 +115,11 @@ const jsonLd = [
   .chapters { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 8px; }
   .chapters a { display: grid; place-items: center; height: 48px; border-radius: 12px; border: 1px solid var(--border); background: var(--card); text-decoration: none; font-weight: 500; }
   .chapters a:hover { border-color: var(--accent); }
+  .chapters a { position: relative; }
+  .chapters a.has-study::after, .study-legend .dot { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  .chapters a.has-study::after { position: absolute; top: 6px; right: 6px; }
+  .study-legend { display: flex; align-items: center; gap: 8px; font-size: .9rem; margin: -4px 0 12px; }
+  .study-legend .dot { display: inline-block; }
   .chapters a.read-done { background: var(--accent-soft); border-color: var(--accent); color: var(--primary); }
   .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 56px; }
 </style>

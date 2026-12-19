@@ -1,0 +1,31 @@
+{
+  "resumo": "No domingo de manhã, Maria Madalena encontra o túmulo vazio. Pedro e o discípulo amado correm até lá e veem os lençóis. Maria fica chorando e é a primeira a ver Jesus ressuscitado, que a chama pelo nome. À noite, Jesus aparece aos discípulos, mostra as mãos e o lado, dá a paz e sopra o Espírito sobre eles. Uma semana depois, Tomé, que duvidava, o vê e confessa: 'Senhor meu, e Deus meu!' João conclui dizendo por que escreveu seu livro.",
+  "contexto": "No mundo antigo, o testemunho de mulheres tinha pouco valor nos tribunais; se alguém inventasse a história, não colocaria uma mulher como primeira testemunha. Os lençóis deixados no túmulo também são um detalhe importante: ladrões de túmulo não teriam desenrolado o corpo e deixado os panos arrumados. Os discípulos estavam com medo dos líderes que tinham condenado Jesus.",
+  "cronologia": "O 'primeiro dia da semana', domingo, de madrugada, dois dias depois da crucificação (terceiro dia, contando à maneira judaica). A aparição a Tomé acontece oito dias depois, no domingo seguinte. Por isso os cristãos passaram a se reunir no domingo, 'o dia do Senhor'.",
+  "secoes": [
+    { "ref": "1–10", "titulo": "O túmulo vazio", "texto": "Maria Madalena vê a pedra removida e corre avisar: 'Levaram o Senhor.' Pedro e o outro discípulo correm; o outro chega primeiro, mas Pedro entra primeiro. Veem os lençóis no chão e o lenço da cabeça enrolado à parte. O outro discípulo 'viu e creu', embora ainda não entendessem as Escrituras sobre a ressurreição." },
+    { "ref": "11–18", "titulo": "Maria!", "texto": "Maria fica chorando junto ao túmulo. Vê dois anjos e depois um homem que ela pensa ser o jardineiro. Quando Ele diz 'Maria!', ela o reconhece: 'Raboni!' Jesus diz para não o reter, porque ainda vai subir ao Pai, e a envia aos discípulos: 'Subo para meu Pai e vosso Pai, meu Deus e vosso Deus.' Ela anuncia: 'Vi o Senhor.'" },
+    { "ref": "19–23", "titulo": "Paz seja convosco", "texto": "À noite, com as portas trancadas por medo, Jesus aparece no meio deles: 'Paz seja convosco.' Mostra as mãos e o lado, e eles se alegram. Ele os envia como o Pai o enviou, sopra sobre eles e diz: 'Recebei o Espírito Santo.' E fala do perdão de pecados que eles anunciariam." },
+    { "ref": "24–29", "titulo": "Senhor meu, e Deus meu", "texto": "Tomé não estava lá e diz que só crerá se tocar nas feridas. Oito dias depois, Jesus aparece e o convida a tocar: 'Não sejas incrédulo, mas crente.' Tomé faz a confissão mais alta do Evangelho: 'Senhor meu, e Deus meu!' Jesus diz: 'Bem-aventurados os que não viram e creram', isto é, nós." },
+    { "ref": "30–31", "titulo": "Para que creiais", "texto": "João explica o propósito do livro: Jesus fez muitos outros sinais, mas estes foram escritos 'para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome'." }
+  ],
+  "palavras": [
+    { "termo": "Raboni", "original": "Rabbouni", "lingua": "aramaico", "significado": "'Meu mestre', uma forma mais pessoal e afetuosa de 'Rabi'. Maria reconhece Jesus quando Ele diz seu nome, como o pastor que 'chama as suas ovelhas pelo nome' (Jo 10.3)." },
+    { "termo": "soprou", "original": "emphysaō", "lingua": "grego", "significado": "É o verbo usado na tradução grega de Gênesis 2.7, quando Deus soprou o fôlego de vida no homem. Jesus começa uma nova criação." },
+    { "termo": "enviados", "original": "apostellō", "lingua": "grego", "significado": "Daí vem 'apóstolo', 'enviado'. A missão dos discípulos continua a missão de Jesus: 'Assim como o Pai me enviou, também eu vos envio.'" },
+    { "termo": "Senhor meu, e Deus meu", "original": "ho kyrios mou kai ho theos mou", "lingua": "grego", "significado": "A confissão fecha o círculo do Evangelho, que começou dizendo 'o Verbo era Deus' (Jo 1.1). E Jesus a aceita." }
+  ],
+  "cristo": "Jesus ressuscitou de verdade, com um corpo que traz as marcas da cruz. Ele é o Senhor e Deus confessado por Tomé, aquele que dá paz, envia em missão e sopra o Espírito como na criação. A ressurreição confirma tudo o que Ele disse ser.",
+  "conexoes": [
+    { "ref": "Gênesis 2.7", "texto": "Deus sopra o fôlego de vida no homem." },
+    { "ref": "Salmo 16.10", "texto": "Não permitirás que o teu Santo veja corrupção." },
+    { "ref": "1 Coríntios 15.3–8", "texto": "A lista das testemunhas da ressurreição." },
+    { "ref": "1 Pedro 1.8", "texto": "A quem, sem o terdes visto, amais." },
+    { "ref": "João 1.1", "texto": "O começo do Evangelho: 'o Verbo era Deus'." }
+  ],
+  "reflexao": [
+    "Maria reconheceu Jesus quando Ele a chamou pelo nome. Em que momento você sentiu Deus chamando você pessoalmente?",
+    "Jesus não rejeitou Tomé por suas dúvidas, mas foi ao encontro dele. Que dúvidas você pode levar a Jesus com sinceridade?",
+    "João escreveu 'para que creiais'. Depois de ler este Evangelho, o que você crê sobre Jesus?"
+  ]
+}

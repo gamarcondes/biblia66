@@ -1,0 +1,30 @@
+{
+  "resumo": "Jesus prepara os discípulos para a perseguição e explica que sua partida é para o bem deles, porque assim o Espírito Santo virá. O Espírito convencerá o mundo e guiará os discípulos a toda a verdade. A tristeza deles será como a dor de um parto, que se transforma em alegria. O capítulo termina com uma promessa: 'No mundo tereis aflições, mas tende bom ânimo, eu venci o mundo.'",
+  "contexto": "Os discípulos esperavam que o Messias ficasse e estabelecesse seu reino; a ideia de Ele partir os enche de tristeza e confusão. Quando João escreveu, décadas depois, muitos cristãos já tinham sido expulsos das sinagogas e alguns tinham sido mortos, como Jesus avisou (v. 2), e as palavras deste capítulo os sustentavam.",
+  "cronologia": "Fim do discurso de despedida, na noite de quinta-feira, poucas horas antes da prisão de Jesus. O 'pouco tempo' dos vv. 16–19 se cumpriria em três dias: a morte e a ressurreição.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Avisados de antemão", "texto": "Jesus avisa para que não se escandalizem: serão expulsos das sinagogas, e virá o tempo em que quem os matar pensará estar servindo a Deus. Ele conta isso agora para que se lembrem quando acontecer." },
+    { "ref": "5–15", "titulo": "Convém que eu vá", "texto": "A tristeza encheu o coração deles. Mas 'convém que eu vá', porque, se Jesus não for, o Consolador não virá. O Espírito convencerá o mundo do pecado, da justiça e do juízo. Também guiará os discípulos a toda a verdade, não falando de si mesmo, mas glorificando Jesus e anunciando o que recebeu dele." },
+    { "ref": "16–24", "titulo": "Tristeza que vira alegria", "texto": "'Um pouco, e não me vereis; e outra vez um pouco, e ver-me-eis.' Os discípulos não entendem. Jesus compara com o parto: a mulher sofre, mas depois esquece a dor pela alegria de um filho. A tristeza deles também virará uma alegria que ninguém tirará. E poderão pedir ao Pai em nome de Jesus." },
+    { "ref": "25–33", "titulo": "Eu venci o mundo", "texto": "Jesus promete falar claramente sobre o Pai, que os ama porque eles amaram Jesus e creram. Os discípulos dizem que agora entendem, mas Jesus avisa: logo serão dispersos e o deixarão sozinho, embora o Pai esteja com Ele. Termina com paz e coragem: aflições no mundo, sim; mas Ele venceu o mundo." }
+  ],
+  "palavras": [
+    { "termo": "convém", "original": "sympherei", "lingua": "grego", "significado": "'É melhor para vocês', 'é vantajoso'. A mesma palavra que Caifás usou (Jo 11.50). A partida de Jesus parecia perda, mas era ganho." },
+    { "termo": "convencerá", "original": "elenchō", "lingua": "grego", "significado": "Termo de tribunal: mostrar a culpa, expor, provar. O Espírito age como um promotor que revela a verdade sobre o pecado, a justiça e o juízo." },
+    { "termo": "guiará", "original": "hodēgeō", "lingua": "grego", "significado": "'Conduzir pelo caminho', como um guia numa trilha. O Espírito leva os discípulos para dentro da verdade que Jesus revelou." },
+    { "termo": "venci", "original": "nenikēka", "lingua": "grego", "significado": "Do verbo nikaō, 'vencer' (de onde vem 'Nike', a deusa da vitória). Está num tempo verbal que indica uma vitória já garantida, com efeito que continua. Jesus fala antes da cruz como quem já venceu." }
+  ],
+  "cristo": "Jesus prevê sua morte, ressurreição e volta ao Pai, e anuncia que o Espírito virá para glorificá-lo. Mesmo prestes a ser abandonado, Ele não está só: o Pai está com Ele. E diante da cruz, proclama a vitória sobre o mundo.",
+  "conexoes": [
+    { "ref": "Isaías 26.17–19", "texto": "A dor de parto que dá lugar à vida." },
+    { "ref": "Atos 2.37", "texto": "No Pentecostes, o Espírito convence o coração dos ouvintes." },
+    { "ref": "Zacarias 13.7", "texto": "'Fere o pastor, e espalhar-se-ão as ovelhas.'" },
+    { "ref": "1 João 5.4–5", "texto": "Nossa fé é a vitória que vence o mundo." },
+    { "ref": "Romanos 8.18", "texto": "As aflições presentes não se comparam com a glória que há de vir." }
+  ],
+  "reflexao": [
+    "Jesus não prometeu uma vida sem aflições. Como isso muda suas expectativas?",
+    "Que tristeza sua precisa ser vista como 'dor de parto' de algo que Deus está fazendo?",
+    "Como você tem percebido o Espírito Santo guiando você à verdade?"
+  ]
+}

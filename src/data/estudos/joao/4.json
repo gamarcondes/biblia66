@@ -1,0 +1,31 @@
+{
+  "resumo": "Cansado da viagem, Jesus para num poço em Samaria e pede água a uma mulher samaritana. A conversa vai da água do poço à 'água viva', da vida dela à adoração verdadeira, até Jesus se revelar como o Messias. Ela corre para avisar a cidade, e muitos samaritanos creem. Na volta à Galileia, Jesus cura à distância o filho de um oficial.",
+  "contexto": "Judeus e samaritanos se evitavam havia séculos. Depois que a Assíria conquistou o norte de Israel (722 a.C.), povos estrangeiros se misturaram aos israelitas que ficaram; os judeus passaram a ver os samaritanos como impuros e hereges. Eles adoravam no monte Gerizim, não em Jerusalém, e aceitavam só os cinco livros de Moisés. Além disso, um rabino não costumava falar a sós com uma mulher em público. Ir ao poço ao meio-dia, no calor, sugere que ela evitava as outras mulheres.",
+  "cronologia": "Por volta de 27–28 d.C., depois de um período de ministério na Judeia (Jo 3.22). Jesus segue para a Galileia pelo caminho mais curto, através de Samaria. O v. 35 ('ainda há quatro meses até que venha a ceifa') sugere o fim do ano, cerca de dezembro ou janeiro. A cura do filho do oficial é o segundo sinal de João.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "No poço de Jacó", "texto": "Jesus deixa a Judeia porque os fariseus souberam que Ele fazia mais discípulos que João. Passa por Sicar e senta-se, cansado, junto ao poço que a tradição ligava a Jacó. O Filho de Deus sente sede e cansaço como qualquer um de nós." },
+    { "ref": "7–15", "titulo": "A água viva", "texto": "Jesus quebra barreiras e pede água. A mulher se espanta. Ele oferece uma 'água viva' que mata a sede para sempre e se torna uma fonte dentro de quem a bebe. Ela ainda pensa em água comum: 'Dá-me dessa água, para que não mais tenha sede, nem venha aqui tirá-la.'" },
+    { "ref": "16–26", "titulo": "Adoração em espírito e verdade", "texto": "Jesus toca na vida dela: ela teve cinco maridos, e o atual não é seu marido. Sem condenar, Ele mostra que a conhece. Ela muda de assunto para a disputa sobre o lugar de adoração. Jesus responde que chegou a hora em que o Pai será adorado 'em espírito e em verdade', não num monte. Quando ela fala do Messias, Jesus diz: 'Eu o sou, eu que falo contigo.'" },
+    { "ref": "27–42", "titulo": "Os campos estão prontos", "texto": "A mulher deixa o cântaro e chama a cidade: 'Vinde, vede um homem que me disse tudo quanto tenho feito.' Enquanto isso, Jesus diz aos discípulos que seu alimento é fazer a vontade do Pai, e que os campos já estão brancos para a colheita. Muitos samaritanos creem e confessam: 'Este é verdadeiramente o Salvador do mundo.'" },
+    { "ref": "43–54", "titulo": "Vai, o teu filho vive", "texto": "Em Caná, um oficial do rei pede que Jesus desça a Cafarnaum para curar o filho que está morrendo. Jesus apenas diz: 'Vai, o teu filho vive.' O homem crê na palavra e vai. No caminho, descobre que o filho melhorou exatamente naquela hora. Ele e toda a sua casa creem." }
+  ],
+  "palavras": [
+    { "termo": "água viva", "original": "hydōr zōn", "lingua": "grego", "significado": "Na linguagem comum, era 'água corrente', de fonte, em contraste com água parada de cisterna. Jesus usa o duplo sentido para falar da vida que Ele dá. Em João 7.39, essa água é ligada ao Espírito Santo." },
+    { "termo": "adorar", "original": "proskyneō", "lingua": "grego", "significado": "Literalmente 'curvar-se', 'prostrar-se diante de'. Aparece dez vezes nesta conversa. A adoração verdadeira não depende de lugar, mas de um relacionamento com o Pai pelo Espírito e conforme a verdade revelada em Jesus." },
+    { "termo": "Eu o sou", "original": "egō eimi", "lingua": "grego", "significado": "Literalmente 'Eu sou'. É a primeira vez que Jesus usa essa expressão em João, que lembra o nome de Deus revelado a Moisés (Êx 3.14) e reaparece em várias afirmações de Jesus." },
+    { "termo": "Messias", "original": "Māšîaḥ / Christos", "lingua": "hebraico / grego", "significado": "'Ungido'. Os samaritanos esperavam um 'Taheb', o restaurador, parecido com o profeta prometido em Deuteronômio 18.15." }
+  ],
+  "cristo": "Jesus é a fonte da água viva que Jeremias chamou de 'o manancial de águas vivas' (Jr 2.13), o verdadeiro lugar da adoração, o Messias e 'o Salvador do mundo', não só dos judeus. Ele também mostra seu poder sobre a distância e a morte com uma simples palavra.",
+  "conexoes": [
+    { "ref": "Jeremias 2.13", "texto": "Deus, a fonte de águas vivas, trocada por cisternas rachadas." },
+    { "ref": "Isaías 55.1", "texto": "'Ó vós, todos os que tendes sede, vinde às águas.'" },
+    { "ref": "2 Reis 17.24–41", "texto": "A origem dos samaritanos e de sua religião misturada." },
+    { "ref": "João 7.37–39", "texto": "Rios de água viva: o Espírito para quem crê." },
+    { "ref": "Atos 8.4–8", "texto": "Mais tarde, Samaria recebe o evangelho com grande alegria." }
+  ],
+  "reflexao": [
+    "Que 'poços' você tem buscado para matar uma sede que nunca passa?",
+    "Jesus conhecia tudo da mulher e ainda assim se ofereceu a ela. Como isso muda a forma como você se aproxima dele?",
+    "Quem são os 'samaritanos' da sua vida, as pessoas que você costuma evitar?"
+  ]
+}

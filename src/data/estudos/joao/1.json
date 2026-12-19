@@ -1,0 +1,33 @@
+{
+  "resumo": "João abre seu Evangelho voltando 'ao princípio': antes de tudo existia o Verbo, que estava com Deus e era Deus, e por meio dele tudo foi criado. Esse Verbo se fez homem e viveu entre nós: é Jesus. Depois, João Batista o apresenta como 'o Cordeiro de Deus que tira o pecado do mundo', e os primeiros discípulos começam a segui-lo.",
+  "contexto": "O apóstolo João escreveu por volta de 85–95 d.C., provavelmente em Éfeso, para judeus e gregos. A palavra 'Verbo' (Logos) falava aos dois públicos: para os judeus lembrava a Palavra criadora de Deus em Gênesis 1 ('e disse Deus...'); para os gregos, era a razão que dá ordem ao universo. João usa esse termo conhecido e o enche de um conteúdo novo: o Logos é uma pessoa, e tem nome.",
+  "cronologia": "Os versículos 1–5 vão além do tempo: falam da existência do Verbo antes da criação. A partir do v. 6 entramos na história, por volta de 26–27 d.C., quando João Batista pregava e batizava em Betânia, do outro lado do rio Jordão. Os encontros com André, Pedro, Filipe e Natanael acontecem nos dias seguintes, antes do primeiro milagre em Caná (Jo 2).",
+  "secoes": [
+    { "ref": "1–5", "titulo": "No princípio era o Verbo", "texto": "As primeiras palavras ecoam Gênesis 1.1. O Verbo já existia quando tudo começou, estava em comunhão com Deus e era, Ele mesmo, Deus. Tudo foi feito por meio dele. Nele está a vida, e essa vida é luz que as trevas não conseguem apagar." },
+    { "ref": "6–13", "titulo": "A luz chega ao mundo", "texto": "João Batista não era a luz, mas veio testemunhar dela. A luz verdadeira veio ao mundo que ela mesma criou, e o mundo não a reconheceu; nem o seu próprio povo a recebeu. Mas a todos os que a recebem, Deus dá o direito de se tornarem seus filhos, por um nascimento que vem dele, não de sangue nem de vontade humana." },
+    { "ref": "14–18", "titulo": "O Verbo se fez carne", "texto": "O centro do capítulo: o Deus eterno se tornou um ser humano de verdade e 'habitou entre nós'. Nele vimos a glória de Deus, cheia de graça e verdade. A Lei veio por Moisés; a graça e a verdade vieram por Jesus Cristo. Ninguém jamais viu a Deus, mas o Filho o revelou." },
+    { "ref": "19–28", "titulo": "Quem é você, João?", "texto": "Líderes de Jerusalém mandam perguntar a João Batista se ele é o Cristo, Elias ou o Profeta. Ele nega tudo e se define apenas como 'a voz do que clama no deserto' (Is 40.3). Diz que não é digno nem de desatar as sandálias de quem vem depois dele, um serviço que se esperava de escravos." },
+    { "ref": "29–34", "titulo": "Eis o Cordeiro de Deus", "texto": "Ao ver Jesus, João anuncia: 'Eis o Cordeiro de Deus, que tira o pecado do mundo.' Ele testemunha que viu o Espírito descer e permanecer sobre Jesus, e afirma: este é o Filho de Deus." },
+    { "ref": "35–51", "titulo": "Venham e vejam", "texto": "Dois discípulos de João passam a seguir Jesus. Um deles, André, chama o irmão Simão, a quem Jesus dá o nome de Cefas (Pedro). Filipe chama Natanael, que duvida: 'De Nazaré pode vir alguma coisa boa?' Ao encontrar Jesus, Natanael o reconhece como Filho de Deus e Rei de Israel, e ouve a promessa de ver o céu aberto." }
+  ],
+  "palavras": [
+    { "termo": "Verbo", "original": "Logos", "lingua": "grego", "significado": "'Palavra', 'mensagem', 'razão'. Em João, é um título de Jesus: Ele é a forma como Deus se comunica e se revela. Assim como alguém se dá a conhecer pela palavra, Deus se dá a conhecer em Jesus." },
+    { "termo": "habitou", "original": "skēnoō", "lingua": "grego", "significado": "Literalmente 'armou sua tenda'. Lembra o tabernáculo no deserto, a tenda onde a glória de Deus habitava no meio de Israel (Êx 40.34). Em Jesus, Deus 'acampou' no meio de nós." },
+    { "termo": "graça e verdade", "original": "charis kai alētheia", "lingua": "grego", "significado": "Ecoa a expressão hebraica 'hesed we'emet' (amor fiel e fidelidade), usada quando Deus revela seu caráter a Moisés (Êx 34.6). João diz que esse caráter de Deus apareceu por completo em Jesus." },
+    { "termo": "Cordeiro", "original": "amnos", "lingua": "grego", "significado": "Remete aos cordeiros oferecidos no templo, especialmente ao cordeiro da Páscoa (Êx 12), e ao servo de Isaías 53, levado 'como cordeiro ao matadouro'." },
+    { "termo": "Pedro", "original": "Kēphas / Petros", "lingua": "aramaico / grego", "significado": "As duas palavras significam 'pedra'. Ao mudar o nome de Simão, Jesus anuncia o que fará dele." }
+  ],
+  "cristo": "O capítulo é uma galeria de títulos de Jesus: o Verbo, Deus, a Vida, a Luz, o Filho unigênito, o Cordeiro de Deus, o Filho de Deus, o Messias (Cristo), o Rei de Israel e o Filho do Homem. No v. 51, Jesus se apresenta como a 'escada' da visão de Jacó (Gn 28.12): Ele é a ligação entre o céu e a terra.",
+  "conexoes": [
+    { "ref": "Gênesis 1.1–3", "texto": "'No princípio' e a palavra criadora que traz luz." },
+    { "ref": "Êxodo 40.34–35", "texto": "A glória de Deus enche o tabernáculo." },
+    { "ref": "Isaías 53.7", "texto": "O servo levado como cordeiro." },
+    { "ref": "Gênesis 28.10–17", "texto": "A escada de Jacó, com anjos subindo e descendo." },
+    { "ref": "1 João 1.1–3", "texto": "João testemunha do Verbo da vida que ouviu, viu e tocou." }
+  ],
+  "reflexao": [
+    "Se Jesus é a Palavra de Deus, o que muda na forma como você conhece a Deus?",
+    "O que significa para você que Deus 'armou sua tenda' entre nós, na vida comum?",
+    "André e Filipe levaram outros até Jesus logo depois de conhecê-lo. Quem você poderia convidar a 'vir e ver'?"
+  ]
+}
