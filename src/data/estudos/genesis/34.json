@@ -1,0 +1,32 @@
+{
+  "resumo": "Diná, filha de Lia e Jacó, sai para ver as moças da terra. Siquém, filho de Hamor, príncipe da região, a toma à força e a violenta, mas depois se apaixona por ela e pede ao pai que a consiga como esposa. Hamor propõe a Jacó casamentos entre os dois povos e comércio livre. Os filhos de Jacó, indignados, respondem com engano: aceitarão se todos os homens da cidade forem circuncidados. Os siquemitas concordam. No terceiro dia, quando os homens estão com dor, Simeão e Levi entram na cidade, matam todos os homens, incluindo Hamor e Siquém, e resgatam Diná. Os outros irmãos saqueiam a cidade. Jacó repreende Simeão e Levi por o tornarem odioso aos povos da terra, mas eles respondem: 'Devia ele tratar a nossa irmã como a uma prostituta?'",
+  "contexto": "Este é um dos capítulos mais sombrios de Gênesis. Não há menção de Deus nele; é uma história de violência, engano e vingança. Os filhos de Jacó usam o sinal sagrado da aliança, a circuncisão, como arma para um massacre. O texto não aprova a vingança: Jacó depois amaldiçoa a ira de Simeão e Levi (49.5–7). Ao mesmo tempo, o texto leva a sério a violência sofrida por Diná. Jacó, de forma preocupante, permanece em silêncio quando ouve o que aconteceu com a filha.",
+  "cronologia": "Alguns anos depois da chegada de Jacó a Siquém, quando Diná já é moça e os filhos são homens feitos. É o período em que a família vive perto de Siquém, antes de voltar a Betel.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "A violência contra Diná", "texto": "Diná, filha de Lia, sai para ver as filhas da terra. Siquém, filho de Hamor, o heveu, príncipe daquela terra, a vê, 'e tomou-a, e deitou-se com ela, e humilhou-a'. Depois se apega a ela, a ama e fala ao coração da moça. Pede ao pai: 'Toma-me esta moça por mulher.' O texto mostra o abuso antes da paixão." },
+    { "ref": "5–12", "titulo": "A proposta de Hamor", "texto": "Jacó ouve que Siquém contaminou Diná, mas, como os filhos estavam no campo com o gado, se cala até eles voltarem. Os filhos chegam, ficam muito tristes e irados, 'porquanto Siquém fizera doidice em Israel'. Hamor propõe: meu filho ama sua filha; dê-a como esposa. 'Aparentai-vos conosco... habitai conosco, e a terra estará diante de vós.' Siquém oferece qualquer dote. Ninguém da parte de Siquém pede perdão pelo que fez." },
+    { "ref": "13–24", "titulo": "A resposta enganosa", "texto": "Os filhos de Jacó respondem com engano, 'porquanto havia contaminado a Diná, sua irmã'. Dizem que não podem dar a irmã a um homem incircunciso, o que seria uma vergonha; só consentirão se todos os homens forem circuncidados. Então darão e tomarão filhas e serão um só povo. Siquém, que desejava muito a moça, concorda imediatamente. Hamor e Siquém convencem os homens da cidade, à porta, com o argumento do lucro: 'O seu gado, e as suas possessões, e todos os seus animais não serão nossos?' Todos os homens são circuncidados." },
+    { "ref": "25–29", "titulo": "O massacre", "texto": "No terceiro dia, quando estão com dores, Simeão e Levi, irmãos de Diná, pegam as espadas, entram na cidade sem resistência e matam todos os homens. Matam também Hamor e Siquém, tiram Diná da casa de Siquém e saem. Os outros filhos de Jacó vêm sobre os mortos e saqueiam a cidade: ovelhas, bois, jumentos, tudo o que havia na cidade e no campo, os bens, as crianças e as mulheres. A justiça se transforma em vingança desproporcional." },
+    { "ref": "30–31", "titulo": "Jacó e os filhos", "texto": "Jacó diz a Simeão e Levi: 'Tendes-me turbado, fazendo-me cheirar mal entre os moradores desta terra.' Nós somos poucos; eles se juntarão contra mim e me destruirão, a mim e à minha casa. A preocupação de Jacó é com sua segurança, não com a justiça nem com a filha. Os filhos respondem: 'Devia ele tratar a nossa irmã como a uma prostituta?' O capítulo termina com essa pergunta sem resposta." }
+  ],
+  "palavras": [
+    { "termo": "humilhou-a", "original": "wayye‘anneha", "lingua": "hebraico", "significado": "Forçar, oprimir, violentar. O texto deixa claro que houve violência sexual." },
+    { "termo": "doidice", "original": "nevalah", "lingua": "hebraico", "significado": "Loucura moral, uma ação vergonhosa e grave. A mesma palavra é usada para o estupro de Tamar em 2 Samuel 13.12." },
+    { "termo": "engano", "original": "mirmah", "lingua": "hebraico", "significado": "A mesma palavra usada para o engano de Jacó contra Isaque (27.35). O padrão da família se repete." },
+    { "termo": "cheirar mal", "original": "lehav’isheni", "lingua": "hebraico", "significado": "Tornar alguém odioso, repugnante. Jacó teme pela reputação e segurança da família." }
+  ],
+  "cristo": "Este capítulo mostra a necessidade de um Redentor: a violência gera vingança, e o ciclo parece não ter fim. Jesus quebra o ciclo da vingança: 'Não resistais ao mau... amai os vossos inimigos' (Mt 5.38–44), e a justiça final pertence a Deus (Rm 12.19). Ao mesmo tempo, Jesus leva a sério o sofrimento das vítimas e vem para curar os quebrantados de coração (Lc 4.18). Os sinais da aliança não podem ser usados como instrumento de violência: em Cristo, a verdadeira circuncisão é a do coração.",
+  "conexoes": [
+    { "ref": "Gênesis 49.5–7", "texto": "Jacó amaldiçoa a ira de Simeão e Levi." },
+    { "ref": "2 Samuel 13", "texto": "O estupro de Tamar e a vingança de Absalão." },
+    { "ref": "Romanos 12.17–21", "texto": "A ninguém torneis mal por mal; a vingança é de Deus." },
+    { "ref": "Deuteronômio 22.25–29", "texto": "A lei de Moisés sobre violência sexual." },
+    { "ref": "Salmo 34.18", "texto": "Perto está o SENHOR dos que têm o coração quebrantado." }
+  ],
+  "debate": "Intérpretes debatem se Simeão e Levi foram heróis que defenderam a honra da irmã ou criminosos que usaram a religião para um massacre. O próprio Gênesis condena a violência deles (49.5–7), mas também deixa a pergunta final em aberto, sem aprovar a passividade de Jacó. Muitos leem o texto como um retrato realista do pecado, que a Bíblia registra sem aprovar, mostrando como a família da promessa precisava de transformação.",
+  "reflexao": [
+    "Jacó ficou em silêncio diante da violência contra a filha. Que situações de injustiça pedem que você fale e aja?",
+    "Simeão e Levi usaram algo sagrado como arma. Como a religião pode ser mal usada para justificar o mal?",
+    "Como você lida com o desejo de vingança quando alguém que você ama é ferido?"
+  ]
+}

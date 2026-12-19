@@ -1,0 +1,30 @@
+{
+  "resumo": "Isaque abençoa Jacó de novo, agora conscientemente, e o envia a Padã-Arã para se casar com uma filha de Labão, transmitindo-lhe a bênção de Abraão. Esaú, vendo que as mulheres cananeias desagradam ao pai, se casa também com uma filha de Ismael. No caminho, Jacó dorme ao ar livre com uma pedra por travesseiro e sonha com uma escada que vai da terra ao céu, com anjos subindo e descendo. O SENHOR está no alto e confirma a ele as promessas de Abraão: a terra, a descendência e a bênção para todas as famílias, e promete estar com ele e trazê-lo de volta. Jacó acorda com temor: 'Esta é a casa de Deus, e esta é a porta dos céus.' Unge a pedra, chama o lugar de Betel e faz um voto.",
+  "contexto": "Jacó foge sozinho, sem bens, deixando para trás tudo o que tinha conseguido com engano. Na Mesopotâmia, os zigurates tinham escadarias que levavam ao topo, visto como ponto de encontro entre o céu e a terra; aqui, é Deus quem estabelece a ligação. Levantar uma pedra como coluna memorial era um costume antigo para marcar um lugar sagrado. Betel se tornaria um importante centro religioso em Israel.",
+  "cronologia": "Logo depois do episódio da bênção, quando Jacó foge para Harã. Betel fica cerca de 90 km ao norte de Berseba, no caminho para a Mesopotâmia.",
+  "secoes": [
+    { "ref": "1–5", "titulo": "A bênção de Abraão", "texto": "Isaque chama Jacó, o abençoa e ordena: 'Não tomes mulher de entre as filhas de Canaã.' Deve ir a Padã-Arã, à casa de Betuel, e casar-se com uma filha de Labão. 'E Deus Todo-poderoso te abençoe, e te faça frutificar, e te multiplique... e te dê a bênção de Abraão, a ti e à tua semente contigo, para que em herança possuas a terra de tuas peregrinações.' Agora Isaque abençoa Jacó sabendo quem ele é. Jacó parte." },
+    { "ref": "6–9", "titulo": "Esaú tenta agradar", "texto": "Esaú vê que Isaque abençoou e enviou Jacó, ordenando que não se casasse com cananeias, e que Jacó obedeceu aos pais. Percebendo que as filhas de Canaã desagradam ao pai, vai a Ismael e toma Maalate, filha de Ismael, como mais uma esposa. Tenta agradar o pai por fora, sem mudar por dentro." },
+    { "ref": "10–15", "titulo": "A escada", "texto": "Jacó sai de Berseba rumo a Harã. Ao pôr do sol, para num lugar, pega uma das pedras como travesseiro e dorme. Sonha: uma escada posta na terra, cujo topo toca o céu, e os anjos de Deus sobem e descem por ela. No alto está o SENHOR: 'Eu sou o SENHOR, o Deus de Abraão, teu pai, e o Deus de Isaque.' Promete a terra, uma descendência como o pó da terra, espalhada para os quatro cantos, e que nele e na sua descendência serão benditas todas as famílias da terra. 'E eis que estou contigo, e te guardarei por onde quer que fores, e te farei tornar a esta terra; porque te não deixarei, até que te haja feito o que te tenho dito.' Deus não repreende o fugitivo: ele o surpreende com graça." },
+    { "ref": "16–22", "titulo": "A casa de Deus", "texto": "Jacó acorda: 'Na verdade o SENHOR está neste lugar, e eu não o sabia.' E com temor: 'Quão terrível é este lugar! Este não é outro lugar senão a Casa de Deus; e esta é a porta dos céus.' De manhã, levanta a pedra como coluna, derrama azeite sobre ela e chama o lugar de Betel; antes, a cidade se chamava Luz. Faz um voto: se Deus for com ele, o guardar, lhe der pão e roupa e o fizer voltar em paz, 'o SENHOR me será por Deus', e aquela pedra será casa de Deus, e ele dará o dízimo de tudo. A fé de Jacó ainda é condicional e imatura, mas começa ali." }
+  ],
+  "palavras": [
+    { "termo": "escada", "original": "sullam", "lingua": "hebraico", "significado": "Palavra que só aparece aqui. Provavelmente uma escadaria ou rampa, como a dos zigurates." },
+    { "termo": "Betel", "original": "Bet-’El", "lingua": "hebraico", "significado": "'Casa de Deus'. O lugar comum se torna sagrado porque Deus se revelou ali." },
+    { "termo": "terrível", "original": "nora’", "lingua": "hebraico", "significado": "Que inspira temor reverente e admiração, não só medo." },
+    { "termo": "guardarei", "original": "shamar", "lingua": "hebraico", "significado": "Proteger, vigiar. É o mesmo verbo do Salmo 121: 'O SENHOR é quem te guarda'." }
+  ],
+  "cristo": "Jesus aplica este texto a si mesmo: 'Vereis o céu aberto e os anjos de Deus subindo e descendo sobre o Filho do Homem' (Jo 1.51). Jesus é a verdadeira escada, o único caminho entre a terra e o céu (Jo 14.6; 1Tm 2.5). Ele é também o verdadeiro templo, a casa de Deus onde Deus se encontra com os homens (Jo 2.19–21). Como Jacó, somos alcançados pela graça quando estamos fugindo.",
+  "conexoes": [
+    { "ref": "João 1.47–51", "texto": "Vereis os anjos subindo e descendo sobre o Filho do Homem." },
+    { "ref": "João 14.6", "texto": "Eu sou o caminho; ninguém vem ao Pai senão por mim." },
+    { "ref": "Salmo 121", "texto": "O SENHOR te guardará de todo mal." },
+    { "ref": "Hebreus 13.5", "texto": "Não te deixarei, nem te desampararei." },
+    { "ref": "Gênesis 35.1–15", "texto": "Jacó volta a Betel e cumpre o voto." }
+  ],
+  "reflexao": [
+    "'O SENHOR está neste lugar, e eu não o sabia.' Onde Deus pode estar presente na sua vida sem que você perceba?",
+    "Deus encontrou Jacó no momento em que ele fugia das consequências dos seus erros. O que isso diz sobre a graça?",
+    "A fé de Jacó ainda era cheia de 'se'. Como está a sua: confiança incondicional ou negociação com Deus?"
+  ]
+}

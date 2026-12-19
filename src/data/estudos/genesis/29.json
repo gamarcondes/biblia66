@@ -1,0 +1,30 @@
+{
+  "resumo": "Jacó chega a Harã, encontra pastores junto a um poço e vê Raquel, filha de Labão, chegando com as ovelhas. Remove sozinho a pedra do poço, dá água ao rebanho, beija Raquel e chora. Labão o recebe em casa. Jacó ama Raquel e se oferece para trabalhar sete anos por ela, e esses anos lhe parecem poucos dias. Mas na noite do casamento Labão entrega Lia, a filha mais velha. De manhã, Jacó reclama: 'Por que me enganaste?' Labão responde que não é costume dar a mais nova antes da mais velha e lhe dá Raquel uma semana depois, em troca de mais sete anos de trabalho. Jacó ama mais Raquel. O SENHOR vê que Lia é desprezada e lhe dá filhos: Rúben, Simeão, Levi e Judá.",
+  "contexto": "O enganador encontra alguém tão astuto quanto ele. Assim como Jacó enganou o pai cego, fingindo ser o primogênito, Labão engana Jacó no escuro, trocando a mais nova pela primogênita. Era costume que o noivo pagasse um dote à família da noiva; sem bens, Jacó oferece trabalho. A noiva usava véu, e a festa de casamento durava uma semana. Os nomes dos filhos de Lia expressam sua dor e sua esperança de ser amada.",
+  "cronologia": "Início dos vinte anos de Jacó em Harã (31.38). Os primeiros sete anos de trabalho, o casamento com Lia e Raquel e o nascimento dos primeiros filhos de Lia.",
+  "secoes": [
+    { "ref": "1–14", "titulo": "Raquel no poço", "texto": "Jacó chega à terra dos filhos do oriente e vê um poço no campo com três rebanhos deitados junto dele, coberto por uma pedra grande. Pergunta aos pastores se conhecem Labão. 'Conhecemos... e eis aqui Raquel, sua filha, que vem com as ovelhas.' Quando Jacó vê Raquel, chega, remove sozinho a pedra da boca do poço e dá de beber às ovelhas de Labão. Beija Raquel, levanta a voz e chora. Conta-lhe quem é, e ela corre para avisar o pai. Labão corre ao encontro de Jacó, o abraça, o beija e o leva para casa: 'Verdadeiramente és tu o meu osso e a minha carne.' Jacó fica com ele um mês." },
+    { "ref": "15–20", "titulo": "Sete anos como poucos dias", "texto": "Labão diz: 'Porque tu és meu irmão, hás de servir-me de graça? Declara-me qual será o teu salário.' Labão tinha duas filhas: Lia, a mais velha, de olhos 'tenros', e Raquel, de bela aparência e formosa. Jacó ama Raquel: 'Sete anos te servirei por Raquel, tua filha mais moça.' Labão concorda. 'Assim serviu Jacó sete anos por Raquel; e foram aos seus olhos como poucos dias, pelo muito que a amava.'" },
+    { "ref": "21–30", "titulo": "O enganador enganado", "texto": "Terminado o prazo, Jacó pede a esposa. Labão reúne os homens do lugar e faz um banquete. À noite, toma Lia e a leva a Jacó, que se une a ela. Labão também dá a Lia uma serva, Zilpa. 'E aconteceu que, pela manhã, viu que era Lia.' Jacó diz a Labão: 'Por que, pois, me enganaste?' Labão responde: 'Não se faz assim no nosso lugar, que a menor se dê antes da primogênita.' Cumpre a semana desta, e daremos também a outra pelo serviço de mais sete anos. Jacó aceita e recebe Raquel, que ganha a serva Bila. Jacó ama mais Raquel do que Lia e serve mais sete anos." },
+    { "ref": "31–35", "titulo": "O SENHOR viu Lia", "texto": "'Vendo, pois, o SENHOR que Lia era desprezada, abriu a sua madre; porém Raquel era estéril.' Lia dá à luz Rúben: 'O SENHOR atendeu à minha aflição; por isso, agora me amará o meu marido.' Depois Simeão: 'O SENHOR ouviu que eu era desprezada.' Depois Levi: 'Agora esta vez se unirá meu marido a mim.' Por fim Judá: 'Esta vez louvarei ao SENHOR.' E deixa de dar à luz. Lia passa do desejo de ser amada pelo marido ao louvor a Deus. Dela viriam o sacerdócio (Levi) e a linhagem real do Messias (Judá)." }
+  ],
+  "palavras": [
+    { "termo": "tenros", "original": "rakkot", "lingua": "hebraico", "significado": "'Delicados' ou 'fracos'. Pode ser um elogio (olhos gentis) ou indicar que não tinham brilho. O contraste é com a beleza marcante de Raquel." },
+    { "termo": "enganaste", "original": "rimmitani", "lingua": "hebraico", "significado": "Da mesma raiz de 'sutileza' (27.35). Jacó prova do mesmo engano que usou contra o pai e o irmão." },
+    { "termo": "desprezada", "original": "senu’ah", "lingua": "hebraico", "significado": "Literalmente 'odiada', mas aqui no sentido de 'menos amada'." },
+    { "termo": "Judá", "original": "Yehudah", "lingua": "hebraico", "significado": "Ligado a 'yadah', 'louvar'. Dele vem o nome 'judeu'." }
+  ],
+  "cristo": "Deus escolheu Lia, a esposa não amada, para ser mãe de Judá, de quem viria Jesus (Mt 1.2–3; Ap 5.5). Deus vê os desprezados e os inclui em seu plano. O Messias, o 'Leão da tribo de Judá', nasce da linha da mulher rejeitada, mostrando que Deus exalta os humildes (Lc 1.52). Jesus também conhece a rejeição: 'veio para o que era seu, e os seus não o receberam' (Jo 1.11).",
+  "conexoes": [
+    { "ref": "Gálatas 6.7", "texto": "Tudo o que o homem semear, isso também ceifará." },
+    { "ref": "Cântico dos Cânticos 8.7", "texto": "As muitas águas não poderiam apagar o amor." },
+    { "ref": "Salmo 34.18", "texto": "Perto está o SENHOR dos que têm o coração quebrantado." },
+    { "ref": "Rute 4.11", "texto": "Como Raquel e como Lia, que edificaram a casa de Israel." },
+    { "ref": "Apocalipse 5.5", "texto": "O Leão da tribo de Judá venceu." }
+  ],
+  "reflexao": [
+    "Jacó colheu o engano que semeou. Que colheitas na sua vida você reconhece como frutos de escolhas passadas?",
+    "Os sete anos pareceram poucos dias por causa do amor. O que o amor torna leve na sua vida?",
+    "Lia passou de 'agora meu marido me amará' para 'esta vez louvarei ao SENHOR'. Onde você tem buscado aprovação que só Deus pode dar?"
+  ]
+}
