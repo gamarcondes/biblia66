@@ -1,0 +1,31 @@
+{
+  "resumo": "Deus aparece a Abrão em visão: 'Não temas, Abrão, eu sou o teu escudo, o teu grandíssimo galardão.' Abrão se queixa de que não tem filho e que seu herdeiro será um servo, Eliézer de Damasco. Deus promete que um filho dele mesmo será o herdeiro e o leva para fora: 'Olha para os céus e conta as estrelas... assim será a tua semente.' Abrão crê no SENHOR, e isso lhe é imputado como justiça. Para confirmar a promessa da terra, Deus faz uma aliança: Abrão divide animais ao meio, e à noite uma tocha de fogo passa entre as partes. Deus anuncia que a descendência será escrava numa terra estrangeira por quatrocentos anos e depois voltará.",
+  "contexto": "No mundo antigo, um casal sem filhos podia adotar um servo da casa como herdeiro, costume conhecido por documentos de Nuzi, na Mesopotâmia. A cerimônia dos animais divididos também era conhecida: quem fazia a aliança passava entre as partes, dizendo na prática 'que me aconteça o mesmo se eu quebrar este pacto' (cf. Jr 34.18). Aqui, só Deus passa, enquanto Abrão dorme: a aliança depende inteiramente de Deus.",
+  "cronologia": "Pouco depois da vitória sobre os reis (cap. 14) e antes do nascimento de Ismael, quando Abrão tinha cerca de 85 anos (16.3). A profecia dos quatrocentos anos aponta para a escravidão no Egito e o êxodo.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "Conta as estrelas", "texto": "Depois dessas coisas, a palavra do SENHOR vem a Abrão em visão: 'Não temas, Abrão, eu sou o teu escudo, o teu grandíssimo galardão.' Abrão responde com sinceridade: 'Senhor JEOVÁ, que me hás de dar, pois ando sem filhos?' Seu herdeiro seria Eliézer. Deus diz que um filho seu será o herdeiro, o leva para fora e diz: 'Olha agora para os céus e conta as estrelas, se as podes contar... Assim será a tua semente.' 'E creu ele no SENHOR, e foi-lhe imputado isto por justiça.'" },
+    { "ref": "7–11", "titulo": "Como saberei?", "texto": "Deus diz: 'Eu sou o SENHOR, que te tirei de Ur dos caldeus, para dar-te a ti esta terra.' Abrão pergunta: 'Como saberei que hei de herdá-la?' Deus manda trazer uma novilha, uma cabra e um carneiro de três anos, uma rola e um pombinho. Abrão divide os animais ao meio e põe cada metade em frente à outra; as aves não são divididas. Quando as aves de rapina descem sobre os cadáveres, Abrão as espanta." },
+    { "ref": "12–16", "titulo": "Quatrocentos anos", "texto": "Ao pôr do sol, um sono profundo cai sobre Abrão, e um grande espanto e escuridão o envolvem. Deus lhe diz: 'Saibas, decerto, que peregrina será a tua semente em terra que não é sua, e servi-los-á, e afligi-los-ão quatrocentos anos.' Mas Deus julgará aquela nação, e depois sairão com grande riqueza. Abrão morrerá em paz, em boa velhice, e na quarta geração seus descendentes voltarão, 'porque a medida da injustiça dos amorreus não está ainda cheia'. Deus é paciente até com os povos de Canaã." },
+    { "ref": "17–21", "titulo": "A aliança de fogo", "texto": "Quando o sol se põe e está escuro, aparecem um forno fumegante e uma tocha de fogo que passam entre os pedaços. 'Naquele mesmo dia, fez o SENHOR um concerto com Abrão, dizendo: À tua semente tenho dado esta terra, desde o rio do Egito até ao grande rio Eufrates.' O texto lista os povos que habitavam a terra: queneus, heteus, ferezeus, amorreus, cananeus, jebuseus e outros. Só Deus passou entre os animais: Ele assume sozinho a responsabilidade pela aliança." }
+  ],
+  "palavras": [
+    { "termo": "escudo", "original": "magen", "lingua": "hebraico", "significado": "Proteção na batalha. Depois da guerra do cap. 14, Deus se apresenta como o protetor de Abrão." },
+    { "termo": "creu", "original": "he’emin", "lingua": "hebraico", "significado": "Do verbo 'aman', 'ser firme', de onde vem 'amém'. Crer é apoiar-se com firmeza em Deus e em sua palavra." },
+    { "termo": "imputado", "original": "chashab", "lingua": "hebraico", "significado": "Contar, creditar, considerar. Deus colocou a justiça na conta de Abrão por causa da fé, não das obras." },
+    { "termo": "fez um concerto", "original": "karat berit", "lingua": "hebraico", "significado": "Literalmente 'cortar uma aliança', expressão ligada aos animais cortados no ritual." }
+  ],
+  "cristo": "Gênesis 15.6 é central no Novo Testamento: Paulo mostra que, como Abraão, somos justificados pela fé, não pelas obras (Rm 4.1–25; Gl 3.6). A justiça de Deus é creditada a quem crê em Jesus, que foi 'entregue por causa das nossas transgressões e ressuscitou para nossa justificação' (Rm 4.25). E, como na aliança em que só Deus passou entre os animais, em Cristo Deus mesmo assume o peso da aliança, até a morte.",
+  "conexoes": [
+    { "ref": "Romanos 4.1–25", "texto": "Abraão creu em Deus, e isso lhe foi imputado como justiça." },
+    { "ref": "Gálatas 3.6–9", "texto": "Os que são da fé são filhos de Abraão." },
+    { "ref": "Tiago 2.21–24", "texto": "A fé de Abraão se mostrou nas obras." },
+    { "ref": "Êxodo 12.40–41", "texto": "Israel sai do Egito depois de 430 anos." },
+    { "ref": "Hebreus 6.13–18", "texto": "Deus jurou por si mesmo, pois não havia ninguém maior." }
+  ],
+  "debate": "Os números de anos da estadia no Egito variam: aqui, 400 anos (número redondo); Êxodo 12.40 fala em 430 anos; e Gálatas 3.17 conta 430 anos desde a promessa a Abraão até a Lei, o que tem levado a duas leituras: 430 anos só no Egito ou contando desde os patriarcas em Canaã. Sobre a fé e as obras, Paulo (Rm 4) e Tiago (Tg 2) não se contradizem: Paulo mostra que somos justificados pela fé, sem obras; Tiago mostra que a fé verdadeira se prova por obras.",
+  "reflexao": [
+    "Abrão levou suas dúvidas sinceras a Deus. Você tem coragem de ser honesto com Deus sobre as promessas que ainda não viu cumpridas?",
+    "O que significa para você ser considerado justo diante de Deus pela fé, e não pelo seu desempenho?",
+    "Deus disse a Abrão: 'Não temas, eu sou o teu escudo.' De que medo você precisa ser libertado hoje?"
+  ]
+}

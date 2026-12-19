@@ -1,0 +1,30 @@
+{
+  "resumo": "Toda a terra tem uma só língua. Os homens se estabelecem na planície de Sinar e decidem construir uma cidade e uma torre cujo topo chegue ao céu, para tornar célebre o seu nome e não serem espalhados. O SENHOR desce para ver a cidade, confunde a língua deles e os espalha pela terra; a cidade é chamada Babel. Em seguida, uma genealogia vai de Sem até Terá, pai de Abrão, Naor e Harã. Terá sai de Ur dos caldeus com Abrão, Sarai, que era estéril, e o neto Ló, rumo a Canaã, mas param em Harã, onde Terá morre.",
+  "contexto": "Na Mesopotâmia, as cidades construíam zigurates, enormes torres em degraus feitas de tijolos, vistas como 'escadas' entre a terra e o céu, morada dos deuses. Babilônia tinha um famoso zigurate chamado Etemenanki, 'casa do fundamento do céu e da terra'. Gênesis zomba da pretensão humana: a torre que deveria tocar o céu é tão pequena que Deus precisa 'descer' para vê-la. Ur era uma cidade rica e desenvolvida, centro do culto ao deus lua (Nanna/Sin), como também Harã (Js 24.2).",
+  "cronologia": "Babel acontece algumas gerações depois do dilúvio, provavelmente nos dias de Pelegue (10.25). A genealogia liga Sem a Abrão, cujo nascimento muitos situam por volta de 2100–2000 a.C. (alguns preferem datas um pouco posteriores).",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Façamos um nome", "texto": "Toda a terra tem uma mesma língua. Migrando do oriente, os homens acham uma planície em Sinar e se estabelecem ali. Dizem: 'Façamos tijolos', e usam betume como argamassa. 'Edifiquemos nós uma cidade e uma torre cujo cume toque nos céus, e façamo-nos um nome, para que não sejamos espalhados sobre a face de toda a terra.' Deus tinha mandado encher a terra (9.1); eles querem se concentrar e buscar glória para si mesmos." },
+    { "ref": "5–9", "titulo": "A confusão das línguas", "texto": "'Então desceu o SENHOR para ver a cidade e a torre.' Deus vê que, unidos numa só língua, nada os impedirá de fazer o que planejam. 'Desçamos e confundamos ali a sua língua, para que não entenda um a língua do outro.' Assim o SENHOR os espalha sobre toda a terra, e eles deixam de construir a cidade. Por isso ela se chama Babel, porque ali o SENHOR confundiu a língua de toda a terra. O juízo também é misericórdia: impede que o mal humano se concentre e cumpre o plano de encher a terra." },
+    { "ref": "10–26", "titulo": "De Sem a Terá", "texto": "Estas são as gerações de Sem: Arfaxade, Salá, Héber, Pelegue, Reú, Serugue, Naor e Terá. As idades vão diminuindo de geração em geração. Diferente da genealogia do capítulo 5, aqui não há o refrão 'e morreu'; a lista avança rapidamente para um nome. Terá vive setenta anos e gera Abrão, Naor e Harã. A grande história da humanidade se estreita numa só família." },
+    { "ref": "27–32", "titulo": "A família de Terá", "texto": "Estas são as gerações de Terá. Harã gera Ló e morre em Ur dos caldeus, antes do pai. Abrão se casa com Sarai, e Naor com Milca. 'E Sarai foi estéril, não tinha filhos.' Terá toma Abrão, Ló e Sarai e sai de Ur para ir à terra de Canaã, mas chegam a Harã e ficam ali. Terá morre em Harã com 205 anos. A frase sobre a esterilidade de Sarai prepara a grande promessa: Deus vai criar um povo a partir do impossível." }
+  ],
+  "palavras": [
+    { "termo": "Babel", "original": "Bavel", "lingua": "hebraico", "significado": "Para os babilônios, 'Bab-ili', 'porta de Deus'. O hebraico faz jogo com 'balal', 'confundir'. A 'porta de Deus' se torna a 'confusão'." },
+    { "termo": "nome", "original": "shem", "lingua": "hebraico", "significado": "Fama, reputação. Os construtores querem fazer um nome para si; no capítulo seguinte Deus promete a Abrão: 'engrandecerei o teu nome'. Também ecoa em Sem (Shem)." },
+    { "termo": "desceu", "original": "yarad", "lingua": "hebraico", "significado": "Uma ironia: a torre deveria subir ao céu, mas Deus precisa descer para enxergá-la." },
+    { "termo": "estéril", "original": "‘aqarah", "lingua": "hebraico", "significado": "Que não pode ter filhos. Sarai é a primeira de várias mulheres estéreis na Bíblia por meio das quais Deus age: Rebeca, Raquel, Ana, Isabel." }
+  ],
+  "cristo": "Em Pentecostes acontece o inverso de Babel: o Espírito Santo faz pessoas de muitas línguas ouvirem e entenderem a mensagem de Jesus (At 2.1–11). Babel buscava subir ao céu e fazer um nome; em Cristo, Deus desce até nós (Jo 1.14; 3.13) e dá a Jesus 'o nome que está acima de todo nome' (Fp 2.9). Ele reúne os povos dispersos numa nova humanidade (Ef 2.14–16).",
+  "conexoes": [
+    { "ref": "Atos 2.1–11", "texto": "O Espírito permite que todos ouçam as grandezas de Deus na sua própria língua." },
+    { "ref": "Filipenses 2.5–11", "texto": "Cristo se humilhou, e Deus lhe deu um nome acima de todo nome." },
+    { "ref": "Apocalipse 18", "texto": "A queda de Babilônia, símbolo da arrogância humana contra Deus." },
+    { "ref": "Josué 24.2–3", "texto": "Terá servia a outros deuses do outro lado do rio." },
+    { "ref": "Sofonias 3.9", "texto": "Darei aos povos lábios puros, para que todos invoquem o nome do SENHOR." }
+  ],
+  "reflexao": [
+    "Onde você tem tentado 'fazer um nome' para si mesmo em vez de buscar a glória de Deus?",
+    "O que Babel ensina sobre os limites do progresso humano sem Deus?",
+    "A história passa de toda a humanidade para uma família com uma mulher estéril. Que 'impossível' você está entregando a Deus?"
+  ]
+}

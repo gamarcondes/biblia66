@@ -1,0 +1,30 @@
+{
+  "resumo": "Sara morre aos 127 anos em Hebrom, e Abraão chora por ela. Como estrangeiro na terra, ele não tem onde sepultá-la e pede aos heteus que lhe vendam um terreno. Eles oferecem os melhores sepulcros de graça, mas Abraão insiste em comprar a caverna de Macpela, que pertence a Efrom. Depois de uma negociação cortês, Abraão paga quatrocentos siclos de prata diante de testemunhas. O campo e a caverna se tornam propriedade de Abraão, e ali ele sepulta Sara.",
+  "contexto": "A negociação segue os costumes do antigo Oriente: ofertas generosas e educadas que, na verdade, abrem a negociação; transação na porta da cidade, diante dos anciãos; pagamento em prata pesada (as moedas ainda não existiam). Quatrocentos siclos (cerca de 4,5 kg de prata) era um preço alto. Abraão insiste em pagar para que a posse seja legal e indiscutível. A caverna de Macpela, em Hebrom, é venerada até hoje como o túmulo dos patriarcas.",
+  "cronologia": "Sara morre aos 127 anos (v. 1), quando Abraão tem cerca de 137 anos e Isaque cerca de 37.",
+  "secoes": [
+    { "ref": "1–2", "titulo": "A morte de Sara", "texto": "Sara vive 127 anos. Morre em Quiriate-Arba, que é Hebrom, na terra de Canaã. Abraão vem lamentar e chorar por ela. A única mulher da Bíblia cuja idade de morte é registrada. O homem de fé chora: a fé não elimina a dor do luto." },
+    { "ref": "3–9", "titulo": "Estrangeiro e peregrino", "texto": "Abraão se levanta e fala aos filhos de Hete: 'Estrangeiro e peregrino sou entre vós; dai-me possessão de sepultura convosco.' Eles respondem com honra: 'Tu és um príncipe de Deus no meio de nós; enterra o teu morto no mais escolhido dos nossos sepulcros.' Abraão se inclina e pede que intercedam junto a Efrom, filho de Zoar, para que lhe venda a caverna de Macpela, na extremidade do seu campo, 'pelo seu justo preço'." },
+    { "ref": "10–16", "titulo": "A negociação", "texto": "Efrom está sentado entre os heteus e responde em público, diante de todos os que entram pela porta da cidade: 'Não, meu senhor, ouve-me: o campo te dou, também te dou a cova que nele está.' Abraão insiste em pagar: 'Dar-te-ei o dinheiro do campo.' Efrom responde: 'A terra é de quatrocentos siclos de prata; que é isto entre mim e ti?' Abraão pesa a prata na presença dos heteus, 'quatrocentos siclos de prata, corrente entre mercadores'." },
+    { "ref": "17–20", "titulo": "A primeira posse na terra", "texto": "Assim o campo de Efrom em Macpela, defronte de Manre, a caverna e todas as árvores dentro dos limites do campo, passam a ser propriedade de Abraão, diante de todos os heteus. Abraão sepulta Sara ali. O campo e a caverna se tornam dele como possessão de sepultura. Deus prometeu toda a terra; o primeiro pedaço que Abraão possui é um túmulo, sinal de que sua esperança vai além desta vida." }
+  ],
+  "palavras": [
+    { "termo": "estrangeiro e peregrino", "original": "ger wetoshav", "lingua": "hebraico", "significado": "Residente estrangeiro, sem direito de propriedade. Expressão que se torna marca da vida de fé (Hb 11.13; 1Pe 2.11)." },
+    { "termo": "príncipe de Deus", "original": "nesi’ ’Elohim", "lingua": "hebraico", "significado": "Pode significar 'príncipe poderoso'. Os vizinhos reconhecem que Deus está com Abraão." },
+    { "termo": "Macpela", "original": "Makhpelah", "lingua": "hebraico", "significado": "Talvez 'dupla', referindo-se a uma caverna com duas câmaras." },
+    { "termo": "siclo", "original": "sheqel", "lingua": "hebraico", "significado": "Medida de peso, cerca de 11 gramas. Depois se tornou o nome de moedas." }
+  ],
+  "cristo": "Hebreus diz que os patriarcas morreram na fé, sem receber as promessas, confessando que eram estrangeiros e peregrinos e buscando uma pátria melhor, a celestial (Hb 11.13–16). Jesus, que venceu a morte, é a garantia de que a esperança de Abraão não foi em vão: Deus é Deus de Abraão, Isaque e Jacó, 'não é Deus de mortos, mas de vivos' (Mt 22.32). Nele, o túmulo se torna lugar de esperança na ressurreição.",
+  "conexoes": [
+    { "ref": "Hebreus 11.13–16", "texto": "Morreram na fé, confessando que eram estrangeiros e peregrinos." },
+    { "ref": "Atos 7.5, 16", "texto": "Deus não deu a Abraão herança na terra, nem o espaço de um pé." },
+    { "ref": "1 Pedro 2.11", "texto": "Peço-vos, como peregrinos e forasteiros." },
+    { "ref": "1 Tessalonicenses 4.13–14", "texto": "Não vos entristeçais como os que não têm esperança." },
+    { "ref": "Gênesis 49.29–32; 50.13", "texto": "Abraão, Isaque, Rebeca, Lia e Jacó também foram sepultados em Macpela." }
+  ],
+  "reflexao": [
+    "Como você tem vivido o luto? A fé permite chorar e, ao mesmo tempo, ter esperança?",
+    "Abraão fez questão de pagar o preço justo e de forma transparente. Como está sua integridade nos negócios?",
+    "Você se vê como 'estrangeiro e peregrino' neste mundo? Como isso afeta sua relação com bens e com a morte?"
+  ]
+}
