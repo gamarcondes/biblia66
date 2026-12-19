@@ -1,0 +1,32 @@
+{
+  "resumo": "No templo, as autoridades questionam com que autoridade Jesus age; Ele responde com uma pergunta sobre o batismo de João. Conta a parábola dos lavradores maus, que matam o filho do dono da vinha, e cita a pedra rejeitada que se tornou pedra angular. Espiões perguntam se é lícito pagar tributo a César: 'Dai a César o que é de César, e a Deus o que é de Deus.' Os saduceus o testam com a mulher de sete maridos, e Jesus afirma a ressurreição. Por fim, pergunta como o Cristo pode ser filho de Davi se Davi o chama de Senhor, e adverte contra os escribas.",
+  "contexto": "O Sinédrio era o conselho supremo dos judeus, formado por sacerdotes, escribas e anciãos. Os saduceus, ligados à elite sacerdotal, aceitavam como autoridade principal os livros de Moisés e negavam a ressurreição e os anjos. O imposto a Roma era odiado; dizer 'paguem' irritaria o povo, e dizer 'não paguem' seria rebeldia contra Roma. A lei do levirato (Dt 25.5–10) mandava o irmão casar com a viúva sem filhos.",
+  "cronologia": "Semana da Paixão, provavelmente a terça-feira, primeiro dos debates no templo de Jerusalém, poucos dias antes da crucificação, em abril de 30 d.C. (ou 33 d.C.).",
+  "secoes": [
+    { "ref": "1–8", "titulo": "Com que autoridade?", "texto": "Enquanto Jesus ensina no templo, os chefes dos sacerdotes, escribas e anciãos perguntam: 'Com que autoridade fazes estas coisas?' Jesus responde com outra pergunta: 'O batismo de João era do céu ou dos homens?' Eles raciocinam: se dissermos 'do céu', perguntará por que não cremos; se dissermos 'dos homens', o povo nos apedrejará. Respondem que não sabem. 'Também eu vos não digo com que autoridade faço isto.'" },
+    { "ref": "9–19", "titulo": "Os lavradores maus", "texto": "Um homem planta uma vinha, arrenda a lavradores e viaja. Envia servos para receber o fruto, mas os lavradores os espancam e mandam embora sem nada. Por fim, envia o filho amado: 'Talvez, vendo-o, o respeitem.' Mas o matam para ficar com a herança. O dono virá, destruirá aqueles lavradores e dará a vinha a outros. 'Não seja assim!', dizem. Jesus cita: 'A pedra que os edificadores rejeitaram, essa foi posta por cabeça de esquina.' Os escribas e chefes dos sacerdotes entendem que a parábola é contra eles e querem prendê-lo, mas temem o povo." },
+    { "ref": "20–26", "titulo": "O que é de César", "texto": "Mandam espiões, fingindo ser justos, para apanhá-lo e entregá-lo ao governador. Elogiam: ensinas o caminho de Deus segundo a verdade. 'É-nos lícito dar tributo a César ou não?' Jesus percebe a astúcia: 'Mostrai-me uma moeda. De quem tem a imagem e a inscrição?' 'De César.' 'Dai, pois, a César o que é de César, e a Deus o que é de Deus.' Maravilhados com a resposta, se calam." },
+    { "ref": "27–40", "titulo": "Deus de vivos", "texto": "Alguns saduceus, que negam a ressurreição, contam: sete irmãos se casaram sucessivamente com a mesma mulher e morreram sem filhos. Na ressurreição, de quem ela será esposa? Jesus responde: os filhos deste mundo casam, mas os que forem dignos da ressurreição não casam, nem podem mais morrer; são iguais aos anjos e filhos de Deus. Até Moisés mostrou que os mortos ressuscitam, quando chama o Senhor de 'Deus de Abraão, e Deus de Isaque, e Deus de Jacó'. 'Ora, Deus não é Deus de mortos, mas de vivos; porque para ele vivem todos.' Alguns escribas dizem: 'Mestre, disseste bem.' E ninguém mais ousa perguntar." },
+    { "ref": "41–44", "titulo": "Filho e Senhor de Davi", "texto": "Jesus pergunta: como dizem que o Cristo é filho de Davi, se o próprio Davi diz no livro dos Salmos: 'Disse o Senhor ao meu Senhor: Assenta-te à minha direita, até que eu ponha os teus inimigos por escabelo dos teus pés'? Se Davi o chama Senhor, como é seu filho? O Messias é mais que um descendente de Davi: é o seu Senhor." },
+    { "ref": "45–47", "titulo": "Cuidado com os escribas", "texto": "Diante de todo o povo, Jesus diz aos discípulos: 'Guardai-vos dos escribas', que gostam de andar com roupas longas, amam as saudações nas praças, as primeiras cadeiras nas sinagogas e os primeiros lugares nos banquetes, que devoram as casas das viúvas e fazem longas orações por aparência. 'Estes receberão maior condenação.'" }
+  ],
+  "palavras": [
+    { "termo": "autoridade", "original": "exousia", "lingua": "grego", "significado": "Direito e poder legítimo de agir. A pergunta das autoridades é: quem te deu o direito de fazer isso?" },
+    { "termo": "pedra angular", "original": "kephalēn gōnias", "lingua": "grego", "significado": "'Cabeça da esquina', a pedra principal que sustenta e alinha a construção. A Igreja aplicou o Salmo 118 a Jesus (At 4.11; 1Pe 2.7)." },
+    { "termo": "imagem", "original": "eikōn", "lingua": "grego", "significado": "A moeda tinha a imagem de César; o ser humano tem a imagem de Deus (Gn 1.27). Dar a Deus o que é de Deus é entregar-lhe a própria vida." },
+    { "termo": "ressurreição", "original": "anastasis", "lingua": "grego", "significado": "'Levantar-se de novo'. Não é só a alma que sobrevive, mas uma vida nova e transformada, que não morre mais." }
+  ],
+  "cristo": "Jesus é o Filho amado enviado à vinha e rejeitado, a pedra desprezada que Deus fez pedra angular, o Senhor de Davi que se assenta à direita de Deus. Sua autoridade vem do Pai, e Ele mesmo, com sua ressurreição, mostra que Deus é Deus de vivos.",
+  "conexoes": [
+    { "ref": "Isaías 5.1–7", "texto": "O cântico da vinha do Senhor, que deu uvas bravas." },
+    { "ref": "Salmo 118.22", "texto": "A pedra que os construtores rejeitaram." },
+    { "ref": "Salmo 110.1", "texto": "Disse o Senhor ao meu Senhor: assenta-te à minha direita." },
+    { "ref": "Êxodo 3.6", "texto": "Eu sou o Deus de Abraão, de Isaque e de Jacó." },
+    { "ref": "Romanos 13.1–7", "texto": "Dar a cada um o que é devido, inclusive tributos." }
+  ],
+  "reflexao": [
+    "Você reconhece a autoridade de Jesus sobre sua vida ou, como as autoridades, prefere não responder?",
+    "Se você tem a imagem de Deus, o que significa 'dar a Deus o que é de Deus' na prática?",
+    "A esperança da ressurreição muda a forma como você encara a morte e as perdas?"
+  ]
+}

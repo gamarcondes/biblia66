@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus percorre cidades e aldeias acompanhado dos doze e de mulheres que o sustentavam com seus bens. Conta a parábola do semeador e a explica, fala da candeia e diz que sua família são os que ouvem e praticam a palavra de Deus. Acalma uma tempestade, liberta o endemoninhado geraseno chamado Legião, cura uma mulher que sofria de hemorragia havia doze anos e ressuscita a filha de Jairo, de doze anos.",
+  "contexto": "Na época, mestres judeus raramente tinham mulheres entre seus seguidores. Lucas destaca que várias mulheres, algumas curadas por Jesus, viajavam com Ele e o sustentavam: Maria Madalena, Joana, mulher de Cuza, administrador de Herodes, e Suzana. A região dos gerasenos era gentia, na Decápolis. A mulher com hemorragia era considerada impura e excluída da vida religiosa por doze anos.",
+  "cronologia": "Por volta de 28–29 d.C., no ministério na Galileia. Os quatro milagres dos vv. 22–56 mostram o poder de Jesus sobre a natureza, os demônios, a doença e a morte, em sequência.",
+  "secoes": [
+    { "ref": "1–3", "titulo": "As mulheres que serviam", "texto": "Jesus anuncia o Reino de Deus de cidade em cidade, com os doze e algumas mulheres que Ele havia curado: Maria Madalena, de quem saíram sete demônios, Joana, mulher de Cuza, procurador de Herodes, Suzana e muitas outras, que o serviam com seus bens." },
+    { "ref": "4–15", "titulo": "O semeador", "texto": "Jesus conta a parábola do semeador: parte da semente cai no caminho, parte sobre pedra, parte entre espinhos, parte em boa terra, que dá fruto a cem por um. Aos discípulos, explica: a semente é a palavra de Deus. Os do caminho ouvem, mas o diabo tira a palavra; os da pedra recebem com alegria, mas não têm raiz e desistem na provação; os dos espinhos são sufocados pelos cuidados, riquezas e deleites da vida; os da boa terra 'com coração honesto e bom, ouvindo a palavra, a conservam, e dão fruto com perseverança'." },
+    { "ref": "16–18", "titulo": "A candeia", "texto": "Ninguém acende uma candeia para cobri-la com um vaso ou pô-la debaixo da cama, mas no velador, para que os que entram vejam a luz. Tudo o que está escondido será revelado. 'Vede, pois, como ouvis': a quem tem, mais será dado." },
+    { "ref": "19–21", "titulo": "Minha mãe e meus irmãos", "texto": "A mãe e os irmãos de Jesus não conseguem chegar até Ele por causa da multidão. Jesus diz: 'Minha mãe e meus irmãos são aqueles que ouvem a palavra de Deus e a executam.'" },
+    { "ref": "22–25", "titulo": "Onde está a vossa fé?", "texto": "Atravessando o lago, Jesus adormece. Uma tempestade enche o barco de água, e os discípulos o acordam: 'Mestre, Mestre, perecemos!' Ele repreende o vento e as ondas, e vem bonança. 'Onde está a vossa fé?' Cheios de temor e admiração, perguntam: 'Quem é este, que até aos ventos e à água manda, e lhe obedecem?'" },
+    { "ref": "26–39", "titulo": "Legião", "texto": "Na terra dos gerasenos, um homem endemoninhado, sem roupa, que vivia nos sepulcros, prostra-se diante de Jesus: 'Que tenho eu contigo, Jesus, Filho do Deus Altíssimo?' Seu nome é Legião, porque muitos demônios tinham entrado nele. Os demônios pedem para não ir ao abismo e entrar nos porcos; a manada se precipita no lago. O povo encontra o homem 'vestido e em perfeito juízo, assentado aos pés de Jesus', e, com medo, pede que Jesus vá embora. O homem quer acompanhar Jesus, mas Ele o envia: 'Torna para tua casa, e conta quão grandes coisas te fez Deus.' Ele anuncia por toda a cidade o que Jesus fez." },
+    { "ref": "40–56", "titulo": "Duas filhas de doze anos", "texto": "Jairo, chefe da sinagoga, pede que Jesus vá à sua casa, pois sua filha única, de doze anos, está morrendo. No caminho, uma mulher que sofria de hemorragia havia doze anos e não fora curada por ninguém toca na orla do manto de Jesus e é curada. 'Quem é que me tocou?' Ela confessa diante de todos. 'Tem bom ânimo, filha, a tua fé te salvou; vai em paz.' Chega a notícia de que a menina morreu. 'Não temas; crê somente, e será salva.' Jesus diz que ela dorme, e riem dele. Ele a toma pela mão: 'Levanta-te, menina.' Seu espírito volta, e ela se levanta. Jesus manda que lhe deem de comer." }
+  ],
+  "palavras": [
+    { "termo": "serviam", "original": "diēkonoun", "lingua": "grego", "significado": "Da raiz de 'diácono'. As mulheres sustentavam financeiramente o ministério de Jesus: um papel valioso que Lucas faz questão de registrar." },
+    { "termo": "perseverança", "original": "hypomonē", "lingua": "grego", "significado": "'Permanecer debaixo', resistência paciente. Só Lucas acrescenta que a boa terra dá fruto 'com perseverança'." },
+    { "termo": "abismo", "original": "abyssos", "lingua": "grego", "significado": "O lugar de prisão dos espíritos maus (Ap 20.1–3). Os demônios sabem que Jesus tem autoridade para mandá-los para lá." },
+    { "termo": "assentado aos pés", "original": "kathēmenon para tous podas", "lingua": "grego", "significado": "A postura de um discípulo diante do mestre, como Maria de Betânia (Lc 10.39). O homem liberto se torna discípulo." }
+  ],
+  "cristo": "Jesus é o semeador da palavra, o centro de uma nova família, o Senhor que manda nos ventos e nas águas, o Filho do Deus Altíssimo que liberta de uma legião de demônios, e o Senhor da vida que cura a impura e ressuscita a morta. Ele chama pelo nome de 'filha' uma mulher excluída por doze anos.",
+  "conexoes": [
+    { "ref": "Isaías 55.10–11", "texto": "A palavra de Deus é como a chuva que faz a semente brotar." },
+    { "ref": "Salmo 107.29", "texto": "Fez cessar a tormenta, e as ondas se acalmaram." },
+    { "ref": "Mateus 13; Marcos 4–5", "texto": "Os mesmos episódios nos outros Evangelhos." },
+    { "ref": "Lucas 24.10", "texto": "Maria Madalena e Joana entre as primeiras testemunhas da ressurreição." }
+  ],
+  "reflexao": [
+    "As mulheres serviram Jesus com o que tinham. Como você pode sustentar a obra de Deus com seus recursos?",
+    "'Vede como ouvis.' Como você tem ouvido a Palavra: com pressa, com distração, ou com um coração que guarda?",
+    "Jesus perguntou 'onde está a vossa fé?'. Onde está a sua fé no meio da tempestade atual?"
+  ]
+}

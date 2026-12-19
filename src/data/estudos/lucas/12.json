@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus adverte contra a hipocrisia e diz para não temer os homens, porque Deus cuida até dos pardais. Um homem pede que Ele resolva uma herança, e Jesus conta a parábola do rico insensato, que acumulou bens mas não era rico para com Deus. Ensina a não andar ansiosos, mas buscar o Reino; vender e dar esmolas, porque onde está o tesouro, aí está o coração. Pede servos vigilantes e fiéis à espera do Senhor, diz que veio trazer fogo e divisão, e cobra que discirnam os tempos e se reconciliem enquanto há tempo.",
+  "contexto": "Pedir a um rabino que arbitrasse questões de herança era comum. A Lei dava ao filho mais velho porção dobrada. Os celeiros guardavam a produção do ano; construir maiores era sinal de grande prosperidade. A imagem de servos esperando o senhor voltar de um casamento era familiar: festas de casamento podiam durar dias, sem hora certa de volta.",
+  "cronologia": "Durante a viagem a Jerusalém, por volta do fim de 29 d.C., diante de uma multidão de 'muitos milhares' (v. 1). Grande parte deste capítulo só aparece em Lucas, como a parábola do rico insensato.",
+  "secoes": [
+    { "ref": "1–12", "titulo": "Não temais", "texto": "Jesus adverte: cuidado com o fermento dos fariseus, a hipocrisia. Nada está oculto que não venha a ser revelado. 'Não temais os que matam o corpo'; temam a Deus. Cinco pardais são vendidos por duas moedinhas, e nenhum é esquecido por Deus; até os cabelos estão contados. Quem confessar Jesus diante dos homens, Ele confessará diante dos anjos. Quando forem levados a tribunais, o Espírito Santo ensinará o que dizer." },
+    { "ref": "13–21", "titulo": "O rico insensato", "texto": "Alguém pede que Jesus mande o irmão dividir a herança. 'Homem, quem me pôs a mim por juiz?' E alerta: 'Acautelai-vos e guardai-vos da avareza; porque a vida de qualquer não consiste na abundância do que possui.' Um rico teve grande colheita e decidiu derrubar os celeiros e construir maiores: 'Alma, tens em depósito muitos bens para muitos anos; descansa, come, bebe e folga.' Mas Deus disse: 'Louco, esta noite te pedirão a tua alma; e o que tens preparado para quem será?' Assim é quem ajunta para si e não é rico para com Deus." },
+    { "ref": "22–34", "titulo": "Buscai o Reino", "texto": "Não andem ansiosos pela comida e pela roupa: a vida é mais que isso. Olhem os corvos, que Deus alimenta, e os lírios, mais bem vestidos que Salomão. Quem pode, com ansiedade, acrescentar um côvado à sua vida? O Pai sabe do que precisam. 'Buscai antes o Reino de Deus, e todas estas coisas vos serão acrescentadas. Não temais, ó pequeno rebanho, porque a vosso Pai agradou dar-vos o Reino.' Vendam o que têm e deem esmolas; façam um tesouro nos céus. 'Onde estiver o vosso tesouro, ali estará também o vosso coração.'" },
+    { "ref": "35–48", "titulo": "Servos vigilantes", "texto": "Estejam com os lombos cingidos e as candeias acesas, como servos que esperam o senhor voltar do casamento. Felizes os que ele encontrar vigiando: ele mesmo se cingirá e os servirá à mesa. Estejam prontos, porque o Filho do Homem virá na hora que não imaginam. Pedro pergunta se é para eles. Jesus fala do mordomo fiel e prudente que o senhor encontra cuidando bem dos outros, e do servo que diz 'meu senhor tarda' e maltrata os outros. 'A qualquer que muito for dado, muito se lhe pedirá.'" },
+    { "ref": "49–53", "titulo": "Fogo e divisão", "texto": "'Vim lançar fogo na terra; e que mais quero, se já está aceso?' Jesus tem um batismo pelo qual passar, sua morte, e se angustia até que se cumpra. Ele não veio trazer uma paz superficial, mas divisão: famílias se dividirão por causa dele." },
+    { "ref": "54–59", "titulo": "Os sinais dos tempos", "texto": "Vocês sabem prever chuva quando veem nuvens no oeste, e calor quando sopra o vento sul. 'Hipócritas, sabeis discernir a face da terra e do céu, e como não sabeis discernir este tempo?' Façam acordo com o adversário enquanto estão a caminho, antes de chegar ao juiz. É urgente se acertar com Deus." }
+  ],
+  "palavras": [
+    { "termo": "avareza", "original": "pleonexia", "lingua": "grego", "significado": "Literalmente 'querer ter mais'. A ganância insaciável que Paulo chama de idolatria (Cl 3.5)." },
+    { "termo": "louco", "original": "aphrōn", "lingua": "grego", "significado": "'Sem juízo', insensato. Lembra o Salmo 14.1: 'Disse o néscio no seu coração: Não há Deus.' O rico vivia como se Deus não existisse." },
+    { "termo": "pequeno rebanho", "original": "mikron poimnion", "lingua": "grego", "significado": "Uma expressão carinhosa. Os discípulos eram poucos e frágeis, mas o Pai tinha prazer em lhes dar o Reino." },
+    { "termo": "batismo", "original": "baptisma", "lingua": "grego", "significado": "Aqui, imagem de ser 'mergulhado' no sofrimento e na morte. Jesus fala da cruz como um batismo que precisa enfrentar." }
+  ],
+  "cristo": "Jesus é o Senhor que conhece até os pardais, o juiz diante de quem seremos confessados, o Senhor que voltará de surpresa e, espantosamente, servirá seus servos à mesa. Ele caminha para o 'batismo' da cruz com angústia e determinação.",
+  "conexoes": [
+    { "ref": "Eclesiastes 2.18–26; 5.10–15", "texto": "A vaidade de acumular riquezas que ficam para outros." },
+    { "ref": "Salmo 49.16–20", "texto": "O rico nada levará consigo quando morrer." },
+    { "ref": "Mateus 6.19–34", "texto": "Os tesouros e a ansiedade no Sermão do Monte." },
+    { "ref": "1 Timóteo 6.17–19", "texto": "Os ricos sejam ricos de boas obras." },
+    { "ref": "João 13.4–5", "texto": "Jesus se cinge e serve os discípulos." }
+  ],
+  "reflexao": [
+    "Se Deus perguntasse hoje 'o que tens preparado, para quem será?', o que você responderia?",
+    "O que mais deixa você ansioso? Como a imagem dos corvos e lírios fala com você?",
+    "O que Deus deu muito a você, e o que Ele espera que você faça com isso?"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "resumo": "Jesus conta a parábola de um administrador desonesto que, prestes a ser demitido, reduz as dívidas dos devedores do patrão para ganhar amigos; o patrão elogia sua esperteza. Jesus ensina a usar os bens deste mundo para fins eternos, a ser fiel no pouco e que ninguém pode servir a Deus e ao dinheiro. Os fariseus, amantes do dinheiro, zombam, e Jesus os confronta. Depois conta a história do rico que vivia no luxo e do mendigo Lázaro, à sua porta: depois da morte, os papéis se invertem, e há um grande abismo entre eles.",
+  "contexto": "Administradores (mordomos) cuidavam dos bens de proprietários ricos e tinham autoridade para negociar dívidas. As dívidas eram em produtos: azeite e trigo. Alguns estudiosos pensam que o administrador cortou os juros ou sua própria comissão. No pensamento judaico, 'o seio de Abraão' indicava o lugar de honra e consolo dos justos após a morte. O 'Hades' era o lugar dos mortos.",
+  "cronologia": "Durante a viagem a Jerusalém, por volta do início de 30 d.C., continuando o ensino de Lucas 15, diante de discípulos e fariseus. As duas parábolas só aparecem em Lucas.",
+  "secoes": [
+    { "ref": "1–13", "titulo": "O administrador esperto", "texto": "Um administrador é acusado de desperdiçar os bens do patrão e vai ser demitido. Sem força para cavar e com vergonha de mendigar, ele chama os devedores e reduz suas dívidas: de cem cados de azeite para cinquenta, de cem coros de trigo para oitenta, para ser recebido por eles depois. O patrão elogia sua esperteza, não sua desonestidade. Jesus conclui: os filhos deste mundo são mais espertos com seus interesses do que os filhos da luz. Usem as riquezas para fazer amigos que os recebam nos tabernáculos eternos. Quem é fiel no mínimo é fiel no muito. 'Nenhum servo pode servir a dois senhores... Não podeis servir a Deus e a Mamom.'" },
+    { "ref": "14–18", "titulo": "Os amantes do dinheiro", "texto": "Os fariseus, avarentos, zombam de Jesus. Ele responde: vocês se justificam diante dos homens, mas Deus conhece o coração; 'o que entre os homens é elevado, perante Deus é abominação'. A Lei e os Profetas duraram até João; desde então o Reino de Deus é anunciado. Mas nem um til da Lei deixará de se cumprir, e Jesus dá como exemplo a seriedade do casamento." },
+    { "ref": "19–31", "titulo": "O rico e Lázaro", "texto": "Um rico se vestia de púrpura e linho finíssimo e se banqueteava todos os dias. À sua porta ficava um mendigo, Lázaro, coberto de chagas, desejando as migalhas; até os cães lambiam suas feridas. Lázaro morre e é levado pelos anjos ao seio de Abraão; o rico morre, é sepultado e está em tormentos no Hades. Ele pede que Lázaro molhe a ponta do dedo para refrescar sua língua. Abraão responde: você recebeu os bens em vida, e Lázaro os males; agora ele é consolado e você atormentado, e há um grande abismo entre os dois. O rico pede que Lázaro avise seus cinco irmãos. 'Têm Moisés e os Profetas; ouçam-nos.' 'Mas, se algum dos mortos fosse ter com eles, arrepender-se-iam.' 'Se não ouvem a Moisés e aos Profetas, tampouco acreditarão, ainda que algum dos mortos ressuscite.'" }
+  ],
+  "palavras": [
+    { "termo": "Mamom", "original": "mamōnas", "lingua": "aramaico", "significado": "Riqueza, posses, aquilo em que se confia. Jesus trata o dinheiro como um senhor rival de Deus, que exige lealdade." },
+    { "termo": "prudentemente", "original": "phronimōs", "lingua": "grego", "significado": "Com sagacidade, pensando no futuro. O elogio não é à desonestidade, mas à capacidade de agir com visão de futuro." },
+    { "termo": "Lázaro", "original": "Lazaros", "lingua": "grego (do hebraico El‘azar)", "significado": "'Deus ajuda'. É o único personagem com nome numa parábola de Jesus. O pobre tem nome; o rico, não." },
+    { "termo": "abismo", "original": "chasma", "lingua": "grego", "significado": "Um abismo enorme e intransponível. Depois da morte, as escolhas desta vida se tornam definitivas." }
+  ],
+  "cristo": "Jesus é o Senhor que conhece o coração e denuncia a idolatria do dinheiro. No fim da parábola, há uma ironia profunda: Ele mesmo ressuscitaria dos mortos, e ainda assim muitos não creriam. Ele cumpre 'Moisés e os Profetas', que apontam para Ele (Lc 24.27).",
+  "conexoes": [
+    { "ref": "1 Timóteo 6.9–10, 17–19", "texto": "O amor ao dinheiro é raiz de todos os males; ricos em boas obras." },
+    { "ref": "Provérbios 21.13", "texto": "Quem tapa o ouvido ao clamor do pobre também clamará e não será ouvido." },
+    { "ref": "Tiago 2.1–7; 5.1–5", "texto": "A advertência contra o favoritismo e contra os ricos opressores." },
+    { "ref": "João 11.43–53", "texto": "Outro Lázaro ressuscita, e mesmo assim os líderes não creem." }
+  ],
+  "debate": "Há discussão sobre se a história do rico e Lázaro é uma parábola ou um relato literal da vida após a morte. Muitos evangélicos a entendem como parábola que usa imagens conhecidas da época (seio de Abraão, Hades), sem pretender descrever em detalhe o além, mas ensinando verdades firmes: a realidade do juízo, a inversão final, o caráter definitivo das escolhas e a suficiência das Escrituras.",
+  "reflexao": [
+    "Como você tem usado seu dinheiro e seus bens: para si mesmo ou também para 'fazer amigos' para a eternidade?",
+    "Quem é o 'Lázaro' à sua porta, alguém que você vê todos os dias e de quem não se aproxima?",
+    "Abraão disse que bastava ouvir Moisés e os Profetas. Como está seu relacionamento com as Escrituras?"
+  ]
+}

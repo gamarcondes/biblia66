@@ -1,0 +1,33 @@
+{
+  "resumo": "Jesus defende os discípulos que colhem espigas no sábado e cura no sábado um homem com a mão direita atrofiada, enfurecendo os líderes. Depois de passar a noite inteira orando, escolhe os doze apóstolos. Num lugar plano, faz o 'Sermão da Planície': bem-aventurados os pobres, os famintos, os que choram e os perseguidos; ai dos ricos, dos fartos e dos que riem. Ensina a amar os inimigos, a ser misericordioso como o Pai, a não julgar, que a árvore se conhece pelos frutos e que só quem pratica suas palavras constrói sobre a rocha.",
+  "contexto": "O Sermão da Planície em Lucas é parecido com o Sermão do Monte em Mateus 5–7, mas mais curto e direto. Lucas apresenta quatro bem-aventuranças e quatro 'ais', em paralelo, e fala diretamente aos 'pobres', não aos 'pobres de espírito': em Lucas, Deus se preocupa com a pobreza real. A regra de ouro já existia de forma negativa entre os rabinos ('não faças aos outros o que não queres para ti'); Jesus a apresenta de forma positiva.",
+  "cronologia": "Por volta de 28 d.C., na Galileia. A escolha dos doze acontece depois do aumento da oposição (v. 11). Lucas é o único que diz que Jesus passou a noite toda em oração antes dessa decisão.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Senhor do sábado", "texto": "Num sábado, os discípulos colhem espigas, esfregam-nas nas mãos e comem. Os fariseus acusam. Jesus lembra Davi e os pães da proposição: 'O Filho do Homem é Senhor até do sábado.' Noutro sábado, na sinagoga, há um homem com a mão direita atrofiada. Jesus conhece os pensamentos dos que o vigiam, chama o homem para o meio e pergunta: 'É lícito nos sábados fazer bem, ou fazer mal? Salvar a vida, ou matar?' Cura o homem. Os líderes se enchem de furor e discutem o que fazer com Jesus." },
+    { "ref": "12–16", "titulo": "Uma noite de oração", "texto": "Jesus sobe ao monte para orar e passa a noite em oração a Deus. De manhã, chama os discípulos e escolhe doze, a quem chama de apóstolos: de Simão Pedro a Judas Iscariotes, 'que foi o traidor'." },
+    { "ref": "17–26", "titulo": "Bem-aventuranças e ais", "texto": "Num lugar plano, uma grande multidão vem ouvi-lo e ser curada; todos procuram tocá-lo, porque dele sai poder. Olhando para os discípulos, Jesus diz: bem-aventurados vós, os pobres, porque vosso é o Reino de Deus; os que agora tendes fome, porque sereis fartos; os que agora chorais, porque haveis de rir; os odiados e rejeitados por causa do Filho do Homem, porque grande é o vosso galardão no céu. Mas ai de vós, ricos, que já tendes a vossa consolação; ai dos fartos, dos que agora riem, e de quando todos falarem bem de vós." },
+    { "ref": "27–36", "titulo": "Amai vossos inimigos", "texto": "'Amai a vossos inimigos, fazei bem aos que vos aborrecem; bendizei os que vos maldizem, e orai pelos que vos caluniam.' Oferecer a outra face, dar a quem pede, não exigir de volta. 'Como vós quereis que os homens vos façam, da mesma maneira lhes fazei vós também.' Amar só quem nos ama até os pecadores fazem. Emprestem sem esperar nada, e serão filhos do Altíssimo, que é bom até para os ingratos e maus. 'Sede, pois, misericordiosos, como também vosso Pai é misericordioso.'" },
+    { "ref": "37–42", "titulo": "A medida generosa", "texto": "Não julguem, e não serão julgados; perdoem, e serão perdoados; deem, e será dado a vocês 'boa medida, recalcada, sacudida e transbordando'. Com a medida que usarem, serão medidos. Pode um cego guiar outro cego? Por que ver o argueiro no olho do irmão e não a trave no próprio? Primeiro tire a trave do seu olho." },
+    { "ref": "43–45", "titulo": "A árvore e o coração", "texto": "Não há árvore boa que dê mau fruto, nem árvore má que dê bom fruto. Cada árvore se conhece pelo fruto. O homem bom tira coisas boas do bom tesouro do coração; o mau, coisas más. 'Da abundância do coração fala a boca.'" },
+    { "ref": "46–49", "titulo": "Por que me chamais Senhor?", "texto": "'Por que me chamais Senhor, Senhor, e não fazeis o que eu digo?' Quem ouve e pratica é como um homem que cavou fundo e pôs o alicerce sobre a rocha: veio a enchente e não abalou a casa. Quem ouve e não pratica construiu sobre a terra, sem alicerce, e a ruína foi grande." }
+  ],
+  "palavras": [
+    { "termo": "apóstolos", "original": "apostolous", "lingua": "grego", "significado": "'Enviados'. Lucas, que também escreveu Atos, usa muito essa palavra para os doze, base da igreja que nasceria." },
+    { "termo": "ai", "original": "ouai", "lingua": "grego", "significado": "Lamento profético. Não é uma maldição, mas um aviso: quem encontra toda a sua consolação nas riquezas agora corre o risco de perder o que é eterno." },
+    { "termo": "misericordiosos", "original": "oiktirmones", "lingua": "grego", "significado": "Compassivos, de coração terno. Em Mateus, o paralelo diz 'perfeitos'; em Lucas, a perfeição do Pai é descrita como misericórdia." },
+    { "termo": "galardão", "original": "misthos", "lingua": "grego", "significado": "'Salário', 'recompensa'. Deus não esquece o que se sofre ou se dá por amor a Ele." }
+  ],
+  "cristo": "Jesus é o Senhor do sábado, que restaura a vida; o homem de oração que escolhe seus apóstolos depois de uma noite com o Pai; o Mestre que vira de cabeça para baixo os valores do mundo. Ele mesmo viveu o que ensinou: amou os inimigos e, na cruz, orou por quem o crucificava (Lc 23.34).",
+  "conexoes": [
+    { "ref": "Mateus 5–7", "texto": "O Sermão do Monte, paralelo mais longo." },
+    { "ref": "Isaías 61.1–3", "texto": "Boas novas aos pobres e consolo aos que choram." },
+    { "ref": "Êxodo 34.6", "texto": "O Senhor, Deus misericordioso e compassivo." },
+    { "ref": "Tiago 5.1–6", "texto": "A advertência aos ricos que oprimem." },
+    { "ref": "Romanos 12.14–21", "texto": "Abençoai os que vos perseguem." }
+  ],
+  "reflexao": [
+    "Jesus orou a noite inteira antes de uma decisão importante. Que decisão em sua vida precisa de mais oração?",
+    "Os 'ais' falam aos que já têm sua consolação agora. Em que você busca consolo fora de Deus?",
+    "Pense em alguém difícil. Como seria ser 'misericordioso como o Pai' com essa pessoa nesta semana?"
+  ]
+}

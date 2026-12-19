@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus conta a parábola da viúva que insiste com um juiz injusto, para ensinar a orar sempre e não desanimar. Depois, a parábola do fariseu e do publicano no templo: o publicano que pede misericórdia volta justificado. Jesus recebe as crianças e diz que o Reino é dos que são como elas. Um chefe rico pergunta o que fazer para herdar a vida eterna e vai embora triste quando Jesus o manda vender tudo. Jesus anuncia pela terceira vez sua morte e ressurreição, e perto de Jericó cura um cego que clama: 'Jesus, Filho de Davi, tem misericórdia de mim!'",
+  "contexto": "Viúvas eram símbolo de pessoas sem proteção nem recursos. O fariseu jejuava duas vezes por semana, mais do que a Lei exigia (só no Dia da Expiação), e dava o dízimo de tudo. Os publicanos eram vistos como traidores e ladrões. Riquezas eram vistas como sinal da bênção de Deus, por isso os discípulos se espantam: 'Quem pode, então, salvar-se?'",
+  "cronologia": "Fim da viagem a Jerusalém, na primavera de 30 d.C. (ou 33 d.C., conforme outra cronologia), poucos dias antes da última Páscoa. A cura do cego acontece perto de Jericó, a cerca de 25 km de Jerusalém. As duas primeiras parábolas só aparecem em Lucas.",
+  "secoes": [
+    { "ref": "1–8", "titulo": "A viúva insistente", "texto": "Jesus conta uma parábola sobre o dever de orar sempre e nunca desfalecer. Um juiz não temia a Deus nem respeitava ninguém. Uma viúva o procurava sem parar: 'Faze-me justiça contra o meu adversário.' Por fim, ele cede, só para não ser incomodado. Se até um juiz injusto age assim, 'e Deus não fará justiça aos seus escolhidos, que clamam a ele de dia e de noite?' Fará, e depressa. 'Quando, porém, vier o Filho do Homem, porventura achará fé na terra?'" },
+    { "ref": "9–14", "titulo": "O fariseu e o publicano", "texto": "Para alguns que confiavam em si mesmos e desprezavam os outros, Jesus conta: dois homens sobem ao templo para orar. O fariseu, de pé, ora consigo mesmo: 'Ó Deus, graças te dou porque não sou como os demais homens... nem ainda como este publicano. Jejuo duas vezes na semana, e dou os dízimos.' O publicano, de longe, nem levanta os olhos ao céu; bate no peito: 'Ó Deus, tem misericórdia de mim, pecador!' 'Digo-vos que este desceu justificado para sua casa, e não aquele.' Quem se exalta será humilhado." },
+    { "ref": "15–17", "titulo": "Deixai vir as crianças", "texto": "Trazem até bebês para Jesus tocá-los, e os discípulos repreendem. Jesus os chama: 'Deixai vir a mim os pequeninos, e não os impeçais, porque dos tais é o Reino de Deus.' Quem não receber o Reino como uma criança, de nenhum modo entrará nele." },
+    { "ref": "18–30", "titulo": "O chefe rico", "texto": "Um líder pergunta: 'Bom Mestre, que farei para herdar a vida eterna?' Jesus responde: 'Por que me chamas bom? Ninguém há bom senão um, que é Deus', e lembra os mandamentos. 'Todas essas coisas tenho observado desde a minha mocidade.' 'Ainda te falta uma coisa: vende tudo quanto tens, reparte-o pelos pobres, e terás um tesouro no céu; depois, vem, e segue-me.' Ele fica muito triste, porque era muito rico. Jesus diz que é mais fácil um camelo passar pelo fundo de uma agulha do que um rico entrar no Reino. 'Quem pode, então, salvar-se?' 'As coisas que são impossíveis aos homens são possíveis a Deus.' Pedro lembra que deixaram tudo, e Jesus promete muito mais nesta vida e a vida eterna." },
+    { "ref": "31–34", "titulo": "O terceiro anúncio", "texto": "Jesus chama os doze à parte: 'Eis que subimos a Jerusalém, e se cumprirá no Filho do Homem tudo o que pelos profetas foi escrito.' Será entregue aos gentios, escarnecido, injuriado, cuspido, açoitado e morto, e ao terceiro dia ressuscitará. Mas eles nada entendem; o sentido lhes está encoberto." },
+    { "ref": "35–43", "titulo": "O cego de Jericó", "texto": "Perto de Jericó, um cego mendiga à beira do caminho. Ao saber que Jesus passa, clama: 'Jesus, Filho de Davi, tem misericórdia de mim!' Mandam que se cale, mas ele grita ainda mais. Jesus para e pergunta: 'Que queres que te faça?' 'Senhor, que eu veja.' 'Vê; a tua fé te salvou.' No mesmo instante ele vê e segue Jesus glorificando a Deus, e todo o povo dá louvores." }
+  ],
+  "palavras": [
+    { "termo": "desfalecer", "original": "enkakein", "lingua": "grego", "significado": "Perder o ânimo, desistir por cansaço. A parábola é um remédio contra a desistência na oração." },
+    { "termo": "tem misericórdia", "original": "hilasthēti", "lingua": "grego", "significado": "Literalmente 'sê propício', 'faz expiação por mim'. É a linguagem do sacrifício que cobre o pecado." },
+    { "termo": "justificado", "original": "dedikaiōmenos", "lingua": "grego", "significado": "Declarado justo diante de Deus. Não pelo próprio mérito, mas pela misericórdia pedida com humildade. Paulo desenvolve essa verdade em Romanos." },
+    { "termo": "Filho de Davi", "original": "huie Dauid", "lingua": "grego", "significado": "Título do Messias prometido. O cego 'vê' quem Jesus é antes de enxergar com os olhos." }
+  ],
+  "cristo": "Jesus é o Filho de Davi que abre os olhos dos cegos, o Mestre que recebe as crianças e o Filho do Homem que sobe a Jerusalém para cumprir as Escrituras com sua morte e ressurreição. A justificação do publicano só é possível porque Ele se oferece como sacrifício pelos pecadores.",
+  "conexoes": [
+    { "ref": "Salmo 51.1, 17", "texto": "Tem misericórdia de mim; o coração quebrantado Deus não despreza." },
+    { "ref": "Romanos 3.21–28", "texto": "O homem é justificado pela fé, sem as obras da Lei." },
+    { "ref": "Isaías 53.3–5", "texto": "O Servo desprezado, ferido pelas nossas transgressões." },
+    { "ref": "Isaías 35.5", "texto": "Os olhos dos cegos serão abertos." },
+    { "ref": "Marcos 10.13–52", "texto": "As crianças, o jovem rico e o cego Bartimeu em Marcos." }
+  ],
+  "reflexao": [
+    "Em que assunto você parou de orar por desânimo? O que a viúva ensina sobre isso?",
+    "Você se compara aos outros para se sentir melhor, como o fariseu? Como seria orar como o publicano?",
+    "O que pode estar impedindo você de seguir Jesus por inteiro, como as riquezas impediram o chefe rico?"
+  ]
+}

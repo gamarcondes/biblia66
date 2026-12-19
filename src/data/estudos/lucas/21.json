@@ -1,0 +1,34 @@
+{
+  "resumo": "Jesus vê os ricos depositando ofertas no templo e uma viúva pobre que deposita duas pequenas moedas: ela deu mais que todos, porque deu tudo o que tinha. Quando alguns admiram a beleza do templo, Jesus anuncia que não ficará pedra sobre pedra. Fala de falsos cristos, guerras, terremotos e perseguições, da destruição de Jerusalém cercada por exércitos e dos sinais no céu antes da vinda do Filho do Homem com poder e glória. Termina chamando à vigilância e à oração.",
+  "contexto": "O templo reconstruído por Herodes era uma das maravilhas da época, com pedras enormes e ornamentos de ouro. As 'duas pequenas moedas' (leptos) eram as de menor valor em circulação. Cerca de quarenta anos depois, em 70 d.C., os exércitos romanos de Tito cercaram e destruíram Jerusalém e o templo. Segundo a tradição, os cristãos fugiram antes para Pela, do outro lado do Jordão, lembrando a advertência de Jesus.",
+  "cronologia": "Semana da Paixão, provavelmente na terça-feira, em abril de 30 d.C. (ou 33 d.C.). O discurso trata de acontecimentos próximos (70 d.C.) e do fim dos tempos. Jesus passava os dias ensinando no templo e as noites no Monte das Oliveiras.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "A oferta da viúva", "texto": "Jesus observa os ricos lançando ofertas no gazofilácio e uma viúva pobre lançando duas pequenas moedas. 'Em verdade vos digo que lançou mais do que todos esta pobre viúva; porque todos aqueles deram como oferta de Deus do que lhes sobejava, mas esta, da sua pobreza, deu todo o sustento que tinha.' Deus mede a oferta pelo coração e pelo sacrifício, não pelo valor." },
+    { "ref": "5–9", "titulo": "Pedra sobre pedra", "texto": "Alguns admiram o templo, ornado de belas pedras e ofertas. Jesus diz: virão dias em que não ficará pedra sobre pedra. Perguntam quando e qual será o sinal. Jesus adverte: 'Vede que não sejais enganados', pois muitos virão em seu nome dizendo 'sou eu' e 'o tempo está próximo'. Não os sigam. Quando ouvirem de guerras e revoltas, não se assustem: é preciso que aconteçam primeiro, mas o fim não será logo." },
+    { "ref": "10–19", "titulo": "Perseguição e perseverança", "texto": "Nação se levantará contra nação; haverá terremotos, fomes, pestes e sinais do céu. Mas antes os discípulos serão perseguidos, levados a sinagogas e prisões, diante de reis e governadores, por causa do nome de Jesus. Isso será ocasião de testemunho. Não precisam preparar a defesa: 'eu vos darei boca e sabedoria'. Serão traídos até por pais e irmãos e odiados por todos, 'mas não se perderá um só cabelo da vossa cabeça. Na vossa paciência possuí as vossas almas.'" },
+    { "ref": "20–24", "titulo": "Jerusalém cercada", "texto": "'Quando virdes Jerusalém cercada de exércitos, sabei então que é chegada a sua desolação.' Os que estiverem na Judeia devem fugir para os montes. São dias de vingança, para que se cumpra o que está escrito. Muitos cairão pela espada e serão levados cativos, 'e Jerusalém será pisada pelos gentios, até que os tempos dos gentios se completem'." },
+    { "ref": "25–28", "titulo": "Levantai a cabeça", "texto": "Haverá sinais no sol, na lua e nas estrelas; angústia das nações, com o bramido do mar e das ondas; homens desmaiando de medo, pois os poderes dos céus serão abalados. 'E então verão vir o Filho do Homem numa nuvem, com poder e grande glória.' Quando essas coisas começarem, 'olhai para cima e levantai as vossas cabeças, porque a vossa redenção está próxima'." },
+    { "ref": "29–33", "titulo": "A figueira", "texto": "Jesus conta a parábola da figueira e de todas as árvores: quando brotam, vocês sabem que o verão está perto. Assim, quando virem essas coisas, saibam que o Reino de Deus está perto. 'Não passará esta geração até que tudo aconteça. Passará o céu e a terra, mas as minhas palavras não hão de passar.'" },
+    { "ref": "34–38", "titulo": "Vigiai e orai", "texto": "'Olhai por vós, não aconteça que os vossos corações se carreguem de glutonaria, de embriaguez e dos cuidados da vida, e venha sobre vós de improviso aquele dia.' Ele virá como um laço sobre todos. 'Vigiai, pois, em todo o tempo, orando, para que sejais havidos por dignos de evitar todas estas coisas... e de estar em pé diante do Filho do Homem.' De dia Jesus ensina no templo, de noite fica no Monte das Oliveiras, e o povo madruga para ouvi-lo." }
+  ],
+  "palavras": [
+    { "termo": "pequenas moedas", "original": "lepta", "lingua": "grego", "significado": "O lepto era a moeda de cobre de menor valor, cerca de 1/128 do salário de um dia." },
+    { "termo": "paciência", "original": "hypomonē", "lingua": "grego", "significado": "Perseverança firme, 'ficar debaixo' do peso sem desistir. Pela perseverança o discípulo guarda a vida." },
+    { "termo": "redenção", "original": "apolytrōsis", "lingua": "grego", "significado": "Libertação mediante pagamento de resgate. Para os fiéis, a volta de Cristo não é ameaça, mas libertação." },
+    { "termo": "vigiai", "original": "agrypneite", "lingua": "grego", "significado": "'Ficar sem dormir', manter-se acordado e alerta. Vigiar é viver pronto, unido à oração." }
+  ],
+  "cristo": "Jesus é o profeta que anuncia com precisão a queda de Jerusalém e o Filho do Homem que virá numa nuvem com poder e glória. Suas palavras não passarão. Ele mesmo dá palavra e sabedoria aos seus no meio da perseguição, e sua volta será a redenção completa do seu povo.",
+  "conexoes": [
+    { "ref": "Daniel 7.13–14", "texto": "Um como Filho do Homem vem com as nuvens do céu e recebe domínio eterno." },
+    { "ref": "Marcos 12.41–44; 13", "texto": "A oferta da viúva e o discurso escatológico em Marcos." },
+    { "ref": "Mateus 24", "texto": "O discurso no Monte das Oliveiras em Mateus." },
+    { "ref": "2 Coríntios 8.1–5, 12", "texto": "Dar com generosidade, segundo o que se tem." },
+    { "ref": "Romanos 11.25", "texto": "Até que a plenitude dos gentios haja entrado." }
+  ],
+  "debate": "Como em Mateus 24 e Marcos 13, há várias leituras do discurso. Lucas deixa mais claro que parte dele trata da destruição de Jerusalém em 70 d.C. (vv. 20–24: 'cercada de exércitos'), e outra parte da vinda final de Cristo (vv. 25–28). A frase 'não passará esta geração' (v. 32) é entendida por uns como referência à geração que viu a queda de Jerusalém e por outros como 'esta raça' ou a geração que verá os sinais finais. Entre os evangélicos há preteristas parciais, futuristas e quem combine as duas visões. Todos concordam na volta pessoal e visível de Cristo e no chamado a vigiar.",
+  "reflexao": [
+    "O que a oferta da viúva ensina sobre como você dá a Deus, seja dinheiro, tempo ou talentos?",
+    "Que 'cuidados da vida' estão pesando sobre seu coração e tirando sua vigilância espiritual?",
+    "A expectativa da volta de Jesus traz medo ou esperança a você? Por quê?"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "Em Jericó, Zaqueu, chefe dos publicanos e rico, sobe numa árvore para ver Jesus, que se convida para sua casa. Zaqueu se converte e promete dar metade dos bens aos pobres e devolver quatro vezes o que roubou. Jesus declara: 'Hoje veio a salvação a esta casa' e 'o Filho do Homem veio buscar e salvar o que se havia perdido'. Conta a parábola das minas. Depois entra em Jerusalém montado num jumentinho, aclamado como Rei; chora sobre a cidade, expulsa os vendilhões do templo e passa a ensinar ali todos os dias.",
+  "contexto": "Jericó era um centro comercial rico, com alfândega importante, onde um chefe de publicanos podia enriquecer. A lei mandava devolver o valor roubado mais um quinto; quatro vezes era a pena mais dura (Êx 22.1). A parábola das minas lembra um fato real: Arquelau, filho de Herodes, foi a Roma receber o reino, e uma delegação de judeus foi contra ele. Entrar montado num jumento cumpria Zacarias 9.9.",
+  "cronologia": "Os últimos dias antes da Páscoa da crucificação, provavelmente em abril de 30 d.C. (ou 33 d.C.). Zaqueu, em Jericó; depois a subida a Jerusalém pelo Monte das Oliveiras, no domingo da entrada triunfal, que inicia a Semana da Paixão.",
+  "secoes": [
+    { "ref": "1–10", "titulo": "Zaqueu", "texto": "Em Jericó, Zaqueu, chefe dos publicanos e rico, quer ver Jesus, mas é baixo e a multidão impede. Corre à frente e sobe num sicômoro. Jesus para e olha para cima: 'Zaqueu, desce depressa, porque hoje me convém pousar em tua casa.' Ele desce com alegria, mas todos murmuram: foi hospedar-se com um pecador. Zaqueu, de pé, diz: 'Senhor, eis que eu dou aos pobres metade dos meus bens; e, se em alguma coisa tenho defraudado alguém, o restituo quadruplicado.' Jesus diz: 'Hoje veio a salvação a esta casa, pois também este é filho de Abraão. Porque o Filho do Homem veio buscar e salvar o que se havia perdido.'" },
+    { "ref": "11–27", "titulo": "As dez minas", "texto": "Como pensavam que o Reino ia se manifestar logo, Jesus conta: um nobre vai a uma terra distante receber um reino e depois voltar. Entrega a dez servos uma mina a cada um: 'Negociai até que eu venha.' Seus concidadãos o odeiam e mandam dizer: 'Não queremos que este reine sobre nós.' Ao voltar, chama os servos. Um ganhou dez minas e recebe autoridade sobre dez cidades; outro ganhou cinco e recebe cinco cidades. Outro guardou a mina num lenço por medo, pois achava o senhor severo, e perde o que tinha. 'A qualquer que tiver ser-lhe-á dado, mas ao que não tiver, até o que tem ser-lhe-á tirado.' Os inimigos que não o quiseram como rei são julgados." },
+    { "ref": "28–40", "titulo": "Bendito o Rei", "texto": "Jesus sobe a Jerusalém. Perto de Betfagé e Betânia, no Monte das Oliveiras, manda dois discípulos buscar um jumentinho em que ninguém montou: 'O Senhor precisa dele.' Colocam suas capas sobre ele, e Jesus monta. O povo estende as capas no caminho. Na descida do monte, a multidão de discípulos louva a Deus em alta voz: 'Bendito o Rei que vem em nome do Senhor; paz no céu, e glória nas alturas.' Alguns fariseus pedem: 'Mestre, repreende os teus discípulos.' Jesus responde: 'Se estes se calarem, as próprias pedras clamarão.'" },
+    { "ref": "41–44", "titulo": "Jesus chora sobre Jerusalém", "texto": "Ao ver a cidade, Jesus chora: 'Ah! Se tu conhecesses também, ao menos neste teu dia, o que à tua paz pertence! Mas agora isso está encoberto aos teus olhos.' Anuncia que os inimigos a cercarão e a derrubarão, sem deixar pedra sobre pedra, 'porque não conheceste o tempo da tua visitação'. Isso se cumpriu no ano 70, quando os romanos destruíram Jerusalém." },
+    { "ref": "45–48", "titulo": "Casa de oração", "texto": "Jesus entra no templo e expulsa os que vendiam: 'Está escrito: A minha casa é casa de oração; mas vós fizestes dela covil de ladrões.' Passa a ensinar no templo todos os dias. Os chefes dos sacerdotes, os escribas e os líderes procuram matá-lo, mas não sabem como, porque todo o povo fica pendurado nas suas palavras." }
+  ],
+  "palavras": [
+    { "termo": "Zaqueu", "original": "Zakchaios (do hebraico Zakkai)", "lingua": "grego", "significado": "'Puro', 'justo'. Ironia: o publicano chamado 'puro' só se torna justo pela graça de Jesus." },
+    { "termo": "convém", "original": "dei", "lingua": "grego", "significado": "'É necessário'. A mesma palavra usada para a necessidade divina da cruz. A visita a Zaqueu faz parte do plano de Deus." },
+    { "termo": "mina", "original": "mna", "lingua": "grego", "significado": "Moeda que valia cerca de cem denários, uns três meses de salário de um trabalhador." },
+    { "termo": "visitação", "original": "episkopē", "lingua": "grego", "significado": "A visita de Deus para salvar ou julgar. Em Jesus, Deus visitava seu povo (Lc 1.68), mas Jerusalém não reconheceu." }
+  ],
+  "cristo": "Jesus é o Filho do Homem que veio buscar e salvar o perdido, o Rei humilde que entra montado num jumentinho, o Senhor que chora pela cidade que o rejeita e que purifica o templo. Na parábola, Ele é o nobre que parte para receber o Reino e voltará para pedir contas.",
+  "conexoes": [
+    { "ref": "Zacarias 9.9", "texto": "O teu Rei vem a ti, humilde e montado num jumentinho." },
+    { "ref": "Salmo 118.26", "texto": "Bendito o que vem em nome do Senhor." },
+    { "ref": "Isaías 56.7; Jeremias 7.11", "texto": "Casa de oração; covil de ladrões." },
+    { "ref": "Ezequiel 34.16", "texto": "Buscarei a perdida e trarei de volta a desgarrada." },
+    { "ref": "Mateus 25.14–30", "texto": "A parábola parecida dos talentos." }
+  ],
+  "reflexao": [
+    "Zaqueu fez de tudo para ver Jesus. O que você está disposto a fazer para se aproximar dele?",
+    "A conversão de Zaqueu mudou seu bolso. Que mudança prática a fé deveria produzir em você?",
+    "Que 'mina' Deus confiou a você, e como você a está usando até que Ele volte?"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "Lucas data com precisão o início da pregação de João Batista e mostra seu chamado ao arrependimento. Às multidões que perguntam 'que faremos?', João dá respostas práticas: repartir, não cobrar mais que o devido, não extorquir. Ele anuncia o Cristo, que batizará com o Espírito Santo e com fogo, e acaba preso por Herodes. Jesus é batizado e, enquanto ora, o Espírito desce e o Pai fala. Lucas apresenta então a genealogia de Jesus, que sobe até Adão, 'filho de Deus'.",
+  "contexto": "Lucas situa os fatos na história mundial: o imperador Tibério, o governador Pôncio Pilatos, os tetrarcas Herodes Antipas, Filipe e Lisânias, e os sumos sacerdotes Anás e Caifás. Os publicanos cobravam impostos com margem de lucro e eram tidos como ladrões. Os soldados mencionados eram provavelmente judeus a serviço de Herodes, que às vezes extorquiam dinheiro da população.",
+  "cronologia": "'No ano quinze do império de Tibério César' (v. 1), ou seja, por volta de 28–29 d.C. (Tibério começou a reinar em 14 d.C.). Jesus tinha 'cerca de trinta anos' (v. 23) quando começou seu ministério. A prisão de João é mencionada aqui por antecipação, para encerrar sua história antes de começar a de Jesus.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "A palavra de Deus veio a João", "texto": "Depois de uma lista de governantes poderosos, Lucas diz que a palavra de Deus veio, não a eles, mas a João, no deserto. Ele prega o batismo de arrependimento para perdão dos pecados, cumprindo Isaías 40: todo vale se encherá, todo monte se abaixará, 'e toda a carne verá a salvação de Deus'." },
+    { "ref": "7–14", "titulo": "Que faremos, pois?", "texto": "João confronta a multidão: 'Raça de víboras!' Não basta dizer que são filhos de Abraão; o machado já está na raiz das árvores. Perguntam o que fazer. Quem tem duas túnicas reparta com quem não tem; o mesmo com a comida. Aos publicanos: não cobrem mais do que o estabelecido. Aos soldados: não tratem mal ninguém, não acusem falsamente e contentem-se com o salário. O arrependimento aparece na vida prática." },
+    { "ref": "15–20", "titulo": "O mais poderoso", "texto": "O povo se pergunta se João é o Cristo. Ele responde: batizo com água, mas vem o mais poderoso, de quem não sou digno de desatar as sandálias; Ele batizará com o Espírito Santo e com fogo e separará o trigo da palha. Com muitas exortações, anuncia o evangelho. Mas Herodes, repreendido por João por causa de Herodias e de outras maldades, o coloca na prisão." },
+    { "ref": "21–22", "titulo": "Enquanto orava", "texto": "Quando todo o povo é batizado, Jesus também é. E, enquanto Ele ora, o céu se abre, o Espírito Santo desce sobre Ele em forma corpórea, como pomba, e uma voz do céu diz: 'Tu és o meu Filho amado; em ti me comprazo.' Só Lucas destaca que Jesus estava orando." },
+    { "ref": "23–38", "titulo": "Filho de Adão, filho de Deus", "texto": "Jesus começa seu ministério com cerca de trinta anos, sendo, 'como se cuidava', filho de José. A genealogia sobe de José, passando por Davi, Abraão e Noé, até Adão, 'filho de Deus'. Diferente de Mateus, que começa em Abraão, Lucas mostra Jesus ligado a toda a humanidade: Ele é o novo Adão." }
+  ],
+  "palavras": [
+    { "termo": "arrependimento", "original": "metanoia", "lingua": "grego", "significado": "Mudança de mente e de direção. Em Lucas, aparece de forma muito concreta: em como se usa o dinheiro, o poder e as posses." },
+    { "termo": "toda a carne", "original": "pasa sarx", "lingua": "grego", "significado": "Toda a humanidade. Só Lucas continua a citação de Isaías até 'toda a carne verá a salvação de Deus', destacando que a salvação é para todos os povos." },
+    { "termo": "contentai-vos", "original": "arkeisthe", "lingua": "grego", "significado": "'Estejam satisfeitos'. O contentamento é um sinal concreto de arrependimento num mundo movido pela ganância." },
+    { "termo": "como se cuidava", "original": "hōs enomizeto", "lingua": "grego", "significado": "'Como se supunha'. Lucas lembra que José era pai legal de Jesus, mas não biológico, coerente com o nascimento virginal do capítulo 1." }
+  ],
+  "cristo": "Jesus é o 'mais poderoso' anunciado por João, que batiza com o Espírito. É o Filho amado, ungido pelo Espírito enquanto ora, e o descendente de Davi, Abraão e Adão. Ele vem como o novo Adão, para toda a humanidade e para que 'toda a carne veja a salvação de Deus'.",
+  "conexoes": [
+    { "ref": "Isaías 40.3–5", "texto": "Toda a carne verá a salvação de Deus." },
+    { "ref": "Gênesis 5", "texto": "A genealogia de Adão a Noé." },
+    { "ref": "Romanos 5.12–19; 1 Coríntios 15.45", "texto": "Cristo, o segundo Adão." },
+    { "ref": "Mateus 1.1–17", "texto": "A genealogia de Mateus, de Abraão a Jesus." },
+    { "ref": "Atos 2.1–4, 38", "texto": "O batismo com o Espírito no Pentecostes." }
+  ],
+  "reflexao": [
+    "Se você perguntasse a João 'que farei?', o que ele diria sobre seu dinheiro, trabalho ou poder?",
+    "Jesus estava orando quando o céu se abriu. Que lugar tem a oração nas decisões importantes da sua vida?",
+    "A genealogia vai até Adão: Jesus veio para toda a humanidade. Quem você tem dificuldade de ver como alguém por quem Ele veio?"
+  ]
+}

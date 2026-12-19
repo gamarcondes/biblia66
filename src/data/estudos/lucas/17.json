@@ -1,0 +1,31 @@
+{
+  "resumo": "Jesus adverte contra causar tropeço aos pequenos, manda perdoar sempre quem se arrepende e ensina que a fé, ainda que pequena como um grão de mostarda, tem poder; os servos fazem apenas o seu dever. No caminho, cura dez leprosos, mas só um volta para agradecer: um samaritano. Aos fariseus, diz que o Reino de Deus não vem com sinais visíveis, pois 'está entre vós'. Aos discípulos, fala da vinda do Filho do Homem, repentina como nos dias de Noé e de Ló.",
+  "contexto": "Leprosos viviam isolados e precisavam gritar de longe; só um sacerdote podia declará-los limpos e reintegrá-los. Judeus e samaritanos se desprezavam, mas na desgraça da doença o grupo misturado convivia. A mó de moinho era uma pedra enorme, girada por um jumento. Os fariseus esperavam um Reino político, anunciado por sinais claros.",
+  "cronologia": "Durante a viagem a Jerusalém, 'pelo meio de Samaria e da Galileia' (v. 11), na região de fronteira, provavelmente no início de 30 d.C. A cura dos dez leprosos só aparece em Lucas.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Tropeço e perdão", "texto": "É inevitável que venham escândalos, 'mas ai daquele por quem vierem'. Seria melhor ser lançado ao mar com uma mó no pescoço do que fazer tropeçar um destes pequenos. Se o teu irmão pecar, repreende-o; se se arrepender, perdoa-lhe. Mesmo que peque sete vezes num dia e sete vezes volte dizendo 'arrependo-me', perdoa-lhe." },
+    { "ref": "5–10", "titulo": "Aumenta-nos a fé", "texto": "Os apóstolos pedem: 'Aumenta-nos a fé.' Jesus responde que, se tivessem fé como um grão de mostarda, diriam a uma amoreira para se arrancar e se plantar no mar, e ela obedeceria. O problema não é a quantidade de fé, mas em quem ela está. E conta: um servo que volta do campo ainda serve o jantar ao senhor, sem esperar agradecimento especial. 'Somos servos inúteis, porque fizemos somente o que devíamos fazer.'" },
+    { "ref": "11–19", "titulo": "Onde estão os nove?", "texto": "Dez leprosos, de longe, clamam: 'Jesus, Mestre, tem misericórdia de nós!' Jesus manda: 'Ide, e mostrai-vos aos sacerdotes.' No caminho, ficam limpos. Um deles, ao ver-se curado, volta glorificando a Deus em alta voz, se prostra aos pés de Jesus e agradece; e era samaritano. Jesus pergunta: 'Não foram dez os limpos? E onde estão os nove? Não houve quem voltasse para dar glória a Deus senão este estrangeiro?' E diz a ele: 'Levanta-te, e vai; a tua fé te salvou.'" },
+    { "ref": "20–21", "titulo": "O Reino entre vós", "texto": "Os fariseus perguntam quando virá o Reino de Deus. Jesus responde: o Reino não vem com aparência exterior; ninguém dirá 'ei-lo aqui' ou 'ei-lo ali', 'porque eis que o Reino de Deus está entre vós'. O Reino já estava presente na pessoa e na obra de Jesus." },
+    { "ref": "22–37", "titulo": "Como nos dias de Noé", "texto": "Aos discípulos, Jesus diz que virão dias em que desejarão ver um dos dias do Filho do Homem. Não sigam quem disser 'ei-lo aqui': como o relâmpago que brilha de um lado a outro do céu, assim será a sua vinda. Mas antes Ele precisa padecer muito e ser rejeitado. Como nos dias de Noé e de Ló, as pessoas comiam, bebiam, compravam e construíam, até que veio o juízo. 'Lembrai-vos da mulher de Ló.' Quem procurar salvar a vida a perderá. Um será tomado e outro deixado. 'Onde estiver o corpo, aí se ajuntarão as águias.'" }
+  ],
+  "palavras": [
+    { "termo": "escândalo", "original": "skandalon", "lingua": "grego", "significado": "Originalmente, a isca de uma armadilha. Aquilo que faz alguém tropeçar e cair na fé." },
+    { "termo": "inúteis", "original": "achreioi", "lingua": "grego", "significado": "'Sem mérito', 'que não merecem recompensa especial'. Não quer dizer sem valor, mas que ninguém coloca Deus em dívida." },
+    { "termo": "salvou", "original": "sesōken", "lingua": "grego", "significado": "Os dez foram curados, mas só ao samaritano Jesus diz 'a tua fé te salvou'. A palavra aponta para algo mais profundo que a cura física." },
+    { "termo": "entre vós", "original": "entos hymōn", "lingua": "grego", "significado": "Pode significar 'dentro de vós' ou 'no meio de vós'. Como Jesus fala aos fariseus, muitos entendem 'no vosso meio', isto é, presente em Jesus." }
+  ],
+  "cristo": "Jesus é o Mestre que tem misericórdia, limpa os leprosos e recebe a gratidão do estrangeiro. Nele o Reino já está presente, e Ele voltará de forma visível e repentina como o Filho do Homem, depois de sofrer e ser rejeitado.",
+  "conexoes": [
+    { "ref": "Levítico 13.45–46; 14.1–32", "texto": "As leis sobre a lepra e a purificação diante do sacerdote." },
+    { "ref": "2 Reis 5.1–19", "texto": "Naamã, outro estrangeiro curado de lepra, volta para agradecer." },
+    { "ref": "Gênesis 6–7; 19.15–26", "texto": "Os dias de Noé e a mulher de Ló, que olhou para trás." },
+    { "ref": "Mateus 18.21–22", "texto": "Perdoar setenta vezes sete." },
+    { "ref": "1 Tessalonicenses 5.18", "texto": "Em tudo dai graças." }
+  ],
+  "reflexao": [
+    "Há alguém que você precisa perdoar de novo, mesmo cansado de perdoar?",
+    "Você é como os nove ou como o samaritano? Quando foi a última vez que voltou para agradecer a Deus?",
+    "Se Jesus voltasse hoje, você estaria pronto ou 'olhando para trás'?"
+  ]
+}

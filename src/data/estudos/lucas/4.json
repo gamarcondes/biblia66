@@ -1,0 +1,31 @@
+{
+  "resumo": "Cheio do Espírito, Jesus é levado ao deserto e vence três tentações do diabo com a Escritura. Volta à Galileia no poder do Espírito e, na sinagoga de Nazaré, lê Isaías 61: 'O Espírito do Senhor é sobre mim...', declarando que a profecia se cumpre naquele dia. A admiração vira fúria quando Ele lembra que Deus agiu por meio de Elias e Eliseu em favor de estrangeiros, e tentam lançá-lo de um precipício. Em Cafarnaum, Jesus expulsa demônios, cura a sogra de Simão e muitos outros, e segue pregando em outras cidades.",
+  "contexto": "Nas sinagogas, qualquer homem adulto podia ser convidado a ler as Escrituras e comentar; lia-se em pé e comentava-se sentado. Isaías 61 falava do 'ano aceitável do Senhor', que lembrava o ano do Jubileu (Lv 25), quando dívidas eram perdoadas, escravos libertados e terras devolvidas. A viúva de Sarepta e Naamã, o sírio, eram estrangeiros que receberam bênçãos de Deus no tempo de Elias e Eliseu, quando Israel estava em incredulidade.",
+  "cronologia": "Início do ministério público, por volta de 28 d.C. Lucas coloca a visita a Nazaré no começo, como um 'discurso inaugural' que resume todo o ministério de Jesus, embora o v. 23 sugira que Jesus já tinha feito milagres em Cafarnaum antes.",
+  "secoes": [
+    { "ref": "1–13", "titulo": "No deserto", "texto": "Cheio do Espírito, Jesus é levado ao deserto e tentado durante 40 dias. Com fome, o diabo propõe transformar pedra em pão: 'Nem só de pão viverá o homem.' Mostra todos os reinos do mundo e oferece sua glória em troca de adoração: 'Ao Senhor teu Deus adorarás, e só a ele servirás.' Leva-o ao pináculo do templo e cita um Salmo: atire-se. 'Não tentarás ao Senhor teu Deus.' O diabo se afasta 'por algum tempo'." },
+    { "ref": "14–30", "titulo": "Hoje se cumpriu", "texto": "Em Nazaré, Jesus lê: 'O Espírito do Senhor é sobre mim, pois que me ungiu para evangelizar os pobres; enviou-me a curar os quebrantados de coração, a apregoar liberdade aos cativos, e dar vista aos cegos; a pôr em liberdade os oprimidos; a anunciar o ano aceitável do Senhor.' Fecha o livro, senta-se e diz: 'Hoje se cumpriu esta Escritura em vossos ouvidos.' Todos se admiram: não é o filho de José? Jesus diz que nenhum profeta é bem recebido em sua terra e lembra que Elias foi enviado a uma viúva de Sarepta e Eliseu curou Naamã, o sírio. Furiosos, levam-no ao alto do monte para lançá-lo, mas Ele passa pelo meio deles e vai embora." },
+    { "ref": "31–37", "titulo": "Autoridade em Cafarnaum", "texto": "Em Cafarnaum, Jesus ensina no sábado, e todos se admiram, porque sua palavra tem autoridade. Um homem com espírito de demônio grita: 'Bem sei quem és: o Santo de Deus.' Jesus o repreende: 'Cala-te, e sai dele.' O demônio sai sem lhe fazer mal. Todos se espantam: que palavra é esta, que dá ordens aos espíritos?" },
+    { "ref": "38–41", "titulo": "Cura em casa e na porta", "texto": "Na casa de Simão, a sogra dele está com febre alta. Jesus se inclina sobre ela, repreende a febre, e ela se levanta e os serve. Ao pôr do sol, trazem doentes de todo tipo, e Jesus impõe as mãos sobre cada um e os cura. Demônios saem gritando 'Tu és o Filho de Deus', mas Ele não os deixa falar, porque sabiam que era o Cristo." },
+    { "ref": "42–44", "titulo": "Para isso fui enviado", "texto": "De manhã, Jesus vai a um lugar deserto. As multidões o procuram e querem retê-lo. Mas Ele diz: 'Também é necessário que eu anuncie a outras cidades o evangelho do Reino de Deus; porque para isso fui enviado.' E prega nas sinagogas." }
+  ],
+  "palavras": [
+    { "termo": "ungiu", "original": "echrisen", "lingua": "grego", "significado": "Da mesma raiz de 'Cristo', o Ungido. Jesus diz que o Espírito o ungiu, como reis e profetas eram ungidos, para uma missão." },
+    { "termo": "pobres", "original": "ptōchois", "lingua": "grego", "significado": "Os mais pobres, os que dependiam de esmola. Em Lucas, o evangelho é especialmente boa notícia para quem não tem nada." },
+    { "termo": "liberdade", "original": "aphesis", "lingua": "grego", "significado": "A mesma palavra usada para 'perdão' de pecados. Inclui libertação de dívidas, de opressão e do pecado." },
+    { "termo": "hoje", "original": "sēmeron", "lingua": "grego", "significado": "Palavra-chave em Lucas: 'hoje vos nasceu o Salvador' (2.11), 'hoje veio a salvação a esta casa' (19.9), 'hoje estarás comigo no paraíso' (23.43). Em Jesus, as promessas de Deus chegam ao presente." }
+  ],
+  "cristo": "Jesus é o Ungido de Isaías 61, cheio do Espírito, que anuncia o grande Jubileu de Deus: perdão, libertação e cura. Ele vence a tentação onde Israel falhou, tem autoridade sobre demônios e doenças, e traz uma salvação que alcança também os estrangeiros. A rejeição em Nazaré antecipa a rejeição final.",
+  "conexoes": [
+    { "ref": "Isaías 61.1–2", "texto": "O Espírito do Senhor está sobre mim." },
+    { "ref": "Levítico 25.8–17", "texto": "O ano do Jubileu: liberdade em toda a terra." },
+    { "ref": "1 Reis 17.8–16; 2 Reis 5.1–14", "texto": "A viúva de Sarepta e Naamã, o sírio." },
+    { "ref": "Deuteronômio 6.13, 16; 8.3", "texto": "Os textos que Jesus usa contra o diabo." },
+    { "ref": "Atos 10.38", "texto": "Deus ungiu Jesus com o Espírito Santo e poder, e Ele andou fazendo o bem." }
+  ],
+  "reflexao": [
+    "Leia Isaías 61 como Jesus o leu. Qual dessas promessas você mais precisa ouvir hoje?",
+    "O povo de Nazaré se irritou quando Jesus falou do amor de Deus pelos estrangeiros. Que 'estrangeiros' incomodam você?",
+    "Mesmo procurado por todos, Jesus manteve o foco na missão. O que pode estar desviando você do que Deus quer?"
+  ]
+}

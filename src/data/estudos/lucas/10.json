@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus envia setenta discípulos, dois a dois, como cordeiros entre lobos, para preparar as cidades onde Ele iria. Eles voltam alegres porque até os demônios se submetiam, e Jesus diz que a maior alegria é ter o nome escrito nos céus. Jesus se alegra no Espírito e agradece ao Pai. Um doutor da Lei pergunta 'quem é o meu próximo?', e Jesus conta a parábola do bom samaritano. Na casa de Marta e Maria, Jesus diz que Maria, sentada aos seus pés, escolheu a boa parte.",
+  "contexto": "O caminho de Jerusalém a Jericó descia cerca de 1.000 metros em 27 km, por um deserto rochoso cheio de esconderijos de assaltantes. Sacerdotes e levitas serviam no templo; tocar num possível cadáver os tornaria impuros. Os samaritanos eram desprezados pelos judeus como mestiços e hereges. Uma mulher sentada aos pés de um mestre, como discípula, era algo incomum; esperava-se que ela ajudasse a servir a refeição.",
+  "cronologia": "Durante a viagem a Jerusalém, provavelmente no fim de 29 d.C. Betânia, a aldeia de Marta e Maria, ficava a 3 km de Jerusalém. Só Lucas registra a missão dos setenta, o bom samaritano e a visita a Marta e Maria.",
+  "secoes": [
+    { "ref": "1–12", "titulo": "Os setenta", "texto": "O Senhor designa outros setenta e os envia, dois a dois, à sua frente. 'A seara é grande, mas os trabalhadores são poucos; rogai ao Senhor da seara.' Vão como cordeiros entre lobos, sem bolsa, sem alforje, sem se distrair pelo caminho. Em cada casa, digam: 'Paz seja nesta casa.' Comam o que oferecerem, curem os doentes e anunciem: 'É chegado a vós o Reino de Deus.' Mesmo onde forem rejeitados, saibam que o Reino chegou." },
+    { "ref": "13–16", "titulo": "Ai de Corazim", "texto": "Jesus lamenta sobre Corazim, Betsaida e Cafarnaum: se Tiro e Sidom tivessem visto seus milagres, teriam se arrependido. Quem ouve os discípulos ouve Jesus; quem os rejeita rejeita Jesus e o Pai." },
+    { "ref": "17–20", "titulo": "Nomes escritos nos céus", "texto": "Os setenta voltam com alegria: 'Senhor, pelo teu nome, até os demônios se nos sujeitam.' Jesus diz: 'Eu via Satanás, como raio, cair do céu.' Deu a eles autoridade sobre o poder do inimigo. 'Mas não vos alegreis porque se vos sujeitem os espíritos; alegrai-vos antes por estarem os vossos nomes escritos nos céus.'" },
+    { "ref": "21–24", "titulo": "Jesus se alegra", "texto": "Naquela hora, Jesus se alegra no Espírito Santo: 'Graças te dou, ó Pai, Senhor do céu e da terra, que escondeste estas coisas aos sábios e entendidos, e as revelaste às criancinhas.' Ninguém conhece o Pai senão o Filho e aquele a quem o Filho o quiser revelar. Felizes os olhos que veem o que os discípulos veem: muitos profetas e reis desejaram ver e não viram." },
+    { "ref": "25–37", "titulo": "O bom samaritano", "texto": "Um doutor da Lei pergunta como herdar a vida eterna. Jesus devolve: o que está na Lei? 'Amarás o Senhor teu Deus de todo o coração... e o teu próximo como a ti mesmo.' 'Faze isso, e viverás.' Querendo se justificar, ele pergunta: 'E quem é o meu próximo?' Jesus conta: um homem é assaltado e deixado meio morto no caminho de Jericó. Um sacerdote passa pelo outro lado; um levita também. Um samaritano o vê, tem compaixão, trata suas feridas com azeite e vinho, leva-o a uma hospedaria e paga as despesas. 'Qual destes três te parece que foi o próximo?' 'O que usou de misericórdia.' 'Vai, e faze da mesma maneira.'" },
+    { "ref": "38–42", "titulo": "Marta e Maria", "texto": "Em uma aldeia, Marta recebe Jesus em sua casa. Sua irmã, Maria, senta-se aos pés de Jesus e ouve sua palavra. Marta, ocupada com muitos serviços, reclama: 'Senhor, não se te dá de que minha irmã me deixe servir só?' Jesus responde com carinho: 'Marta, Marta, estás ansiosa e afadigada com muitas coisas, mas uma só é necessária; e Maria escolheu a boa parte, a qual não lhe será tirada.'" }
+  ],
+  "palavras": [
+    { "termo": "setenta", "original": "hebdomēkonta", "lingua": "grego", "significado": "Alguns manuscritos dizem 72. O número lembra as 70 nações de Gênesis 10, sugerindo uma missão que um dia alcançaria todos os povos." },
+    { "termo": "próximo", "original": "plēsion", "lingua": "grego", "significado": "'O que está perto'. O doutor queria saber a quem precisava amar; Jesus muda a pergunta para 'de quem você vai se tornar próximo?'." },
+    { "termo": "compaixão", "original": "splanchnizomai", "lingua": "grego", "significado": "Compaixão visceral. A mesma palavra descreve Jesus diante da viúva de Naim (7.13) e o pai do filho pródigo (15.20)." },
+    { "termo": "ansiosa", "original": "merimnas", "lingua": "grego", "significado": "Preocupada, dividida. Marta não fazia nada de errado ao servir, mas estava distraída e sobrecarregada, a ponto de perder o principal." }
+  ],
+  "cristo": "Jesus é o Senhor que envia mensageiros à sua frente, que vê a queda de Satanás e se alegra no Espírito com a revelação do Pai aos pequenos. Ele é o único que revela o Pai. E, de certa forma, é o verdadeiro bom samaritano: o desprezado que se aproxima de nós feridos, cuida de nós e paga o preço.",
+  "conexoes": [
+    { "ref": "Gênesis 10", "texto": "A lista das nações descendentes de Noé." },
+    { "ref": "Isaías 14.12", "texto": "Como caíste do céu, ó estrela da manhã." },
+    { "ref": "Levítico 19.18, 33–34", "texto": "Amar o próximo e o estrangeiro como a si mesmo." },
+    { "ref": "Apocalipse 21.27", "texto": "Os que estão inscritos no livro da vida do Cordeiro." },
+    { "ref": "João 11.1–5; 12.1–3", "texto": "Marta, Maria e Lázaro em João." }
+  ],
+  "reflexao": [
+    "Por que motivo você mais se alegra na vida espiritual: pelos resultados ou por pertencer a Deus?",
+    "Quem está 'caído à beira do caminho' perto de você, alguém por quem você tem passado 'pelo outro lado'?",
+    "Você se parece mais com Marta ou com Maria? O que seria escolher 'a boa parte' nesta semana?"
+  ]
+}

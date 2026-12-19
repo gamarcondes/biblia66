@@ -1,0 +1,31 @@
+{
+  "resumo": "Os fariseus e escribas murmuram porque Jesus recebe pecadores e come com eles. Jesus responde com três parábolas sobre coisas perdidas e encontradas: a ovelha perdida, que o pastor busca até achar; a moeda perdida, que a mulher procura varrendo a casa; e o filho perdido, que gasta a herança, cai na miséria e volta, sendo recebido pelo pai com abraços e festa, enquanto o irmão mais velho se recusa a entrar. Em todas, há alegria no céu por um pecador que se arrepende.",
+  "contexto": "Pedir a herança com o pai ainda vivo era, na cultura da época, quase como desejar sua morte. Cuidar de porcos era a maior degradação para um judeu, pois o animal era impuro. Um pai idoso correr era considerado indigno no Oriente. A túnica, o anel (com o selo da família) e as sandálias (escravos andavam descalços) eram sinais de filiação restaurada. As dez dracmas talvez fossem o dote da mulher.",
+  "cronologia": "Durante a viagem a Jerusalém, por volta do início de 30 d.C. As parábolas da moeda e do filho pródigo só aparecem em Lucas.",
+  "secoes": [
+    { "ref": "1–2", "titulo": "Este recebe pecadores", "texto": "Publicanos e pecadores se aproximam para ouvir Jesus. Os fariseus e escribas murmuram: 'Este recebe pecadores, e come com eles.' As três parábolas são a resposta de Jesus a essa crítica." },
+    { "ref": "3–7", "titulo": "A ovelha perdida", "texto": "Quem tem cem ovelhas e perde uma não deixa as noventa e nove no deserto para buscar a perdida até achá-la? Ao encontrá-la, coloca-a nos ombros com alegria e chama amigos e vizinhos: 'Alegrai-vos comigo.' Assim, haverá mais alegria no céu por um pecador que se arrepende do que por noventa e nove justos que não precisam de arrependimento." },
+    { "ref": "8–10", "titulo": "A moeda perdida", "texto": "Uma mulher com dez dracmas perde uma. Acende a candeia, varre a casa e procura com cuidado até achar. Depois chama as amigas e vizinhas para se alegrarem com ela. 'Assim vos digo que há alegria diante dos anjos de Deus por um pecador que se arrepende.'" },
+    { "ref": "11–24", "titulo": "O filho que voltou", "texto": "Um homem tem dois filhos. O mais novo pede sua parte da herança, parte para uma terra distante e gasta tudo vivendo dissolutamente. Vem uma grande fome, e ele vai cuidar de porcos, desejando comer a comida deles. 'Caindo em si', lembra que os empregados do pai têm pão de sobra: 'Levantar-me-ei, e irei ter com meu pai, e dir-lhe-ei: Pai, pequei contra o céu e perante ti; já não sou digno de ser chamado teu filho.' Ainda longe, o pai o vê, se move de compaixão, corre, lança-se ao seu pescoço e o beija. O filho começa o discurso, mas o pai manda trazer a melhor roupa, um anel, sandálias e matar o novilho cevado: 'Este meu filho estava morto e reviveu, tinha-se perdido e foi achado.' E começam a festa." },
+    { "ref": "25–32", "titulo": "O filho que não quis entrar", "texto": "O filho mais velho volta do campo, ouve música e danças e fica indignado ao saber da festa. Não quer entrar. O pai sai e insiste com ele. Ele reclama: 'Há tantos anos te sirvo, sem nunca transgredir o teu mandamento, e nunca me deste um cabrito.' Chama o irmão de 'este teu filho', que gastou tudo com meretrizes. O pai responde: 'Filho, tu sempre estás comigo, e todas as minhas coisas são tuas; mas era justo alegrarmo-nos, porque este teu irmão estava morto e reviveu.' A parábola termina sem dizer se o mais velho entrou." }
+  ],
+  "palavras": [
+    { "termo": "murmuravam", "original": "diegongyzon", "lingua": "grego", "significado": "Reclamavam entre si, como Israel no deserto. O irmão mais velho da parábola representa justamente esse espírito." },
+    { "termo": "dissolutamente", "original": "asōtōs", "lingua": "grego", "significado": "'Sem salvação', de forma desperdiçada e sem controle. Daí a tradição chamá-lo de filho 'pródigo', ou seja, esbanjador." },
+    { "termo": "caindo em si", "original": "eis heauton elthōn", "lingua": "grego", "significado": "'Voltando a si mesmo'. O arrependimento começa quando a pessoa enxerga a verdade sobre sua condição e lembra da bondade do pai." },
+    { "termo": "compaixão", "original": "esplanchnisthē", "lingua": "grego", "significado": "Compaixão visceral, que move o pai a correr. É a mesma palavra usada para Jesus e para o bom samaritano." }
+  ],
+  "cristo": "Jesus explica, com estas parábolas, por que come com pecadores: Ele é o pastor que busca a ovelha perdida e revela o coração do Pai, que corre ao encontro do filho que volta. O Filho do Homem 'veio buscar e salvar o que se havia perdido' (Lc 19.10). Ele também convida os 'irmãos mais velhos', os religiosos, a entrar na festa da graça.",
+  "conexoes": [
+    { "ref": "Ezequiel 34.11–16", "texto": "Eu mesmo buscarei as minhas ovelhas." },
+    { "ref": "Salmo 103.8–13", "texto": "Como um pai se compadece dos filhos, assim o Senhor." },
+    { "ref": "Isaías 55.6–7", "texto": "Volte-se ao Senhor, que se compadecerá; é rico em perdoar." },
+    { "ref": "Lucas 19.10", "texto": "O Filho do Homem veio buscar e salvar o que se havia perdido." },
+    { "ref": "Mateus 18.12–14", "texto": "A ovelha perdida em Mateus." }
+  ],
+  "reflexao": [
+    "Em que momento da sua vida você se parece com o filho mais novo, e em qual com o mais velho?",
+    "O que o pai correndo ao encontro do filho revela sobre como Deus recebe você?",
+    "Você se alegra quando alguém 'que não merecia' volta para Deus? Ou fica do lado de fora da festa?"
+  ]
+}

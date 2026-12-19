@@ -1,0 +1,33 @@
+{
+  "resumo": "Lucas explica a Teófilo que investigou tudo com cuidado para escrever uma narração ordenada. Depois conta dois anúncios do anjo Gabriel: ao sacerdote Zacarias, de que sua esposa idosa e estéril, Isabel, teria um filho, João; e a Maria, uma jovem virgem de Nazaré, de que conceberia pelo Espírito Santo o Filho do Altíssimo, Jesus. Maria visita Isabel, e o bebê salta no ventre. Maria louva a Deus no Magnificat. João nasce, e Zacarias, que ficara mudo por duvidar, volta a falar e profetiza no Benedictus.",
+  "contexto": "Lucas era médico, não judeu, companheiro de viagem do apóstolo Paulo (Cl 4.14; 2Tm 4.11). Escreveu o Evangelho e o livro de Atos como uma obra em duas partes, ambas dedicadas a Teófilo, por volta de 60–80 d.C. Seu Evangelho destaca os pobres, as mulheres, os marginalizados, a oração, o Espírito Santo e a alegria. Os sacerdotes se revezavam em turnos no templo; oferecer o incenso no santuário era uma honra que muitos recebiam só uma vez na vida, por sorteio.",
+  "cronologia": "'No tempo de Herodes, rei da Judeia' (v. 5), que morreu em 4 a.C. O anúncio a Zacarias acontece cerca de seis meses antes do anúncio a Maria (v. 26). João nasce poucos meses antes de Jesus, entre 7 e 5 a.C.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Uma investigação cuidadosa", "texto": "Muitos já tinham escrito sobre Jesus, com base em testemunhas oculares. Lucas também investigou tudo desde o princípio para escrever em ordem a Teófilo, 'para que conheças a certeza das coisas de que já estás informado'. A fé cristã se apoia em fatos históricos." },
+    { "ref": "5–25", "titulo": "O anúncio a Zacarias", "texto": "Zacarias e Isabel eram justos, mas não tinham filhos e eram idosos. Enquanto Zacarias oferece o incenso no templo, o anjo Gabriel aparece: sua oração foi ouvida, Isabel terá um filho chamado João, que será cheio do Espírito e preparará o povo para o Senhor, 'no espírito e virtude de Elias'. Zacarias duvida e fica mudo até o cumprimento. Isabel concebe e diz: o Senhor tirou o meu opróbrio." },
+    { "ref": "26–38", "titulo": "O anúncio a Maria", "texto": "No sexto mês, Gabriel é enviado a Nazaré, a uma virgem chamada Maria, noiva de José. 'Salve, agraciada; o Senhor é contigo.' Ela terá um filho, Jesus, que será chamado Filho do Altíssimo e reinará no trono de Davi para sempre. 'Como se fará isto, visto que não conheço varão?' O Espírito Santo virá sobre ela, e o poder do Altíssimo a cobrirá. 'Para Deus nada é impossível.' Maria responde: 'Eis aqui a serva do Senhor; cumpra-se em mim segundo a tua palavra.'" },
+    { "ref": "39–45", "titulo": "O encontro das mães", "texto": "Maria vai às pressas à casa de Isabel, nas montanhas da Judeia. Quando a saúda, o bebê salta no ventre de Isabel, que fica cheia do Espírito e exclama: 'Bendita és tu entre as mulheres, e bendito o fruto do teu ventre! E de onde me provém isto, que venha visitar-me a mãe do meu Senhor?' E chama Maria de bem-aventurada, porque creu." },
+    { "ref": "46–56", "titulo": "O Magnificat", "texto": "Maria canta: 'A minha alma engrandece ao Senhor, e o meu espírito se alegra em Deus, meu Salvador.' Ele olhou para a humildade da sua serva. O cântico celebra um Deus que derruba os poderosos dos tronos e exalta os humildes, enche de bens os famintos e despede vazios os ricos, e lembra sua misericórdia prometida a Abraão. Maria fica com Isabel cerca de três meses." },
+    { "ref": "57–66", "titulo": "O seu nome é João", "texto": "Isabel dá à luz, e vizinhos e parentes se alegram. No oitavo dia, querem chamar o menino de Zacarias, como o pai. Isabel diz: 'Será chamado João.' Perguntam ao pai, que escreve numa tabuinha: 'O seu nome é João.' Imediatamente sua boca se abre, e ele louva a Deus. Todos se perguntam: 'Quem será, pois, este menino?'" },
+    { "ref": "67–80", "titulo": "O Benedictus", "texto": "Cheio do Espírito, Zacarias profetiza: 'Bendito o Senhor Deus de Israel, porque visitou e remiu o seu povo.' Deus levantou uma salvação na casa de Davi, lembrando sua aliança com Abraão. E sobre João: 'Tu, ó menino, serás chamado profeta do Altíssimo', para preparar o caminho do Senhor, pois 'o Oriente lá do alto nos visitou', para iluminar os que estão nas trevas e guiar nossos pés no caminho da paz. O menino cresce e vive nos desertos." }
+  ],
+  "palavras": [
+    { "termo": "agraciada", "original": "kecharitōmenē", "lingua": "grego", "significado": "'Aquela que recebeu graça', favorecida por Deus. A ênfase está na graça que Deus dá, não num mérito de Maria." },
+    { "termo": "cobrirá com sua sombra", "original": "episkiasei", "lingua": "grego", "significado": "Lembra a nuvem da glória de Deus que cobria o tabernáculo (Êx 40.35). A presença de Deus repousa sobre Maria." },
+    { "termo": "engrandece", "original": "megalynei", "lingua": "grego", "significado": "'Torna grande'. Em latim, 'Magnificat', nome tradicional do cântico de Maria, cheio de ecos do cântico de Ana (1Sm 2.1–10)." },
+    { "termo": "Oriente", "original": "anatolē", "lingua": "grego", "significado": "'Nascer do sol' e também 'renovo', título messiânico (Jr 23.5; Zc 3.8). O Messias é como o sol que nasce sobre quem vive nas trevas." }
+  ],
+  "cristo": "Jesus é anunciado como Filho do Altíssimo, herdeiro eterno do trono de Davi, concebido pelo Espírito Santo, o Salvador de quem Maria se alegra e o 'Senhor' que Isabel reconhece ainda no ventre. É o sol nascente que visita seu povo para iluminar e salvar.",
+  "conexoes": [
+    { "ref": "1 Samuel 1–2", "texto": "Ana, estéril, recebe Samuel e canta um cântico parecido com o de Maria." },
+    { "ref": "Malaquias 4.5–6", "texto": "Elias virá converter o coração dos pais aos filhos." },
+    { "ref": "2 Samuel 7.12–16; Isaías 9.6–7", "texto": "O reino eterno do filho de Davi." },
+    { "ref": "Gênesis 18.14", "texto": "Haveria coisa alguma difícil ao Senhor?" },
+    { "ref": "Atos 1.1–3", "texto": "A segunda obra de Lucas a Teófilo." }
+  ],
+  "reflexao": [
+    "Zacarias duvidou, Maria perguntou e creu. Qual a diferença entre as duas reações, e qual se parece mais com a sua?",
+    "Maria disse: 'Cumpra-se em mim segundo a tua palavra.' Que área da sua vida você precisa entregar assim?",
+    "O Magnificat celebra um Deus que exalta os humildes. Que conforto e que desafio isso traz para você?"
+  ]
+}

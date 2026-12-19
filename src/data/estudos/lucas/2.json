@@ -1,0 +1,34 @@
+{
+  "resumo": "Por causa de um recenseamento ordenado por César Augusto, José e Maria vão a Belém, onde Jesus nasce e é colocado numa manjedoura, porque não havia lugar para eles na hospedaria. Anjos anunciam a pastores 'grande alegria': nasceu o Salvador, Cristo, o Senhor. Os pastores vão ver e espalham a notícia. No templo, o idoso Simeão toma o menino nos braços e diz que já pode morrer em paz, e a profetisa Ana fala dele a todos. Aos doze anos, Jesus fica no templo entre os mestres: 'Não sabíeis que me convém tratar dos negócios de meu Pai?'",
+  "contexto": "César Augusto foi o primeiro imperador romano (27 a.C.–14 d.C.) e era chamado de 'salvador' e trazedor da paz. Lucas contrasta esse 'senhor' do mundo com o bebê numa manjedoura. Pastores eram pobres e mal vistos, e seu testemunho não valia em tribunal. A Lei mandava apresentar o primogênito a Deus e fazer a purificação da mãe com um cordeiro; os pobres podiam oferecer duas rolas ou pombinhos (Lv 12.8), como fizeram José e Maria.",
+  "cronologia": "O nascimento acontece provavelmente entre 6 e 4 a.C. (antes da morte de Herodes). Lucas menciona o recenseamento 'quando Quirino era governador da Síria'. A apresentação no templo acontece 40 dias depois do nascimento. A visita ao templo aos doze anos se dá por volta de 7–8 d.C.",
+  "secoes": [
+    { "ref": "1–7", "titulo": "Nasceu em Belém", "texto": "Augusto ordena um recenseamento, e cada um vai à sua cidade. José, da casa de Davi, sobe de Nazaré a Belém, a cidade de Davi, com Maria, que está grávida. Ali ela dá à luz seu filho primogênito, envolve-o em panos e o deita numa manjedoura, porque não havia lugar para eles na hospedaria." },
+    { "ref": "8–20", "titulo": "Grande alegria para todo o povo", "texto": "Pastores vigiam seus rebanhos à noite. Um anjo aparece, a glória do Senhor os cerca, e eles têm medo. 'Não temais, porque eis aqui vos trago novas de grande alegria: hoje, na cidade de Davi, vos nasceu o Salvador, que é Cristo, o Senhor.' O sinal: um menino envolto em panos, numa manjedoura. Uma multidão de anjos louva: 'Glória a Deus nas alturas, paz na terra, boa vontade para com os homens.' Os pastores vão depressa, encontram o menino e contam a todos. Maria guarda essas coisas no coração." },
+    { "ref": "21–24", "titulo": "Segundo a Lei", "texto": "No oitavo dia, o menino é circuncidado e recebe o nome de Jesus, dado pelo anjo. Depois, José e Maria o levam a Jerusalém para apresentá-lo ao Senhor e oferecem o sacrifício dos pobres: um par de rolas ou dois pombinhos." },
+    { "ref": "25–35", "titulo": "Simeão: agora podes despedir o teu servo", "texto": "Simeão, justo e piedoso, esperava a consolação de Israel, e o Espírito lhe revelara que não morreria antes de ver o Cristo. Ele toma Jesus nos braços: 'Agora, Senhor, despedes em paz o teu servo, porque os meus olhos viram a tua salvação, luz para alumiar as nações e para glória do teu povo Israel.' Mas avisa Maria: o menino será sinal de contradição, e uma espada traspassará também a sua alma." },
+    { "ref": "36–38", "titulo": "A profetisa Ana", "texto": "Ana, viúva muito idosa, não saía do templo, servindo a Deus com jejuns e orações noite e dia. Chegando naquela hora, dá graças a Deus e fala do menino a todos os que esperavam a redenção de Jerusalém." },
+    { "ref": "39–40", "titulo": "Crescia em Nazaré", "texto": "Cumprida a Lei, voltam a Nazaré. O menino cresce e se fortalece em espírito, cheio de sabedoria, e a graça de Deus está sobre Ele." },
+    { "ref": "41–52", "titulo": "Nos negócios de meu Pai", "texto": "Todo ano a família vai a Jerusalém para a Páscoa. Quando Jesus tem doze anos, fica no templo sem que os pais percebam. Depois de três dias de busca, encontram-no sentado entre os mestres, ouvindo e perguntando, e todos se admiram de sua inteligência. Maria diz: 'Teu pai e eu, ansiosos, te procurávamos.' 'Por que é que me procuráveis? Não sabeis que me convém tratar dos negócios de meu Pai?' Ele volta a Nazaré, obediente a eles, e cresce em sabedoria, estatura e graça diante de Deus e dos homens." }
+  ],
+  "palavras": [
+    { "termo": "manjedoura", "original": "phatnē", "lingua": "grego", "significado": "O cocho onde os animais comiam. Muitas casas tinham um espaço para os animais, e a 'hospedaria' pode ser o quarto de hóspedes de uma casa cheia. O Rei nasce no lugar mais simples." },
+    { "termo": "Salvador", "original": "sōtēr", "lingua": "grego", "significado": "Título que o império dava a Augusto. Lucas anuncia o verdadeiro Salvador: não o imperador em Roma, mas o bebê em Belém." },
+    { "termo": "Cristo, o Senhor", "original": "Christos Kyrios", "lingua": "grego", "significado": "Uma combinação única: o Messias prometido e o 'Senhor', palavra que a Bíblia grega usava para o nome de Deus." },
+    { "termo": "guardava no coração", "original": "synetērei", "lingua": "grego", "significado": "'Conservava e meditava'. Maria juntava as peças. Muitos pensam que ela foi uma das testemunhas que Lucas consultou (Lc 1.2)." }
+  ],
+  "cristo": "Jesus é o Salvador, Cristo e Senhor nascido em pobreza, anunciado primeiro aos humildes. É a salvação de Deus vista por Simeão, luz para as nações e glória de Israel, e o Filho que, desde menino, sabe que pertence à casa do Pai. Ao mesmo tempo, é verdadeiramente humano: cresce em sabedoria e estatura.",
+  "conexoes": [
+    { "ref": "Miqueias 5.2", "texto": "De Belém sairá o governante de Israel." },
+    { "ref": "Isaías 9.6", "texto": "Um menino nos nasceu, um filho se nos deu." },
+    { "ref": "Isaías 49.6", "texto": "Te dei como luz para os gentios." },
+    { "ref": "Levítico 12.6–8", "texto": "A oferta de purificação dos pobres." },
+    { "ref": "1 Samuel 2.26", "texto": "O menino Samuel crescia e era agradável a Deus e aos homens." }
+  ],
+  "debate": "Há uma questão histórica sobre o recenseamento 'quando Quirino era governador da Síria' (v. 2): fontes conhecidas registram um censo de Quirino em 6 d.C., depois da morte de Herodes. Estudiosos propõem soluções: o texto pode significar 'antes de Quirino ser governador', ou Quirino pode ter exercido um cargo anterior na região, ou ter havido um censo anterior, ligado a Herodes. Lucas mostra cuidado histórico em outros pontos verificáveis.",
+  "reflexao": [
+    "Deus anunciou o nascimento do Salvador primeiro a pastores. O que isso diz sobre quem Deus valoriza?",
+    "Simeão e Ana esperaram a vida inteira. Como você lida com a espera pelas promessas de Deus?",
+    "Jesus tinha consciência de estar nos 'negócios do Pai'. Como isso aparece, ou pode aparecer, na sua rotina?"
+  ]
+}

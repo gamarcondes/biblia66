@@ -1,0 +1,33 @@
+{
+  "resumo": "Depois de ver Jesus orando, um discípulo pede: 'Senhor, ensina-nos a orar.' Jesus ensina o Pai Nosso e conta a parábola do amigo que pede pão à meia-noite: peçam, busquem, batam, porque o Pai dará o Espírito Santo a quem pedir. Acusado de expulsar demônios por Belzebu, Jesus diz que o Reino de Deus chegou. Felizes os que ouvem e guardam a palavra. A geração má só receberá o sinal de Jonas. Num almoço na casa de um fariseu, Jesus denuncia a hipocrisia de fariseus e doutores da Lei com seis 'ais'.",
+  "contexto": "Na Palestina, era comum viajar à noite para fugir do calor, e a hospitalidade era uma obrigação sagrada: não ter pão para um hóspede envergonharia a aldeia. As famílias pobres dormiam juntas numa só peça, e abrir a porta trancada acordaria todos. Os fariseus davam o dízimo até de pequenas ervas (hortelã, arruda), mas Jesus diz que negligenciavam a justiça e o amor de Deus.",
+  "cronologia": "Durante a viagem para Jerusalém, por volta do fim de 29 d.C. O Pai Nosso de Lucas é mais curto que o de Mateus e foi ensinado em outra ocasião, a pedido dos discípulos.",
+  "secoes": [
+    { "ref": "1–4", "titulo": "Ensina-nos a orar", "texto": "Jesus está orando, e um discípulo pede que Ele os ensine a orar, como João ensinou os seus. Jesus diz: 'Pai, santificado seja o teu nome; venha o teu Reino; dá-nos cada dia o nosso pão cotidiano; e perdoa-nos os nossos pecados, pois também nós perdoamos a qualquer que nos deve; e não nos conduzas em tentação.'" },
+    { "ref": "5–13", "titulo": "O amigo à meia-noite", "texto": "Um homem vai à casa de um amigo à meia-noite pedir três pães para um hóspede. O amigo responde lá de dentro: a porta está fechada e os filhos estão dormindo. Mas, por causa da insistência, ele se levanta e dá o que for preciso. 'Pedi, e dar-se-vos-á; buscai, e achareis; batei, e abrir-se-vos-á.' Qual pai dá uma serpente ao filho que pede peixe? 'Quanto mais dará o Pai celestial o Espírito Santo àqueles que lho pedirem?'" },
+    { "ref": "14–26", "titulo": "O dedo de Deus", "texto": "Jesus expulsa um demônio que deixava um homem mudo. Alguns dizem que é por Belzebu; outros pedem um sinal. Jesus responde: um reino dividido cai. 'Se eu expulso os demônios pelo dedo de Deus, certamente a vós é chegado o Reino de Deus.' Ele é o mais forte que vence o valente armado. Quem não está com Ele está contra Ele. E adverte: uma vida apenas 'varrida e adornada', mas vazia, pode ser ocupada por espíritos piores." },
+    { "ref": "27–28", "titulo": "Bem-aventurados os que ouvem", "texto": "Uma mulher na multidão exclama: 'Bem-aventurado o ventre que te trouxe e os peitos em que mamaste!' Jesus responde: 'Antes, bem-aventurados os que ouvem a palavra de Deus e a guardam.'" },
+    { "ref": "29–32", "titulo": "O sinal de Jonas", "texto": "Esta geração é má: pede sinal, mas só receberá o sinal de Jonas. Como Jonas foi sinal para os ninivitas, o Filho do Homem será para esta geração. A rainha do Sul veio de longe ouvir Salomão, e os ninivitas se arrependeram com Jonas; 'eis aqui está quem é maior do que Salomão... maior do que Jonas'." },
+    { "ref": "33–36", "titulo": "A candeia do corpo", "texto": "Ninguém esconde uma candeia acesa. O olho é a candeia do corpo: se o olho é bom, todo o corpo tem luz; se é mau, fica em trevas. 'Vê, pois, que a luz que em ti há não sejam trevas.'" },
+    { "ref": "37–54", "titulo": "Os ais aos fariseus e doutores", "texto": "Um fariseu convida Jesus para almoçar e se admira de que Ele não se lave antes. Jesus diz: vocês limpam o exterior do copo, mas por dentro estão cheios de rapina e maldade. Dar esmola do que está dentro purifica de verdade. Ai dos fariseus, que dão o dízimo das ervas e desprezam a justiça e o amor de Deus; que amam os primeiros lugares; que são como sepulcros escondidos. Um doutor da Lei se ofende, e Jesus continua: ai de vocês, que carregam os outros com fardos insuportáveis; que constroem túmulos para os profetas que seus pais mataram; que tiraram a chave da ciência. A partir daí, os líderes passam a apertá-lo com perguntas para apanhá-lo." }
+  ],
+  "palavras": [
+    { "termo": "insistência", "original": "anaideia", "lingua": "grego", "significado": "'Falta de vergonha', ousadia. Alguns entendem como a insistência de quem pede; outros, como a preocupação do dono da casa em não passar vergonha. Em ambos os casos, Deus é muito mais generoso que o amigo relutante." },
+    { "termo": "dedo de Deus", "original": "daktylō theou", "lingua": "grego", "significado": "Expressão de Êxodo 8.19, quando os magos do Egito reconheceram o poder de Deus nas pragas. Mateus diz 'Espírito de Deus' no mesmo ensino." },
+    { "termo": "Espírito Santo", "original": "pneuma hagion", "lingua": "grego", "significado": "Em Mateus, o Pai dá 'boas coisas'; Lucas diz que Ele dá o Espírito Santo, o melhor presente. O Espírito é um tema central em Lucas e Atos." },
+    { "termo": "rapina", "original": "harpagē", "lingua": "grego", "significado": "Roubo, saque, ganância. Por trás da limpeza ritual, havia uma vida de exploração." }
+  ],
+  "cristo": "Jesus é o homem de oração que ensina a chamar Deus de Pai, o mais forte que vence Satanás pelo dedo de Deus, e alguém maior que Salomão e Jonas. Ele denuncia a religião de fachada e chama à verdadeira bem-aventurança: ouvir e guardar a Palavra.",
+  "conexoes": [
+    { "ref": "Mateus 6.9–13; 7.7–11", "texto": "O Pai Nosso e o 'pedi, buscai, batei' em Mateus." },
+    { "ref": "Êxodo 8.19", "texto": "Isto é o dedo de Deus." },
+    { "ref": "Jonas 3; 1 Reis 10.1–10", "texto": "O arrependimento de Nínive; a rainha de Sabá visita Salomão." },
+    { "ref": "Miqueias 6.8", "texto": "Praticar a justiça e amar a misericórdia." },
+    { "ref": "Mateus 23", "texto": "Os ais contra os escribas e fariseus em Mateus." }
+  ],
+  "reflexao": [
+    "O que fez o discípulo pedir 'ensina-nos a orar' foi ver Jesus orando. O que sua vida de oração mostra aos outros?",
+    "Em que área você deixou de pedir a Deus? O que significa continuar batendo?",
+    "Sua vida está 'varrida e adornada', mas vazia? O que precisa ocupar o centro do seu coração?"
+  ]
+}

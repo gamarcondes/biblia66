@@ -1,0 +1,30 @@
+{
+  "resumo": "Depois de uma noite sem pescar nada, Simão lança as redes por ordem de Jesus e apanha tantos peixes que as redes se rompem. Ele cai aos pés de Jesus: 'Ausenta-te de mim, que sou homem pecador.' Jesus responde: 'Não temas; de agora em diante serás pescador de homens', e eles deixam tudo. Jesus cura um leproso, perdoa e cura um paralítico descido pelo telhado, chama o publicano Levi e janta com pecadores, e explica que vinho novo exige odres novos.",
+  "contexto": "O lago de Genesaré é o mar da Galileia. Pescava-se à noite, quando os peixes subiam à superfície; de dia, no raso, era improvável pescar, e Jesus não era pescador. Lucas destaca a oração de Jesus: Ele se retirava a lugares desertos para orar (v. 16). Fariseus e mestres da Lei vinham de todas as aldeias da Galileia, da Judeia e de Jerusalém para observá-lo, sinal de que sua fama já preocupava as autoridades.",
+  "cronologia": "Início do ministério na Galileia, por volta de 28 d.C. Lucas conta o chamado de Pedro depois de alguns milagres (Lc 4.38–39), o que ajuda a entender por que ele obedeceu prontamente.",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Pescadores de homens", "texto": "A multidão aperta Jesus à beira do lago. Ele entra no barco de Simão e ensina dali. Depois diz: 'Faze-te ao mar alto, e lançai as vossas redes.' Simão responde: 'Mestre, havendo trabalhado toda a noite, nada apanhamos; mas, sobre a tua palavra, lançarei a rede.' Apanham tantos peixes que as redes se rompem e dois barcos quase afundam. Simão cai aos pés de Jesus: 'Senhor, ausenta-te de mim, que sou um homem pecador.' 'Não temas; de agora em diante serás pescador de homens.' Eles deixam tudo e o seguem." },
+    { "ref": "12–16", "titulo": "O leproso", "texto": "Um homem 'cheio de lepra' se prostra: 'Senhor, se quiseres, bem podes limpar-me.' Jesus estende a mão, toca nele: 'Quero, sê limpo.' A lepra desaparece. Jesus manda que se mostre ao sacerdote. Sua fama cresce, multidões vêm ouvi-lo e ser curadas, mas Ele se retira para lugares desertos e ora." },
+    { "ref": "17–26", "titulo": "Pelo telhado", "texto": "Fariseus e mestres da Lei de toda parte estão presentes, 'e a virtude do Senhor estava com ele para curar'. Uns homens trazem um paralítico numa cama e, sem conseguir entrar, o descem pelo telhado, entre as telhas. Vendo a fé deles, Jesus diz: 'Homem, os teus pecados te são perdoados.' Os escribas pensam em blasfêmia. Jesus prova sua autoridade mandando o homem se levantar, e ele vai para casa glorificando a Deus. Todos dizem: 'Hoje vimos prodígios.'" },
+    { "ref": "27–32", "titulo": "Levi e o banquete", "texto": "Jesus vê o publicano Levi na coletoria: 'Segue-me.' Ele deixa tudo, levanta-se e o segue. Faz um grande banquete em sua casa, com muitos publicanos. Os fariseus murmuram. Jesus responde: 'Não necessitam de médico os que estão sãos, mas sim os que estão enfermos. Eu não vim chamar os justos, mas os pecadores, ao arrependimento.'" },
+    { "ref": "33–39", "titulo": "O novo e o velho", "texto": "Perguntam por que os discípulos de Jesus comem e bebem, enquanto os de João e dos fariseus jejuam. Jesus fala dos convidados do noivo, que não jejuam enquanto ele está presente. Ninguém tira um remendo de roupa nova para pôr em roupa velha; vinho novo se põe em odres novos. E acrescenta, com ironia: quem bebe o vinho velho não quer o novo, porque diz 'o velho é melhor'." }
+  ],
+  "palavras": [
+    { "termo": "Mestre", "original": "epistata", "lingua": "grego", "significado": "Palavra usada só por Lucas, significa 'chefe', 'supervisor'. Depois do milagre, Pedro passa a chamá-lo de 'Senhor' (kyrie): sua compreensão de Jesus cresce." },
+    { "termo": "pescador de homens", "original": "anthrōpous esē zōgrōn", "lingua": "grego", "significado": "Literalmente 'apanharás homens vivos'. O verbo era usado para capturar vivo, não para matar. É a missão de trazer pessoas para a vida." },
+    { "termo": "virtude / poder", "original": "dynamis", "lingua": "grego", "significado": "Poder ativo, de onde vem 'dinamite'. Lucas ressalta que o poder do Senhor estava com Jesus para curar." },
+    { "termo": "arrependimento", "original": "metanoia", "lingua": "grego", "significado": "Só Lucas acrescenta 'ao arrependimento' no v. 32: Jesus acolhe pecadores para transformá-los, não para deixá-los como estão." }
+  ],
+  "cristo": "Jesus é o Senhor cuja palavra comanda até os peixes, diante de quem Pedro reconhece seu pecado. Ele toca o leproso, perdoa pecados, algo que só Deus faz, e se senta à mesa com publicanos. É o médico dos doentes e o noivo cuja presença traz alegria e algo novo que não cabe nas formas antigas.",
+  "conexoes": [
+    { "ref": "Isaías 6.5", "texto": "'Ai de mim, que sou um homem de lábios impuros': a reação de Isaías diante da santidade de Deus." },
+    { "ref": "João 21.1–14", "texto": "Outra pesca milagrosa, depois da ressurreição." },
+    { "ref": "Jeremias 16.16", "texto": "Enviarei muitos pescadores, diz o Senhor." },
+    { "ref": "Mateus 9.1–17; Marcos 2.1–22", "texto": "Os mesmos episódios nos outros Evangelhos." }
+  ],
+  "reflexao": [
+    "Pedro obedeceu 'sobre a tua palavra' mesmo sem ver sentido. Em que área Jesus está pedindo que você lance as redes de novo?",
+    "Diante do poder de Jesus, Pedro sentiu seu pecado. Como a presença de Deus revela quem você é, e como Jesus responde?",
+    "Há algum 'vinho velho' que você prefere, resistindo ao novo que Jesus quer fazer?"
+  ]
+}

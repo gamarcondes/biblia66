@@ -1,0 +1,32 @@
+{
+  "resumo": "Contam a Jesus que Pilatos matou galileus enquanto ofereciam sacrifícios, e Ele lembra também da torre de Siloé que caiu e matou dezoito: não eram mais pecadores que os outros; 'se não vos arrependerdes, todos de igual modo perecereis'. Conta a parábola da figueira estéril que recebe mais um ano. Num sábado, cura uma mulher encurvada havia dezoito anos. Compara o Reino ao grão de mostarda e ao fermento, fala da porta estreita, chama Herodes de 'raposa' e lamenta sobre Jerusalém.",
+  "contexto": "Não há registro fora da Bíblia do massacre dos galileus, mas Pilatos era conhecido pela brutalidade em situações parecidas. A torre de Siloé ficava provavelmente perto do tanque de Siloé, em Jerusalém. Muitos pensavam que desgraças eram castigo por pecados específicos. A mulher encurvada não conseguia se endireitar; os líderes permitiam soltar e dar água a um boi no sábado, mas reclamaram da cura.",
+  "cronologia": "Durante a viagem a Jerusalém, provavelmente no inverno de 29–30 d.C., na região governada por Herodes Antipas (Galileia ou Pereia), já que os fariseus avisam que Herodes quer matá-lo (v. 31).",
+  "secoes": [
+    { "ref": "1–5", "titulo": "Se não vos arrependerdes", "texto": "Contam a Jesus sobre os galileus cujo sangue Pilatos misturou com seus sacrifícios. Jesus pergunta: pensam que eram mais pecadores que os outros galileus? 'Não, vos digo; antes, se não vos arrependerdes, todos de igual modo perecereis.' O mesmo vale para os dezoito mortos pela torre de Siloé. Tragédias não medem a culpa de ninguém; são um chamado para todos se voltarem a Deus." },
+    { "ref": "6–9", "titulo": "Mais um ano", "texto": "Um homem tem uma figueira na vinha e há três anos procura frutos sem encontrar. Manda cortá-la: 'Por que ocupa ainda a terra inutilmente?' O vinhateiro pede: 'Senhor, deixa-a este ano, até que eu a escave e a esterque; e, se der fruto, ficará; e, se não, depois a mandarás cortar.' Deus é paciente, mas a paciência dá tempo para o arrependimento, não para a indiferença." },
+    { "ref": "10–17", "titulo": "Mulher, estás livre", "texto": "Num sábado, na sinagoga, há uma mulher encurvada havia dezoito anos, sem conseguir se endireitar. Jesus a chama: 'Mulher, estás livre da tua enfermidade.' Impõe as mãos, e ela se endireita e glorifica a Deus. O chefe da sinagoga se indigna: há seis dias para curar. Jesus responde: 'Hipócritas', vocês soltam o boi no sábado para dar água; e esta filha de Abraão, presa por Satanás há dezoito anos, não devia ser solta no sábado? Os adversários ficam envergonhados, e o povo se alegra." },
+    { "ref": "18–21", "titulo": "Mostarda e fermento", "texto": "O Reino de Deus é como um grão de mostarda que um homem planta no seu jardim; cresce e se torna uma árvore, e as aves fazem ninho nos seus ramos. E como o fermento que uma mulher esconde em três medidas de farinha, até levedar tudo." },
+    { "ref": "22–30", "titulo": "A porta estreita", "texto": "Alguém pergunta: 'Senhor, são poucos os que se salvam?' Jesus responde com um chamado: 'Porfiai por entrar pela porta estreita.' Muitos tentarão entrar quando já for tarde. Dirão: 'Comemos e bebemos na tua presença, e tu ensinaste nas nossas ruas.' E Ele dirá: 'Não sei de onde vós sois.' Virão do oriente e do ocidente, do norte e do sul, e se sentarão à mesa no Reino de Deus. 'Há derradeiros que serão os primeiros.'" },
+    { "ref": "31–35", "titulo": "Aquela raposa", "texto": "Alguns fariseus avisam: sai daqui, Herodes quer matar-te. Jesus responde: 'Ide, e dizei àquela raposa' que Ele continua curando hoje e amanhã e no terceiro dia terminará. Não convém que um profeta morra fora de Jerusalém. 'Jerusalém, Jerusalém, que matas os profetas... quantas vezes quis eu ajuntar os teus filhos, como a galinha os seus pintos debaixo das asas, e não quiseste!'" }
+  ],
+  "palavras": [
+    { "termo": "arrepender", "original": "metanoeō", "lingua": "grego", "significado": "Mudar de mente e de direção. Jesus usa as tragédias da época para chamar todos ao arrependimento, não para apontar culpados." },
+    { "termo": "porfiai", "original": "agōnizesthe", "lingua": "grego", "significado": "Daí vem 'agonizar': lutar com todas as forças, como um atleta. Entrar no Reino exige decisão urgente." },
+    { "termo": "filha de Abraão", "original": "thygatera Abraam", "lingua": "grego", "significado": "Uma expressão rara e cheia de dignidade. Jesus devolve à mulher marginalizada seu lugar no povo de Deus." },
+    { "termo": "raposa", "original": "alōpēx", "lingua": "grego", "significado": "Símbolo de astúcia e esperteza destrutiva, mas também de alguém insignificante. Jesus não teme o poder de Herodes." }
+  ],
+  "cristo": "Jesus é o vinhateiro que intercede pela figueira, o libertador que solta os presos por Satanás, a porta estreita do Reino e o profeta que segue para morrer em Jerusalém. Seu lamento mostra o coração de Deus, que quer reunir os seus como a galinha reúne os pintinhos.",
+  "conexoes": [
+    { "ref": "Ezequiel 18.23, 32", "texto": "Deus não tem prazer na morte do ímpio, mas que se converta e viva." },
+    { "ref": "2 Pedro 3.9", "texto": "O Senhor é paciente, não querendo que ninguém se perca." },
+    { "ref": "Isaías 49.6, 12", "texto": "Gente que vem de longe, do norte e do ocidente." },
+    { "ref": "Salmo 91.4", "texto": "Debaixo das suas asas estarás seguro." },
+    { "ref": "Mateus 23.37–39", "texto": "O mesmo lamento por Jerusalém em Mateus." }
+  ],
+  "reflexao": [
+    "Diante das tragédias das notícias, você pensa mais em culpados ou no chamado ao arrependimento?",
+    "A figueira recebeu 'mais um ano'. Que tempo de paciência Deus está dando a você, e para quê?",
+    "Que 'encurvamento' de anos Jesus pode querer endireitar em você?"
+  ]
+}

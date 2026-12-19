@@ -1,0 +1,30 @@
+{
+  "resumo": "Um centurião romano pede a cura de seu servo, dizendo que não é digno de receber Jesus em casa; Jesus admira sua fé. Em Naim, Jesus encontra o enterro do filho único de uma viúva, tem compaixão, e o ressuscita. João Batista, da prisão, manda perguntar se Jesus é o Messias, e Jesus responde com suas obras e elogia João. Na casa de Simão, o fariseu, uma mulher pecadora lava os pés de Jesus com lágrimas, enxuga-os com os cabelos e os unge; Jesus conta a parábola dos dois devedores e diz: 'Os teus pecados te são perdoados.'",
+  "contexto": "Os centuriões eram oficiais romanos; este era respeitado pelos judeus porque tinha construído a sinagoga de Cafarnaum. Uma viúva que perdia o filho único ficava sem sustento e proteção. Nos banquetes, os convidados se reclinavam com os pés para trás, o que permitia à mulher chegar aos pés de Jesus. Lavar os pés, dar um beijo de saudação e ungir a cabeça com óleo eram gestos de hospitalidade que Simão não ofereceu.",
+  "cronologia": "Por volta de 28 d.C., na Galileia. Naim ficava a cerca de 10 km de Nazaré. A pergunta de João vem da prisão, onde Herodes o mantinha. Só Lucas conta a ressurreição do filho da viúva e a história da mulher na casa de Simão (diferente da unção em Betânia, na última semana).",
+  "secoes": [
+    { "ref": "1–10", "titulo": "A fé do centurião", "texto": "Os anciãos dos judeus pedem por um centurião: 'É digno de que lhe concedas isto, porque ama a nossa nação, e ele mesmo nos edificou a sinagoga.' Quando Jesus está perto, o centurião manda dizer: 'Senhor, não te incomodes, porque não sou digno de que entres debaixo do meu telhado; mas dize uma palavra, e o meu criado sarará.' Jesus se maravilha: 'Nem ainda em Israel tenho achado tanta fé.' O servo é curado." },
+    { "ref": "11–17", "titulo": "Jovem, levanta-te", "texto": "Na entrada de Naim, sai o enterro do filho único de uma viúva. Ao vê-la, o Senhor se move de íntima compaixão: 'Não chores.' Toca no esquife, e os que o carregam param. 'Jovem, a ti te digo: levanta-te.' O morto se senta e começa a falar, e Jesus o entrega à mãe. Todos glorificam a Deus: 'Um grande profeta se levantou entre nós, e Deus visitou o seu povo.'" },
+    { "ref": "18–35", "titulo": "És tu aquele?", "texto": "João envia dois discípulos: 'És tu aquele que havia de vir, ou esperamos outro?' Naquela hora, Jesus cura muitos e responde: contem a João o que viram e ouviram: cegos veem, coxos andam, leprosos são purificados, surdos ouvem, mortos ressuscitam, e aos pobres é anunciado o evangelho. Depois elogia João: mais que profeta, o maior entre os nascidos de mulher. O povo e os publicanos que foram batizados por João deram razão a Deus, mas fariseus e doutores da Lei rejeitaram o plano de Deus. Aquela geração rejeitou João por ser austero e Jesus por comer com pecadores, 'mas a sabedoria é justificada por todos os seus filhos'." },
+    { "ref": "36–50", "titulo": "Muito amou", "texto": "Um fariseu, Simão, convida Jesus para jantar. Uma mulher da cidade, conhecida como pecadora, traz um vaso de perfume, chora aos pés de Jesus, enxuga-os com os cabelos, beija-os e os unge. Simão pensa: se fosse profeta, saberia quem ela é. Jesus conta: dois devedores, um devia 500 denários e outro 50; o credor perdoou os dois. Qual o amará mais? 'Aquele a quem mais perdoou.' Jesus compara: Simão não lhe deu água, nem beijo, nem óleo; ela não parou de lavar, beijar e ungir seus pés. 'Os seus muitos pecados lhe são perdoados, porque muito amou; mas aquele a quem pouco é perdoado pouco ama.' E diz a ela: 'A tua fé te salvou; vai-te em paz.'" }
+  ],
+  "palavras": [
+    { "termo": "digno", "original": "hikanos / axios", "lingua": "grego", "significado": "Os anciãos dizem que o centurião é 'digno'; ele mesmo diz que não é digno. A humildade é parte da grande fé que Jesus elogia." },
+    { "termo": "visitou", "original": "epeskepsato", "lingua": "grego", "significado": "Deus 'visitou' seu povo: expressão do Antigo Testamento para a intervenção salvadora de Deus. Lucas a usa também no cântico de Zacarias (1.68, 78)." },
+    { "termo": "pecadora", "original": "hamartōlos", "lingua": "grego", "significado": "Alguém com má reputação pública, provavelmente por imoralidade. Lucas não diz seu nome; a tradição que a identifica com Maria Madalena não tem base no texto." },
+    { "termo": "perdoou", "original": "echarisato", "lingua": "grego", "significado": "Da mesma raiz de 'graça' (charis): perdoar de graça, como presente. Na parábola, nenhum dos devedores podia pagar." }
+  ],
+  "cristo": "Jesus é o Senhor cuja palavra cura à distância, o 'grande profeta' por meio de quem Deus visita seu povo, o Messias que cumpre Isaías com obras de misericórdia, e aquele que perdoa pecados e aceita o amor de quem foi perdoado. Ele se move de compaixão diante da dor de uma viúva e acolhe uma mulher que todos desprezavam.",
+  "conexoes": [
+    { "ref": "1 Reis 17.17–24", "texto": "Elias ressuscita o filho da viúva de Sarepta e o entrega à mãe." },
+    { "ref": "Isaías 35.5–6; 61.1", "texto": "Os sinais do Messias que Jesus cita a João." },
+    { "ref": "Mateus 8.5–13; 11.2–19", "texto": "O centurião e a pergunta de João em Mateus." },
+    { "ref": "1 João 4.19", "texto": "Nós o amamos porque Ele nos amou primeiro." }
+  ],
+  "debate": "O v. 47 ('lhe são perdoados, porque muito amou') às vezes é lido como se o amor dela fosse a causa do perdão. Mas a parábola (vv. 41–43) e o v. 50 ('a tua fé te salvou') mostram o contrário: o amor é a prova e o resultado de um perdão já recebido. Essa é a leitura mais comum entre evangélicos e entre a maioria dos intérpretes.",
+  "reflexao": [
+    "O centurião confiou na palavra de Jesus sem ver. Em que você precisa confiar só na palavra dele?",
+    "Jesus viu a viúva antes que ela pedisse qualquer coisa. Que dor sua Jesus está vendo hoje?",
+    "Você se parece mais com Simão ou com a mulher? Como está a medida do seu amor por Jesus?"
+  ]
+}

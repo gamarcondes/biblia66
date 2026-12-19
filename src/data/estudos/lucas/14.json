@@ -1,0 +1,29 @@
+{
+  "resumo": "Num banquete na casa de um líder fariseu, num sábado, Jesus cura um homem com hidropisia. Ao ver os convidados escolhendo os primeiros lugares, ensina a humildade: quem se exalta será humilhado. Ao anfitrião, diz para convidar pobres, aleijados, coxos e cegos, que não podem retribuir. Conta a parábola da grande ceia: os convidados dão desculpas, e o senhor manda trazer os pobres e os de fora. Depois, às multidões, fala do custo de ser discípulo: amar Jesus acima de tudo, carregar a cruz e calcular o preço, como quem constrói uma torre ou vai à guerra.",
+  "contexto": "Banquetes eram ocasiões de honra pública; os lugares à mesa indicavam a posição social de cada um. Convidar era uma forma de criar dívidas de retribuição. Pobres e deficientes eram deixados de fora desses círculos, e alguns grupos religiosos os excluíam até das refeições sagradas. 'Aborrecer' pai e mãe é uma expressão semítica de comparação: amar menos, colocar em segundo lugar.",
+  "cronologia": "Durante a viagem a Jerusalém, provavelmente no início de 30 d.C. A cena do banquete acontece num sábado. Grande parte do capítulo é exclusiva de Lucas.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "Cura num sábado", "texto": "Jesus entra para comer na casa de um líder fariseu, e o observam. Diante dele está um homem com hidropisia. Jesus pergunta aos doutores da Lei e fariseus se é lícito curar no sábado. Eles se calam. Jesus cura o homem e o despede, e pergunta: quem de vocês, se o filho ou o boi cair num poço, não o tira logo, mesmo no sábado? Ninguém consegue responder." },
+    { "ref": "7–14", "titulo": "O último lugar", "texto": "Vendo os convidados escolherem os primeiros lugares, Jesus aconselha: sente-se no último lugar, para que o anfitrião diga 'amigo, sobe mais para cima'. 'Qualquer que a si mesmo se exaltar será humilhado, e aquele que a si mesmo se humilhar será exaltado.' Ao anfitrião, diz: não convide só amigos, parentes e vizinhos ricos, que podem retribuir; 'chama os pobres, aleijados, mancos e cegos', e será recompensado na ressurreição dos justos." },
+    { "ref": "15–24", "titulo": "A grande ceia", "texto": "Um convidado diz: 'Bem-aventurado o que comer pão no Reino de Deus.' Jesus conta: um homem dá uma grande ceia e convida muitos. Na hora, todos se desculpam: um comprou um campo, outro cinco juntas de bois, outro se casou. O senhor, indignado, manda o servo trazer das ruas e becos os pobres, aleijados, cegos e coxos. Ainda há lugar, e ele manda buscar nas estradas e atalhos, 'para que a minha casa se encha'. Nenhum dos primeiros convidados provará da ceia." },
+    { "ref": "25–35", "titulo": "Calcular o custo", "texto": "Grandes multidões seguem Jesus. Ele se volta: quem não 'aborrecer' pai, mãe, esposa, filhos, irmãos e até a própria vida não pode ser seu discípulo; quem não carrega a cruz e não o segue também não. Quem quer construir uma torre primeiro calcula se tem como terminar; um rei, antes da guerra, avalia se pode vencer. 'Assim, qualquer de vós que não renuncia a tudo quanto tem não pode ser meu discípulo.' O sal é bom, mas se perde o sabor, não serve para nada." }
+  ],
+  "palavras": [
+    { "termo": "hidropisia", "original": "hydrōpikos", "lingua": "grego", "significado": "Inchaço causado por acúmulo de líquido no corpo. Termo médico, coerente com Lucas ser médico." },
+    { "termo": "exaltar / humilhar", "original": "hypsoō / tapeinoō", "lingua": "grego", "significado": "Um tema de Lucas desde o cântico de Maria (1.52): Deus derruba os poderosos e exalta os humildes." },
+    { "termo": "aborrecer", "original": "miseō", "lingua": "grego", "significado": "Literalmente 'odiar', mas na linguagem semítica indica preferência: amar menos em comparação. Mateus 10.37 diz: 'quem ama o pai ou a mãe mais do que a mim'." },
+    { "termo": "renunciar", "original": "apotassetai", "lingua": "grego", "significado": "'Despedir-se de', 'dizer adeus'. O discípulo entrega a Jesus o controle de tudo o que tem." }
+  ],
+  "cristo": "Jesus cura no sábado, ensina a humildade que Ele mesmo vive e é o anfitrião do grande banquete do Reino, para o qual os excluídos são convidados. Ele pede tudo porque se deu por inteiro: foi o primeiro a carregar a cruz.",
+  "conexoes": [
+    { "ref": "Provérbios 25.6–7", "texto": "É melhor que te digam 'sobe para aqui' do que seres humilhado." },
+    { "ref": "Isaías 25.6–9", "texto": "O banquete preparado por Deus para todos os povos." },
+    { "ref": "Mateus 22.1–14", "texto": "A parábola do banquete de casamento em Mateus." },
+    { "ref": "Filipenses 3.7–8", "texto": "Tudo considero perda pela excelência de conhecer Cristo." }
+  ],
+  "reflexao": [
+    "Quem você convida para sua casa e sua vida? Há espaço para quem não pode retribuir?",
+    "Que desculpas, mesmo boas, você tem dado ao convite de Deus?",
+    "Você já 'calculou o custo' de seguir Jesus? O que ainda não entregou a Ele?"
+  ]
+}
