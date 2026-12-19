@@ -1,0 +1,30 @@
+{
+  "resumo": "Na prisão, José cuida de dois oficiais de Faraó que foram presos: o copeiro-chefe e o padeiro-chefe. Certa noite, os dois têm sonhos e ficam tristes, porque não há quem os interprete. José diz: 'Não são de Deus as interpretações?' e pede que contem. O copeiro sonhou com uma videira de três ramos, cujas uvas ele espremia no copo de Faraó: em três dias, ele será restituído ao cargo. José pede: 'Lembra-te de mim.' O padeiro sonhou com três cestos de pão na cabeça, e as aves comiam do cesto de cima: em três dias, Faraó o mandará enforcar. No aniversário de Faraó, tudo acontece como José disse, mas o copeiro se esquece de José.",
+  "contexto": "O copeiro-chefe era um alto funcionário de confiança, responsável por servir a bebida do rei e protegê-lo de envenenamento. O padeiro-chefe cuidava da alimentação real. Os egípcios davam grande importância aos sonhos e tinham livros de interpretação e especialistas. José deixa claro que a interpretação vem de Deus. Ter o corpo exposto às aves era uma punição terrível para os egípcios, que valorizavam muito o sepultamento.",
+  "cronologia": "Durante a prisão de José, provavelmente dois anos antes dos sonhos de Faraó (41.1). José tem por volta de 28 anos.",
+  "secoes": [
+    { "ref": "1–8", "titulo": "Dois prisioneiros tristes", "texto": "O copeiro e o padeiro do rei do Egito ofendem seu senhor, e Faraó os coloca na prisão onde José estava. O capitão da guarda os entrega aos cuidados de José. Certa noite, os dois têm sonhos, cada um com seu significado. De manhã, José os vê tristes e pergunta: 'Por que estão hoje tão tristes os vossos semblantes?' Mesmo preso injustamente, José presta atenção no sofrimento dos outros. 'Tivemos um sonho, e ninguém há que o interprete.' José diz: 'Não são de Deus as interpretações? Contai-mo, peço-vos.'" },
+    { "ref": "9–15", "titulo": "O sonho do copeiro", "texto": "O copeiro conta: diante de mim havia uma videira com três ramos; ela brotou, floresceu e deu uvas maduras. O copo de Faraó estava na minha mão; eu espremia as uvas no copo e o entregava a Faraó. José interpreta: os três ramos são três dias; dentro de três dias, Faraó vai levantar sua cabeça e restituí-lo ao cargo. E pede: 'Porém lembra-te de mim, quando te for bem; e rogo-te que uses comigo de compaixão, e que faças menção de mim a Faraó.' Conta que foi roubado da terra dos hebreus e que não fez nada para estar ali." },
+    { "ref": "16–19", "titulo": "O sonho do padeiro", "texto": "Vendo que a interpretação foi boa, o padeiro conta: eu tinha três cestos brancos na cabeça; no cesto de cima havia todo tipo de comida de padaria para Faraó, e as aves a comiam. José responde com honestidade, mesmo sendo uma má notícia: os três cestos são três dias; dentro de três dias, Faraó vai levantar sua cabeça, mas para pendurá-lo numa árvore, e as aves comerão sua carne." },
+    { "ref": "20–23", "titulo": "O esquecimento", "texto": "No terceiro dia, aniversário de Faraó, ele dá um banquete a todos os seus servos e 'levanta a cabeça' dos dois oficiais. Restaura o copeiro ao cargo, e ele volta a pôr o copo na mão de Faraó, mas manda enforcar o padeiro, exatamente como José interpretou. 'O copeiro-mor, porém, não se lembrou de José; antes, esqueceu-se dele.' José ficaria mais dois anos na prisão." }
+  ],
+  "palavras": [
+    { "termo": "interpretações", "original": "pitronim", "lingua": "hebraico", "significado": "O significado de sonhos. José atribui esse dom a Deus, não a técnicas humanas." },
+    { "termo": "levantará a tua cabeça", "original": "yissa’ ’et-ro’shekha", "lingua": "hebraico", "significado": "Um jogo de palavras: para o copeiro, significa 'restaurar' sua posição; para o padeiro, 'tirar' sua cabeça." },
+    { "termo": "lembra-te de mim", "original": "zekartani", "lingua": "hebraico", "significado": "Um pedido de quem depende da memória e da bondade de outro. O homem esquece; Deus não esquece." },
+    { "termo": "roubado", "original": "gunnov gunnavti", "lingua": "hebraico", "significado": "Literalmente 'furtado fui furtado', uma forma enfática de dizer que foi sequestrado." }
+  ],
+  "cristo": "José, preso injustamente entre dois condenados, anuncia a vida a um e o juízo ao outro. Isso lembra Jesus crucificado entre dois malfeitores: um o rejeita, o outro pede 'lembra-te de mim' e recebe a promessa da salvação (Lc 23.39–43). O copeiro se esqueceu de José, mas Jesus nunca se esquece de quem confia nele. E o pão e o vinho, temas dos sonhos, ganham novo sentido na Ceia do Senhor.",
+  "conexoes": [
+    { "ref": "Lucas 23.39–43", "texto": "Jesus, lembra-te de mim quando entrares no teu Reino." },
+    { "ref": "Daniel 2.27–28", "texto": "Há um Deus no céu que revela os mistérios." },
+    { "ref": "Isaías 49.15–16", "texto": "Ainda que ela se esqueça, eu não me esquecerei de ti." },
+    { "ref": "Salmo 105.19", "texto": "Até o tempo em que chegou a sua palavra, a palavra do SENHOR o provou." },
+    { "ref": "Filipenses 2.4", "texto": "Não atente cada um para o que é propriamente seu, mas cada qual também para o que é dos outros." }
+  ],
+  "reflexao": [
+    "Mesmo no seu sofrimento, José percebeu a tristeza dos outros. Quem ao seu redor está triste e precisa ser notado?",
+    "José deu uma má notícia com honestidade ao padeiro. Você tem coragem de falar a verdade, mesmo quando é difícil?",
+    "Você já se sentiu esquecido, como José? Como a fidelidade de Deus fala a você nesses momentos?"
+  ]
+}

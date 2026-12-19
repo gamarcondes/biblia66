@@ -1,0 +1,30 @@
+{
+  "resumo": "José é vendido a Potifar, mas 'o SENHOR estava com José', e tudo o que ele faz prospera. Potifar o coloca como administrador de toda a sua casa, e Deus abençoa a casa do egípcio por causa de José. A mulher de Potifar tenta seduzi-lo dia após dia, mas José recusa: 'Como, pois, faria eu tamanha maldade e pecaria contra Deus?' Um dia, ela o agarra pela roupa, e ele foge, deixando a roupa na mão dela. Ela o acusa falsamente de tentar violentá-la, e Potifar o manda para a prisão. Mas ali também o SENHOR está com José e lhe dá graça diante do carcereiro, que coloca todos os presos sob seus cuidados.",
+  "contexto": "Servos estrangeiros eram comuns nas casas egípcias, e alguns chegavam a cargos de confiança. A 'História dos Dois Irmãos', um conto egípcio antigo, também tem uma mulher que tenta seduzir um jovem e depois o acusa falsamente. A pena para um escravo acusado de tentar violentar a esposa do senhor podia ser a morte; ser mandado para a prisão do rei pode indicar que Potifar tinha dúvidas sobre a acusação. O capítulo contrasta José com Judá (cap. 38): um cede à tentação, o outro foge dela.",
+  "cronologia": "Os primeiros anos de José no Egito, entre os 17 e os 30 anos (37.2; 41.46). Ele provavelmente passa alguns anos na casa de Potifar e outros na prisão.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "O SENHOR estava com José", "texto": "José é levado ao Egito e comprado por Potifar, oficial de Faraó e capitão da guarda. 'E o SENHOR estava com José, e foi varão próspero.' Potifar vê que o SENHOR está com ele e faz prosperar tudo o que ele faz. José acha graça aos seus olhos e se torna administrador de toda a casa. 'E o SENHOR abençoou a casa do egípcio por amor de José.' Potifar confia tudo a ele e só se preocupa com o que come. E José era formoso de aparência." },
+    { "ref": "7–12", "titulo": "Como pecaria contra Deus?", "texto": "A mulher de Potifar põe os olhos em José: 'Deita-te comigo.' José recusa: meu senhor confiou tudo a mim e não me negou nada, a não ser você, porque é mulher dele. 'Como, pois, faria eu tamanha maldade e pecaria contra Deus?' Ela insiste dia após dia, mas José não a ouve nem fica perto dela. Um dia, quando José entra para fazer seu trabalho e não há ninguém da casa ali, ela o agarra pela roupa: 'Deita-te comigo.' José deixa a roupa na mão dela, foge e sai." },
+    { "ref": "13–18", "titulo": "A falsa acusação", "texto": "Vendo a roupa nas mãos, ela chama os servos e mente: 'Vede, trouxe-nos o varão hebreu para escarnecer de nós; veio a mim para deitar-se comigo, e eu gritei com grande voz.' Guarda a roupa até Potifar chegar e conta a mesma história, acusando também o marido: 'O servo hebreu, que nos trouxeste...' Pela segunda vez, uma peça de roupa de José é usada para contar uma mentira." },
+    { "ref": "19–23", "titulo": "Na prisão, mas não sozinho", "texto": "Ouvindo a esposa, Potifar se enfurece, pega José e o põe no cárcere, onde ficavam os presos do rei. 'O SENHOR, porém, estava com José, e estendeu sobre ele a sua benignidade, e deu-lhe graça aos olhos do carcereiro-mor.' O carcereiro entrega a José todos os presos, e tudo o que se faz ali é ele quem faz. O carcereiro não precisa se preocupar com nada, 'porquanto o SENHOR estava com ele; e tudo o que ele fazia o SENHOR prosperava'. O capítulo começa e termina com a mesma verdade: o SENHOR estava com José." }
+  ],
+  "palavras": [
+    { "termo": "o SENHOR estava com", "original": "wayhi YHWH ’et", "lingua": "hebraico", "significado": "A frase-chave do capítulo, repetida quatro vezes. A presença de Deus não depende das circunstâncias." },
+    { "termo": "próspero", "original": "matsliach", "lingua": "hebraico", "significado": "Bem-sucedido, que leva as coisas a bom termo. A prosperidade vem de Deus, mesmo na escravidão." },
+    { "termo": "maldade", "original": "ra‘ah gedolah", "lingua": "hebraico", "significado": "Um grande mal. José vê o adultério, antes de tudo, como pecado contra Deus." },
+    { "termo": "benignidade", "original": "chesed", "lingua": "hebraico", "significado": "O amor leal de Deus, que acompanha José até a prisão." }
+  ],
+  "cristo": "José foi tentado e não pecou, foi acusado falsamente, condenado sem culpa e ficou em silêncio, sem se defender. Isso aponta para Jesus, 'tentado em tudo, mas sem pecado' (Hb 4.15), acusado por falsas testemunhas e calado diante dos acusadores (Mt 26.59–63; Is 53.7). Como José, Jesus desceu à humilhação antes de ser exaltado. E a bênção que vinha sobre a casa de Potifar 'por amor de José' lembra que somos abençoados por amor de Cristo (Ef 1.3).",
+  "conexoes": [
+    { "ref": "Hebreus 4.15", "texto": "Tentado em tudo, à nossa semelhança, mas sem pecado." },
+    { "ref": "1 Coríntios 6.18", "texto": "Fugi da prostituição." },
+    { "ref": "2 Timóteo 2.22", "texto": "Foge também dos desejos da mocidade." },
+    { "ref": "1 Pedro 2.19–23", "texto": "Sofrer injustamente com paciência, como Cristo." },
+    { "ref": "Salmo 51.4", "texto": "Contra ti, contra ti somente pequei." }
+  ],
+  "reflexao": [
+    "José via o pecado, antes de tudo, como algo contra Deus. Como isso mudaria sua forma de lidar com a tentação?",
+    "José fugiu, mesmo perdendo a roupa. De que situações ou ambientes você precisa fugir, em vez de tentar resistir?",
+    "José fez o certo e foi parar na prisão. Como você reage quando a obediência parece não 'compensar'?"
+  ]
+}

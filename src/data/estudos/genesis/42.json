@@ -1,0 +1,31 @@
+{
+  "resumo": "A fome chega a Canaã, e Jacó manda dez filhos ao Egito comprar trigo, mas fica com Benjamim. Eles se inclinam diante de José, sem reconhecê-lo, cumprindo os sonhos de muitos anos antes. José os reconhece, fala com dureza e os acusa de espiões. Eles dizem que são doze irmãos, que o mais novo ficou com o pai e 'um já não existe'. José os prende três dias e depois exige que um fique preso enquanto os outros voltam para trazer o irmão mais novo. Os irmãos dizem entre si que estão pagando pelo que fizeram com José, sem saber que ele entende. José se afasta e chora. Prende Simeão, manda encher os sacos de trigo e devolver o dinheiro de cada um. No caminho, eles descobrem o dinheiro e tremem: 'Que é isto que Deus nos tem feito?' Jacó se recusa a deixar Benjamim ir.",
+  "contexto": "Para os irmãos, José era um alto oficial egípcio, falando por meio de intérprete. Mais de vinte anos tinham se passado, e ele estava vestido e barbeado como egípcio. Acusar estrangeiros de espionagem era comum, já que a fronteira nordeste do Egito era vulnerável a invasões. Os testes de José não são vingança: ele quer saber se os irmãos mudaram, especialmente em relação a Benjamim, o outro filho de Raquel.",
+  "cronologia": "No início dos sete anos de fome, provavelmente no primeiro ou segundo ano (45.6). José tem cerca de 38 anos, e já se passaram cerca de 21 anos desde que foi vendido.",
+  "secoes": [
+    { "ref": "1–5", "titulo": "Os irmãos descem ao Egito", "texto": "Jacó vê que há trigo no Egito e diz aos filhos: 'Por que estais olhando uns para os outros?' Mande-os descer para comprar trigo, 'para que vivamos e não morramos'. Os dez irmãos de José descem, mas Jacó não manda Benjamim, 'porque dizia: Que lhe não suceda, porventura, algum desastre'. O favoritismo continua: agora com o outro filho de Raquel." },
+    { "ref": "6–17", "titulo": "Sois espiões", "texto": "José é o governador que vende o trigo. Os irmãos chegam e se inclinam diante dele com o rosto em terra. José os reconhece, mas finge não conhecê-los e fala com dureza: 'Donde vindes?' Ele se lembra dos sonhos: 'Vós sois espias.' 'Não, senhor meu; mas teus servos vieram comprar mantimento. Todos nós somos filhos de um varão; somos homens de retidão.' Contam que eram doze irmãos, 'e eis que o mais moço está com nosso pai hoje; mas um já não existe'. José insiste: provarão a verdade trazendo o irmão mais novo. Prende todos por três dias." },
+    { "ref": "18–24", "titulo": "Estamos pagando", "texto": "No terceiro dia, José diz: 'Fazei isto, e vivereis, porque eu temo a Deus.' Um ficará preso, e os outros levarão trigo para suas casas e trarão o irmão mais novo. Os irmãos dizem entre si: 'Na verdade, somos culpados acerca de nosso irmão, pois vimos a angústia da sua alma, quando nos rogava, e não o ouvimos; por isso vem sobre nós esta angústia.' Rúben lembra: 'Não vo-lo dizia eu? ...também eis que o seu sangue é requerido.' Não sabem que José entende, porque falava por intérprete. José se afasta deles e chora. Volta, toma Simeão e o amarra diante deles." },
+    { "ref": "25–28", "titulo": "O dinheiro nos sacos", "texto": "José manda encher os sacos de trigo, devolver o dinheiro de cada um no saco e dar provisões para a viagem. Na hospedaria, um deles abre o saco para dar comida ao jumento e vê o dinheiro. 'Devolveram o meu dinheiro.' O coração deles desfalece, e tremem: 'Que é isto que Deus nos tem feito?' A consciência culpada vê a mão de Deus em tudo." },
+    { "ref": "29–38", "titulo": "Jacó recusa", "texto": "Chegam a Canaã e contam tudo a Jacó. Ao esvaziarem os sacos, cada um acha seu dinheiro, e todos ficam com medo. Jacó diz: 'Tendes-me desfilhado: José já não existe, e Simeão não está aqui; agora levareis a Benjamim! Todas estas coisas vieram sobre mim.' Rúben oferece: 'Mata os meus dois filhos, se to não tornar a trazer.' Mas Jacó recusa: 'Não descerá meu filho convosco; porquanto o seu irmão é morto, e ele só ficou.' Se algo acontecer a ele, 'fareis descer as minhas cãs com tristeza à sepultura'." }
+  ],
+  "palavras": [
+    { "termo": "inclinaram-se", "original": "wayyishtachawu", "lingua": "hebraico", "significado": "Prostrar-se em reverência. Cumpre o sonho dos feixes (37.7)." },
+    { "termo": "reconheceu", "original": "wayyakkirem", "lingua": "hebraico", "significado": "O mesmo verbo usado quando Jacó 'reconheceu' a túnica (37.33) e Judá 'reconheceu' o penhor (38.26). A história gira em torno de reconhecer." },
+    { "termo": "culpados", "original": "’ashemim", "lingua": "hebraico", "significado": "Responsáveis por uma ofensa. Os irmãos finalmente admitem a culpa que carregavam havia vinte anos." },
+    { "termo": "sepultura", "original": "she’ol", "lingua": "hebraico", "significado": "O lugar dos mortos. Jacó expressa sua tristeza profunda." }
+  ],
+  "cristo": "Os irmãos se inclinam diante de José sem reconhecê-lo, assim como muitos não reconheceram Jesus na sua primeira vinda (Jo 1.10–11). José usa provações não para destruir os irmãos, mas para levá-los ao arrependimento, como Deus faz com seu povo (Hb 12.10–11). E José, que chora por quem o feriu, lembra Jesus chorando por Jerusalém, a cidade que o rejeitaria (Lc 19.41).",
+  "conexoes": [
+    { "ref": "Gênesis 37.5–11", "texto": "Os sonhos de José que agora se cumprem." },
+    { "ref": "Números 32.23", "texto": "Sabei que o vosso pecado vos há de achar." },
+    { "ref": "Salmo 32.3–5", "texto": "Enquanto me calei, envelheceram os meus ossos." },
+    { "ref": "Hebreus 12.10–11", "texto": "Deus nos corrige para nosso proveito." },
+    { "ref": "Lucas 19.41–42", "texto": "Jesus chora sobre Jerusalém." }
+  ],
+  "reflexao": [
+    "Os irmãos carregaram a culpa por mais de vinte anos. Há algo no seu passado que você ainda não confessou a Deus?",
+    "José testou os irmãos para ver se tinham mudado. Que evidências de mudança verdadeira Deus tem produzido em você?",
+    "Jacó disse 'todas estas coisas vieram sobre mim', sem saber que Deus estava preparando a salvação. Em que situação você pode estar vendo só uma parte da história?"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "Israel parte com tudo o que tem e, em Berseba, oferece sacrifícios ao Deus de seu pai Isaque. Deus lhe fala em visão à noite: 'Não temas descer ao Egito, porque eu te farei ali uma grande nação. E descerei contigo ao Egito, e certamente te farei tornar a subir.' Jacó desce com toda a família. O texto lista os descendentes de Jacó que foram ao Egito, setenta pessoas no total. Judá vai na frente para Gósen. José vai ao encontro do pai, se lança ao seu pescoço e chora longamente. Jacó diz: 'Morra eu agora, pois já tenho visto o teu rosto.' José orienta a família a dizer a Faraó que são pastores, para morarem em Gósen, porque os egípcios desprezavam os pastores.",
+  "contexto": "Descer ao Egito era um passo sério: Abraão teve problemas lá (cap. 12), e Deus proibiu Isaque de ir (26.2). Por isso Jacó para em Berseba, no limite sul de Canaã, para buscar a Deus antes de sair da terra prometida. A promessa de Deus antecipa toda a história do Êxodo. O número setenta é simbólico, de plenitude, e lembra as setenta nações de Gênesis 10: o povo de Deus é um microcosmo da humanidade.",
+  "cronologia": "No segundo ano da fome, quando Jacó tem 130 anos (47.9). Os descendentes de Jacó morariam no Egito por cerca de 430 anos (Êx 12.40).",
+  "secoes": [
+    { "ref": "1–7", "titulo": "Não temas descer ao Egito", "texto": "Israel parte com tudo o que tem, chega a Berseba e oferece sacrifícios ao Deus de seu pai Isaque. Deus fala com ele em visões de noite: 'Jacó, Jacó!' 'Eis-me aqui.' 'Eu sou Deus, o Deus de teu pai; não temas descer ao Egito, porque eu te farei ali uma grande nação. E descerei contigo ao Egito, e certamente te farei tornar a subir; e José porá a sua mão sobre os teus olhos.' Jacó parte de Berseba, e os filhos o levam nos carros que Faraó enviou, com as crianças, as mulheres, o gado e os bens. Jacó e toda a sua descendência vão ao Egito." },
+    { "ref": "8–27", "titulo": "As setenta pessoas", "texto": "Estes são os nomes dos filhos de Israel que foram ao Egito: os filhos e netos de Lia, entre eles os de Rúben, Simeão, Levi (Gérson, Coate e Merari, que dariam origem aos levitas) e Judá (incluindo Perez e seus filhos); os de Zilpa; os de Raquel, José e Benjamim, com Manassés e Efraim nascidos no Egito; e os de Bila. Todas as pessoas que vieram com Jacó, descendentes dele, sem contar as noras, são 66; com José e seus dois filhos, e Jacó, são setenta. Uma família se tornaria uma nação." },
+    { "ref": "28–30", "titulo": "Já tenho visto o teu rosto", "texto": "Jacó envia Judá adiante para que José o oriente sobre Gósen. José prepara seu carro e sobe ao encontro de Israel, seu pai, em Gósen. 'E, mostrando-se-lhe, lançou-se ao seu pescoço e chorou sobre o seu pescoço longo tempo.' Israel diz a José: 'Morra eu agora, pois já tenho visto o teu rosto, que ainda vives.' Depois de 22 anos acreditando que o filho estava morto, Jacó o abraça vivo." },
+    { "ref": "31–34", "titulo": "Somos pastores", "texto": "José diz aos irmãos e à casa do pai que vai informar Faraó: meus irmãos e a casa de meu pai vieram de Canaã; são pastores de ovelhas e criadores de gado e trouxeram seus rebanhos. Quando Faraó perguntar qual é a profissão deles, devem responder com sinceridade que são pastores desde a mocidade, 'para que habiteis na terra de Gósen, porque todo pastor de ovelhas é abominação para os egípcios'. O desprezo dos egípcios acabaria protegendo Israel, que viveria separado e preservaria sua identidade." }
+  ],
+  "palavras": [
+    { "termo": "não temas", "original": "’al-tira’", "lingua": "hebraico", "significado": "Uma das frases mais repetidas por Deus na Bíblia, dita a Abraão, Isaque e agora a Jacó." },
+    { "termo": "descerei contigo", "original": "’anokhi ’ered ‘immekha", "lingua": "hebraico", "significado": "A presença de Deus não está limitada à terra prometida: Ele acompanha seu povo para o exílio." },
+    { "termo": "setenta", "original": "shiv‘im", "lingua": "hebraico", "significado": "Número de plenitude. Êxodo 1.5 retoma esse número no início da história no Egito." },
+    { "termo": "abominação", "original": "to‘evah", "lingua": "hebraico", "significado": "Algo repugnante, culturalmente inaceitável. Os egípcios desprezavam os pastores nômades." }
+  ],
+  "cristo": "Deus promete descer com Jacó ao Egito e trazê-lo de volta, uma promessa que se cumpre no Êxodo. Mateus aplica a Jesus a frase 'Do Egito chamei o meu Filho' (Mt 2.15; Os 11.1): Jesus também desce ao Egito e volta, refazendo a história de Israel em sua própria vida. Em Cristo, Deus desceu de fato até nós, 'Emanuel, Deus conosco' (Mt 1.23). E o encontro de pai e filho depois de anos de luto lembra a parábola do filho pródigo: 'estava morto e reviveu' (Lc 15.24).",
+  "conexoes": [
+    { "ref": "Êxodo 1.1–7", "texto": "Os setenta descendentes de Jacó se multiplicam no Egito." },
+    { "ref": "Atos 7.14–15", "texto": "José chamou o pai e toda a família, setenta e cinco pessoas." },
+    { "ref": "Mateus 2.13–15", "texto": "Do Egito chamei o meu Filho." },
+    { "ref": "Isaías 43.1–2", "texto": "Quando passares pelas águas, estarei contigo." },
+    { "ref": "Lucas 2.29–30", "texto": "Agora despedes em paz o teu servo, pois já os meus olhos viram a tua salvação." }
+  ],
+  "debate": "Há uma diferença nos números: Gênesis 46.27 e Êxodo 1.5 dizem setenta pessoas, enquanto Atos 7.14 fala em setenta e cinco. Estêvão segue a Septuaginta (tradução grega), que inclui netos de José. Não é uma contradição de fato, mas formas diferentes de contar a família.",
+  "reflexao": [
+    "Jacó parou para buscar a Deus antes de uma grande mudança. Você costuma orar antes de grandes decisões?",
+    "Deus disse: 'Descerei contigo.' Que 'Egito', lugar desconhecido ou difícil, você está encarando, e como essa promessa fala a você?",
+    "José pediu que a família fosse sincera sobre ser pastores, mesmo sendo desprezados. Você tem vergonha de alguma parte da sua identidade ou da sua fé?"
+  ]
+}

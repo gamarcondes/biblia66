@@ -1,0 +1,30 @@
+{
+  "resumo": "José manda encher os sacos dos irmãos, devolver o dinheiro e colocar seu copo de prata no saco de Benjamim. Depois que partem, manda o mordomo alcançá-los e acusá-los de roubo. Os irmãos, certos da inocência, dizem que quem estiver com o copo morrerá e os outros serão escravos. O copo é achado no saco de Benjamim. Eles rasgam as roupas e voltam todos à cidade. Diante de José, Judá diz: 'Deus achou a iniquidade de teus servos.' José diz que só Benjamim ficará como escravo e os outros podem ir em paz. Então Judá faz um longo e comovente discurso: conta a dor do pai, que já perdeu um filho e morrerá se perder Benjamim, e se oferece para ficar como escravo no lugar do irmão.",
+  "contexto": "Este é o teste final. José coloca os irmãos na mesma situação de vinte anos antes: eles podem se livrar do filho preferido de Raquel e voltar para casa sem culpa aparente. Será que vão abandonar Benjamim como abandonaram José? Copos de prata às vezes eram usados para adivinhação no mundo antigo (observando líquidos na água), e José usa isso como parte do papel de governador egípcio. O discurso de Judá é o mais longo de Gênesis e o ponto de virada da história.",
+  "cronologia": "Logo depois do banquete, no segundo ano da fome, quando os irmãos se preparam para voltar a Canaã.",
+  "secoes": [
+    { "ref": "1–13", "titulo": "O copo no saco de Benjamim", "texto": "José ordena ao mordomo: encha os sacos de mantimento, devolva o dinheiro de cada um e coloque o meu copo de prata no saco do mais novo. De manhã, os irmãos partem. Pouco depois, José manda o mordomo persegui-los: 'Por que pagastes mal por bem? Não é este o copo por que bebe meu senhor?' Eles se defendem: trouxemos de volta até o dinheiro achado nos sacos; como roubaríamos prata ou ouro? 'Aquele com quem de teus servos for achado, morra; e ainda nós seremos escravos.' O mordomo aceita, mas só o culpado será escravo. Procuram do mais velho ao mais novo, e o copo é achado no saco de Benjamim. Os irmãos rasgam as roupas e todos voltam à cidade. Ninguém abandona Benjamim." },
+    { "ref": "14–17", "titulo": "Deus achou a nossa iniquidade", "texto": "Judá e os irmãos chegam à casa de José e se prostram diante dele. José pergunta: 'Que é isto que fizestes? Não sabeis vós que tal homem como eu bem adivinha?' Judá responde: 'Que diremos a meu senhor? Que falaremos? E como nos justificaremos? Achou Deus a iniquidade de teus servos.' Eles se oferecem todos como escravos. Judá não fala do copo; fala de uma culpa antiga, que Deus finalmente revelou. José diz: longe de mim; só o homem com quem o copo foi achado será meu servo; 'vós, subi em paz para vosso pai'." },
+    { "ref": "18–29", "titulo": "O discurso de Judá", "texto": "Judá se aproxima: 'Ai! Senhor meu, deixa, peço-te, o teu servo dizer uma palavra.' Lembra a conversa da primeira viagem: tinham um pai velho e um filho da sua velhice, cujo irmão morreu, 'e ele ficou só de sua mãe, e seu pai o ama'. O governador exigiu ver o rapaz; eles disseram que o pai morreria se ele o deixasse. Conta as palavras de Jacó: 'Vós sabeis que minha mulher me deu dois filhos; um saiu de mim, e eu disse: Certamente foi despedaçado... se agora também tirardes a este... fareis descer as minhas cãs com dor à sepultura.' Judá agora aceita, sem amargura, que o pai ama mais os filhos de Raquel." },
+    { "ref": "30–34", "titulo": "Fique eu em lugar do moço", "texto": "Judá conclui: se eu voltar sem o rapaz, cuja vida está ligada à do meu pai, ele morrerá, e nós faremos descer suas cãs com tristeza à sepultura. 'Porque teu servo se deu por fiador por este moço para com meu pai.' E faz o pedido: 'Agora, pois, fique teu servo em lugar deste moço por servo de meu senhor, e que suba o moço com seus irmãos. Porque como subirei eu a meu pai, se o moço não for comigo? Para que não veja eu o mal que sobrevirá a meu pai.' O homem que vendeu um irmão como escravo agora se oferece como escravo para salvar outro." }
+  ],
+  "palavras": [
+    { "termo": "copo", "original": "gavi‘a", "lingua": "hebraico", "significado": "Taça ou cálice de prata, objeto pessoal e valioso do governador." },
+    { "termo": "adivinha", "original": "nachesh yenachesh", "lingua": "hebraico", "significado": "Praticar adivinhação. José fala dentro do papel de governador egípcio; a Lei depois proibiria essa prática (Dt 18.10)." },
+    { "termo": "iniquidade", "original": "‘awon", "lingua": "hebraico", "significado": "Culpa, pecado e suas consequências. Judá reconhece que Deus expôs um pecado antigo." },
+    { "termo": "em lugar de", "original": "tachat", "lingua": "hebraico", "significado": "Em substituição a. A mesma palavra usada para o carneiro oferecido 'em lugar' de Isaque (22.13)." }
+  ],
+  "cristo": "O discurso de Judá é um dos retratos mais belos da substituição no Antigo Testamento. Judá se oferece para ser escravo em lugar do irmão culpado aos olhos de todos, para poupar o pai da dor. Jesus, o Leão da tribo de Judá, fez isso de forma perfeita: tomou o lugar dos culpados e se fez servo para nos libertar (Mc 10.45; 2Co 5.21). E, como Judá, Ele faz isso por amor ao Pai e aos irmãos.",
+  "conexoes": [
+    { "ref": "Marcos 10.45", "texto": "O Filho do Homem veio para servir e dar a sua vida em resgate de muitos." },
+    { "ref": "2 Coríntios 5.21", "texto": "Àquele que não conheceu pecado, Deus o fez pecado por nós." },
+    { "ref": "João 15.13", "texto": "Ninguém tem maior amor do que este: dar a vida pelos seus amigos." },
+    { "ref": "Isaías 53.4–6", "texto": "O castigo que nos traz a paz estava sobre Ele." },
+    { "ref": "Gênesis 37.26–27", "texto": "Judá, antes, propôs vender José." }
+  ],
+  "reflexao": [
+    "Os irmãos tiveram a chance de abandonar Benjamim e não abandonaram. Que sinais de arrependimento verdadeiro você vê na sua vida?",
+    "Judá passou a aceitar o amor especial do pai por Benjamim. Como você lida com o ressentimento de ser menos amado ou reconhecido?",
+    "Judá se ofereceu no lugar do irmão. O que significa para você saber que Jesus se colocou no seu lugar?"
+  ]
+}
