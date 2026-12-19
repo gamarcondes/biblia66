@@ -1,0 +1,32 @@
+{
+  "resumo": "Jesus entra em Jerusalém montado num jumentinho, e a multidão o aclama com mantos, ramos e 'Hosana'. No dia seguinte, amaldiçoa uma figueira sem frutos e expulsa os comerciantes do templo, que devia ser 'casa de oração para todos os povos'. Os discípulos veem a figueira seca, e Jesus os ensina sobre a fé, a oração e o perdão. No templo, os líderes questionam sua autoridade, e Ele responde com uma pergunta sobre João Batista que eles não ousam responder.",
+  "contexto": "Na Páscoa, Jerusalém se enchia de peregrinos. Montar um jumentinho em que ninguém tinha montado lembrava animais reservados para fins sagrados e cumpria Zacarias 9.9. Marcos conta a figueira e o templo como um 'sanduíche': a figueira amaldiçoada, o templo purificado e a figueira seca se explicam mutuamente. A figueira com folhas e sem fruto é uma imagem do templo cheio de atividade e sem o fruto que Deus queria.",
+  "cronologia": "Domingo, segunda e terça-feira da última semana, por volta de abril de 30 d.C. Marcos é o mais detalhado nos dias: no domingo Jesus entra e só olha o templo (v. 11); na segunda purifica o templo (vv. 15–19); na terça os discípulos veem a figueira seca e começam as discussões (vv. 20–33).",
+  "secoes": [
+    { "ref": "1–11", "titulo": "Bendito o que vem", "texto": "Perto de Betfagé e Betânia, Jesus manda buscar um jumentinho preso, 'sobre o qual ainda não montou homem algum'. Ele monta, e muitos estendem mantos e ramos no caminho, gritando: 'Hosana! Bendito o que vem em nome do Senhor! Bendito o Reino do nosso pai Davi, que vem!' Jesus entra no templo, olha tudo ao redor e, sendo tarde, volta a Betânia com os doze." },
+    { "ref": "12–14", "titulo": "Folhas sem fruto", "texto": "No dia seguinte, com fome, Jesus vê de longe uma figueira com folhas e vai procurar fruto, mas só encontra folhas, 'porque não era tempo de figos'. Ele diz: 'Nunca mais coma alguém fruto de ti.' Os discípulos ouvem. O gesto é uma parábola profética, não um acesso de raiva." },
+    { "ref": "15–19", "titulo": "Casa de oração para todos os povos", "texto": "No templo, Jesus expulsa os que vendiam e compravam, derruba as mesas dos cambistas e as cadeiras dos vendedores de pombas, e não deixa ninguém atravessar o templo carregando objetos. Ensina: 'Não está escrito: A minha casa será chamada, por todas as nações, casa de oração? Mas vós a tendes feito covil de ladrões.' Os principais sacerdotes e escribas procuram um modo de matá-lo, porque o temiam e o povo se admirava do seu ensino." },
+    { "ref": "20–26", "titulo": "Tende fé em Deus", "texto": "De manhã, veem a figueira seca desde as raízes. Pedro se lembra. Jesus diz: 'Tende fé em Deus.' Quem disser a este monte 'ergue-te e lança-te no mar', sem duvidar, assim será. Tudo o que pedirem em oração, creiam que receberão. E quando estiverem orando, perdoem, se têm alguma coisa contra alguém, para que o Pai também perdoe vocês." },
+    { "ref": "27–33", "titulo": "Com que autoridade?", "texto": "No templo, os principais sacerdotes, escribas e anciãos perguntam com que autoridade Jesus faz essas coisas. Ele responde com outra pergunta: o batismo de João era do céu ou dos homens? Eles calculam: se disserem 'do céu', Ele perguntará por que não creram; se disserem 'dos homens', temem o povo, que considerava João profeta. Respondem: 'Não sabemos.' 'Também eu vos não direi com que autoridade faço isto.'" }
+  ],
+  "palavras": [
+    { "termo": "Hosana", "original": "hôšî‘â-nā’", "lingua": "hebraico", "significado": "'Salva, por favor!', do Salmo 118.25. Os peregrinos cantavam esse salmo na subida para Jerusalém." },
+    { "termo": "todas as nações", "original": "pasin tois ethnesin", "lingua": "grego", "significado": "Só Marcos cita esta parte de Isaías 56.7. O comércio ocupava justamente o pátio dos gentios, o único lugar onde os não judeus podiam orar." },
+    { "termo": "covil de ladrões", "original": "spēlaion lēstōn", "lingua": "grego", "significado": "De Jeremias 7.11: o esconderijo onde ladrões se sentem seguros. O templo servia de refúgio religioso para quem vivia sem arrependimento." },
+    { "termo": "autoridade", "original": "exousia", "lingua": "grego", "significado": "Direito e poder de agir. Os líderes oficiais do templo questionam a autoridade de Jesus, que vem diretamente de Deus." }
+  ],
+  "cristo": "Jesus entra como o Rei humilde de Zacarias e age como o Senhor do templo, que vem de repente para purificá-lo (Ml 3.1). Sua ação contra o templo e a figueira anuncia o juízo sobre uma religião sem fruto e aponta para um novo templo: Ele mesmo, onde judeus e gentios encontram Deus.",
+  "conexoes": [
+    { "ref": "Zacarias 9.9", "texto": "O rei manso, montado num jumentinho." },
+    { "ref": "Isaías 56.6–7", "texto": "Minha casa será casa de oração para todos os povos." },
+    { "ref": "Jeremias 7.1–15; 8.13", "texto": "O sermão do templo; não há figos na figueira." },
+    { "ref": "Malaquias 3.1–3", "texto": "O Senhor virá de repente ao seu templo para purificar." },
+    { "ref": "Mateus 21.1–27", "texto": "Os mesmos eventos em Mateus." }
+  ],
+  "debate": "O v. 26 ('Mas, se vós não perdoardes, também vosso Pai, que está nos céus, vos não perdoará as vossas ofensas') não aparece em vários manuscritos antigos de Marcos e provavelmente foi trazido de Mateus 6.15. Muitas Bíblias o colocam entre colchetes. O ensino está claro no v. 25 e em Mateus.",
+  "reflexao": [
+    "Em que sua vida pode estar como a figueira: cheia de folhas (aparência) e pobre em frutos?",
+    "Há algo em sua vida, ou na sua igreja, que está impedindo os 'de fora' de se aproximarem de Deus?",
+    "Ao orar, você lembra de alguém que precisa perdoar? O que o v. 25 pede de você hoje?"
+  ]
+}

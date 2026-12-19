@@ -1,0 +1,33 @@
+{
+  "resumo": "No templo, Jesus conta a parábola dos lavradores maus que matam o filho do dono da vinha. Responde às armadilhas sobre o imposto a César e sobre a ressurreição, e diz ao escriba que pergunta pelo maior mandamento: 'Não estás longe do Reino de Deus.' Questiona como o Cristo pode ser filho e Senhor de Davi, denuncia os escribas que gostam de honras e devoram as casas das viúvas, e, por fim, elogia uma viúva pobre que lança duas pequenas moedas no tesouro: ela deu tudo o que tinha.",
+  "contexto": "Os arrendatários de terras eram comuns na Galileia, e muitas vezes se rebelavam contra donos estrangeiros. O denário tinha a imagem de Tibério e a inscrição 'Tibério César, filho do divino Augusto'. Os saduceus negavam a ressurreição e aceitavam só os livros de Moisés. Os escribas, especialistas na Lei, às vezes administravam bens de viúvas e podiam se aproveitar delas. No pátio das mulheres havia treze recipientes em forma de trombeta para as ofertas.",
+  "cronologia": "Terça-feira da última semana, no templo de Jerusalém, por volta de abril de 30 d.C. É o último dia de ensino público de Jesus em Marcos.",
+  "secoes": [
+    { "ref": "1–12", "titulo": "O filho amado morto", "texto": "Um homem planta uma vinha, cerca-a e a arrenda. Envia servos para receber os frutos, e os lavradores espancam, ferem e matam. Por fim envia seu filho amado: 'Terão respeito a meu filho.' Mas eles o matam para ficar com a herança. O dono virá e dará a vinha a outros. Jesus cita o Salmo 118: a pedra rejeitada se tornou a pedra angular. Os líderes entendem que a parábola é contra eles e querem prendê-lo, mas temem o povo." },
+    { "ref": "13–17", "titulo": "A César e a Deus", "texto": "Fariseus e herodianos elogiam Jesus para depois perguntar se é lícito pagar imposto a César. Jesus percebe a hipocrisia e pede um denário: 'De quem é esta imagem e inscrição?' 'De César.' 'Dai, pois, a César o que é de César, e a Deus o que é de Deus.' E eles se maravilham." },
+    { "ref": "18–27", "titulo": "Deus dos vivos", "texto": "Os saduceus contam a história de sete irmãos que se casaram, um após o outro, com a mesma mulher: de quem ela será na ressurreição? Jesus responde: vocês erram por não conhecer as Escrituras nem o poder de Deus. Na ressurreição não se casa, mas são como os anjos. E, quanto aos mortos ressuscitarem, Deus disse a Moisés na sarça: 'Eu sou o Deus de Abraão, de Isaque e de Jacó.' Ele não é Deus de mortos, mas de vivos." },
+    { "ref": "28–34", "titulo": "Não estás longe do Reino", "texto": "Um escriba, vendo que Jesus respondeu bem, pergunta qual é o primeiro mandamento. Jesus cita o Shemá: 'Ouve, Israel, o Senhor nosso Deus é o único Senhor; amarás o Senhor teu Deus de todo o teu coração, alma, entendimento e forças.' E o segundo: 'Amarás o teu próximo como a ti mesmo.' O escriba concorda: isso vale mais que todos os holocaustos e sacrifícios. Jesus diz: 'Não estás longe do Reino de Deus.' E ninguém mais ousa perguntar." },
+    { "ref": "35–37", "titulo": "Filho e Senhor de Davi", "texto": "Ensinando no templo, Jesus pergunta: como os escribas dizem que o Cristo é filho de Davi, se o próprio Davi, pelo Espírito Santo, o chama de 'meu Senhor' no Salmo 110? A multidão o ouve com prazer." },
+    { "ref": "38–40", "titulo": "Cuidado com os escribas", "texto": "Jesus adverte: cuidado com os escribas que gostam de andar com roupas longas, de saudações nas praças, dos primeiros lugares nas sinagogas e nos banquetes, que devoram as casas das viúvas e fazem longas orações por aparência. Esses receberão juízo mais severo." },
+    { "ref": "41–44", "titulo": "A oferta da viúva", "texto": "Sentado diante do gazofilácio, Jesus observa as pessoas lançarem dinheiro. Muitos ricos lançam muito. Uma viúva pobre lança duas pequenas moedas. Jesus chama os discípulos: 'Esta pobre viúva deitou mais do que todos', porque os outros deram do que sobrava, mas ela, da sua pobreza, deu tudo o que tinha, todo o seu sustento." }
+  ],
+  "palavras": [
+    { "termo": "filho amado", "original": "huion agapēton", "lingua": "grego", "significado": "As mesmas palavras do Pai no batismo e na transfiguração (Mc 1.11; 9.7). Na parábola, Jesus se apresenta como o Filho único enviado por último." },
+    { "termo": "Shemá", "original": "šĕma‘", "lingua": "hebraico", "significado": "'Ouve!', a primeira palavra de Deuteronômio 6.4. Era a confissão de fé recitada pelos judeus duas vezes por dia." },
+    { "termo": "pequenas moedas", "original": "lepta dyo", "lingua": "grego", "significado": "O lepto era a menor moeda em circulação, feita de cobre. Marcos explica aos romanos que duas delas valiam um quadrante, a menor moeda romana." },
+    { "termo": "sustento", "original": "bios", "lingua": "grego", "significado": "'Vida', 'meio de vida'. Ela deu literalmente tudo com que contava para viver aquele dia." }
+  ],
+  "cristo": "Jesus é o Filho amado enviado pelo Pai, rejeitado e morto pelos lavradores, mas feito pedra angular. É o mestre que responde a todos com sabedoria divina, o Senhor de Davi e, no fim do capítulo, o observador atento que vê o que ninguém vê: o valor de uma oferta pequena dada com o coração inteiro. Em poucos dias, Ele mesmo daria tudo.",
+  "conexoes": [
+    { "ref": "Isaías 5.1–7", "texto": "A vinha de Deus que deu uvas bravas." },
+    { "ref": "Salmo 118.22–23", "texto": "A pedra rejeitada que se tornou pedra angular." },
+    { "ref": "Deuteronômio 6.4–5; Levítico 19.18", "texto": "Os dois grandes mandamentos." },
+    { "ref": "Salmo 110.1", "texto": "Disse o Senhor ao meu Senhor." },
+    { "ref": "2 Coríntios 8.1–5, 9", "texto": "A generosidade dos macedônios na pobreza; Cristo se fez pobre por nós." }
+  ],
+  "reflexao": [
+    "O escriba estava 'perto' do Reino. O que separa estar perto de estar dentro?",
+    "Jesus elogiou quem deu pouco, mas deu tudo. O que essa história diz sobre a forma como você dá seu dinheiro, tempo e coração?",
+    "Que honras e aparências você é tentado a buscar, como os escribas?"
+  ]
+}

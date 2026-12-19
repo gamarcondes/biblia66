@@ -1,0 +1,33 @@
+{
+  "resumo": "Jesus se transfigura diante de Pedro, Tiago e João, e o Pai diz: 'Este é o meu Filho amado; a ele ouvi.' Ao descer, encontra os outros discípulos sem conseguir libertar um menino. O pai clama: 'Eu creio, Senhor! Ajuda a minha incredulidade', e Jesus liberta o menino. Anuncia de novo sua morte. Os discípulos discutem quem é o maior, e Jesus abraça uma criança. Ensina que quem não é contra nós é por nós, que até um copo de água tem recompensa e que o pecado deve ser tratado com seriedade radical.",
+  "contexto": "Moisés e Elias representam a Lei e os Profetas, e ambos tiveram encontros com Deus num monte. Os escribas ensinavam que Elias viria antes do Messias (Ml 4.5). A doença do menino tem sintomas parecidos com a epilepsia, mas o texto a atribui a um espírito; os Evangelhos distinguem doença e possessão, mas às vezes as duas aparecem juntas. A 'Geena' era o vale de Hinom, ao sul de Jerusalém, lugar de antigos sacrifícios pagãos, usado como imagem do juízo final.",
+  "cronologia": "Cerca de uma semana depois da confissão de Pedro, por volta do outono de 29 d.C. A transfiguração acontece num alto monte, provavelmente o Hermom, ao norte. Depois, Jesus atravessa a Galileia em segredo e chega a Cafarnaum (v. 33).",
+  "secoes": [
+    { "ref": "1–13", "titulo": "A transfiguração", "texto": "Jesus diz que alguns ali veriam o Reino chegar com poder. Seis dias depois, leva Pedro, Tiago e João a um alto monte e se transfigura: suas roupas ficam brancas como nenhum lavandeiro conseguiria. Elias e Moisés falam com Ele. Pedro, assustado, propõe fazer três tendas. Uma nuvem os cobre, e a voz diz: 'Este é o meu Filho amado; a ele ouvi.' De repente, só veem Jesus. Na descida, Ele manda guardar segredo até a ressurreição e explica que Elias já veio, em João Batista, e que o Filho do Homem também sofrerá." },
+    { "ref": "14–29", "titulo": "Ajuda a minha incredulidade", "texto": "Embaixo, uma multidão e os escribas discutem com os discípulos, que não conseguiram libertar um menino que sofria convulsões desde a infância. O pai diz a Jesus: 'Se tu podes fazer alguma coisa, tem compaixão de nós.' Jesus responde: 'Se tu podes crer; tudo é possível ao que crê.' O pai clama com lágrimas: 'Eu creio, Senhor! Ajuda a minha incredulidade.' Jesus repreende o espírito, que sai, e levanta o menino pela mão. Em casa, explica aos discípulos: 'Esta casta não pode sair com coisa alguma, a não ser com oração.'" },
+    { "ref": "30–32", "titulo": "O segundo anúncio", "texto": "Atravessando a Galileia em segredo, Jesus ensina aos discípulos que o Filho do Homem será entregue, morto, e ressuscitará ao terceiro dia. Eles não entendem e têm medo de perguntar." },
+    { "ref": "33–37", "titulo": "Quem é o maior?", "texto": "Em Cafarnaum, Jesus pergunta o que discutiam no caminho. Eles se calam: discutiam quem era o maior. Jesus se senta e diz: 'Se alguém quiser ser o primeiro, será o derradeiro de todos e o servo de todos.' Toma uma criança, abraça-a e diz que quem recebe uma criança em seu nome o recebe, e recebe quem o enviou." },
+    { "ref": "38–41", "titulo": "Quem não é contra nós", "texto": "João conta que proibiram alguém de expulsar demônios em nome de Jesus porque não andava com eles. Jesus diz: 'Não lho proibais; porque ninguém há que faça milagre em meu nome e possa logo falar mal de mim. Porque quem não é contra nós é por nós.' Até um copo de água dado em seu nome terá recompensa." },
+    { "ref": "42–50", "titulo": "Cortar o que faz tropeçar", "texto": "Quem fizer tropeçar um desses pequeninos que creem, melhor seria ser lançado ao mar com uma pedra de moinho. Se a mão, o pé ou o olho fazem tropeçar, corte-os: é melhor entrar na vida aleijado do que ir para a Geena, 'onde o seu bicho não morre e o fogo nunca se apaga'. Todos serão salgados com fogo. 'Tende sal em vós mesmos, e paz uns com os outros.'" }
+  ],
+  "palavras": [
+    { "termo": "ajuda a minha incredulidade", "original": "boēthei mou tē apistia", "lingua": "grego", "significado": "Uma das orações mais honestas da Bíblia. Fé e dúvida convivem, e Jesus acolhe quem traz as duas a Ele." },
+    { "termo": "servo", "original": "diakonos", "lingua": "grego", "significado": "Quem serve à mesa. No Reino de Jesus, a grandeza é medida pelo serviço." },
+    { "termo": "Geena", "original": "geenna", "lingua": "grego (do hebraico Gê Hinnōm)", "significado": "O vale de Hinom, onde reis idólatras sacrificaram crianças (Jr 7.31) e que se tornou símbolo do juízo de Deus. Jesus usa a imagem para mostrar a seriedade eterna do pecado." },
+    { "termo": "sal", "original": "halas", "lingua": "grego", "significado": "O sal purificava, conservava e acompanhava os sacrifícios (Lv 2.13). Os discípulos devem ter essa qualidade preservadora e viver em paz." }
+  ],
+  "cristo": "No monte, a glória divina de Jesus se revela por um instante, e o Pai ordena: 'a ele ouvi'. Embaixo, Ele vence o mal que os discípulos não conseguiram vencer. E logo depois volta a falar da cruz: o Filho glorioso é também o servo que será entregue. Ele se identifica com os pequenos: receber uma criança é recebê-lo.",
+  "conexoes": [
+    { "ref": "Êxodo 24.15–18", "texto": "Moisés no monte, coberto pela nuvem da glória de Deus." },
+    { "ref": "Deuteronômio 18.15", "texto": "O profeta como Moisés: a ele ouvireis." },
+    { "ref": "Isaías 66.24", "texto": "O seu verme nunca morrerá, e o seu fogo nunca se apagará." },
+    { "ref": "2 Pedro 1.16–18", "texto": "Pedro lembra a glória que viu no monte santo." },
+    { "ref": "Mateus 17–18", "texto": "A transfiguração e o ensino sobre os pequeninos em Mateus." }
+  ],
+  "debate": "Os vv. 44 e 46 (que repetem a frase do v. 48) e a expressão 'e jejum' no v. 29 não aparecem em vários dos manuscritos mais antigos de Marcos. Por isso muitas Bíblias os colocam entre colchetes ou em nota. O sentido do texto não muda.",
+  "reflexao": [
+    "Faça sua a oração do pai: 'Eu creio, ajuda a minha incredulidade.' Em que área sua fé precisa dessa ajuda?",
+    "Os discípulos discutiram quem era o maior logo depois de ouvir sobre a cruz. Em que áreas a disputa por importância aparece na sua vida?",
+    "Você tem dificuldade de reconhecer o trabalho de cristãos de outros grupos? O que os vv. 38–41 ensinam?"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "resumo": "Quatro amigos abrem o telhado de uma casa para baixar um paralítico até Jesus, que primeiro perdoa seus pecados e depois o cura, provando sua autoridade. Jesus chama Levi, o cobrador de impostos, e come com pecadores. Explica por que seus discípulos não jejuam, com as imagens do noivo e do vinho novo, e defende os discípulos que colheram espigas no sábado: 'O sábado foi feito por causa do homem, e não o homem por causa do sábado.'",
+  "contexto": "As casas comuns da Galileia tinham telhados planos, feitos de vigas cobertas com galhos, palha e barro, com acesso por escada externa. Abrir um buraco era possível, mas chamaria atenção. Levi (Mateus) cobrava impostos numa alfândega à beira do mar, na rota comercial, provavelmente para Herodes Antipas. Os escribas eram especialistas na Lei, e muitos deles eram fariseus.",
+  "cronologia": "Início do ministério na Galileia, por volta de 28 d.C., em Cafarnaum e arredores. Os capítulos 2.1–3.6 reúnem cinco conflitos com os líderes religiosos, que terminam com o plano de matar Jesus (Mc 3.6).",
+  "secoes": [
+    { "ref": "1–12", "titulo": "Pelo telhado", "texto": "A casa está tão cheia que nem há lugar à porta. Quatro homens carregam um paralítico, abrem o teto e o descem até Jesus. Vendo a fé deles, Jesus diz: 'Filho, perdoados estão os teus pecados.' Os escribas pensam: blasfêmia, quem pode perdoar pecados senão Deus? Jesus lê seus pensamentos e pergunta: o que é mais fácil dizer? Para que saibam que o Filho do Homem tem autoridade para perdoar, manda o homem se levantar. Ele pega a maca e sai diante de todos." },
+    { "ref": "13–17", "titulo": "Médico de doentes", "texto": "Jesus vê Levi, filho de Alfeu, na coletoria e diz: 'Segue-me.' Ele se levanta e o segue. Depois, muitos publicanos e pecadores comem com Jesus. Os escribas dos fariseus perguntam por que Ele come com essa gente. 'Os sãos não necessitam de médico, mas sim os que estão doentes; eu não vim chamar os justos, mas os pecadores.'" },
+    { "ref": "18–22", "titulo": "O noivo e o vinho novo", "texto": "Perguntam por que os discípulos de João e dos fariseus jejuam e os de Jesus não. Ele responde: os convidados não jejuam enquanto o noivo está com eles; quando o noivo for tirado, jejuarão. Ninguém costura remendo de pano novo em roupa velha, nem põe vinho novo em odres velhos." },
+    { "ref": "23–28", "titulo": "O Senhor do sábado", "texto": "Num sábado, os discípulos colhem espigas pelo caminho, e os fariseus acusam. Jesus lembra Davi, que comeu os pães da proposição quando teve necessidade. E conclui: 'O sábado foi feito por causa do homem, e não o homem por causa do sábado. Assim o Filho do Homem até do sábado é Senhor.'" }
+  ],
+  "palavras": [
+    { "termo": "Filho do Homem", "original": "ho huios tou anthrōpou", "lingua": "grego", "significado": "Primeira vez que o título aparece em Marcos (v. 10), ligado à autoridade para perdoar. Remete à figura celestial de Daniel 7." },
+    { "termo": "blasfêmia", "original": "blasphēmei", "lingua": "grego", "significado": "Falar contra Deus ou usurpar o que pertence a Ele. Os escribas estão certos na premissa: só Deus perdoa. Erram ao não ver quem está diante deles." },
+    { "termo": "pecadores", "original": "hamartōloi", "lingua": "grego", "significado": "Não só quem cometia pecados, mas um grupo social marginalizado: pessoas com profissões ou vidas vistas como impuras, que não seguiam as regras dos fariseus." },
+    { "termo": "sábado", "original": "sabbaton", "lingua": "grego", "significado": "O descanso semanal, um presente de Deus (Êx 20.8–11; Dt 5.15). Jesus resgata seu propósito: libertar e fazer bem, não oprimir." }
+  ],
+  "cristo": "Jesus perdoa pecados, algo que só Deus pode fazer, e prova isso com uma cura visível. Ele é o médico que veio pelos doentes, o noivo cuja presença é festa e o Senhor do sábado. Ao falar do noivo que será 'tirado' (v. 20), Ele já aponta para sua morte.",
+  "conexoes": [
+    { "ref": "Isaías 43.25", "texto": "Eu, eu mesmo, sou o que apago as tuas transgressões." },
+    { "ref": "Salmo 103.3", "texto": "É Ele que perdoa todas as tuas iniquidades e sara todas as tuas enfermidades." },
+    { "ref": "1 Samuel 21.1–6", "texto": "Davi come os pães sagrados." },
+    { "ref": "Mateus 9.1–17; 12.1–8", "texto": "Os mesmos episódios em Mateus." }
+  ],
+  "reflexao": [
+    "Os quatro amigos fizeram de tudo para levar alguém a Jesus. Por quem você está disposto a 'abrir o telhado'?",
+    "O paralítico queria andar, mas Jesus começou pelo perdão. O que você tem pedido a Deus, e do que você realmente precisa?",
+    "Você trata o descanso e as práticas espirituais como presente de Deus ou como peso?"
+  ]
+}

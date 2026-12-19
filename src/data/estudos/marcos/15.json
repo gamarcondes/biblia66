@@ -1,0 +1,32 @@
+{
+  "resumo": "Pela manhã, o Sinédrio entrega Jesus a Pilatos. Jesus quase não responde, e Pilatos se admira. A multidão, instigada pelos sacerdotes, pede a libertação de Barrabás e a crucificação de Jesus, e Pilatos, querendo agradar o povo, cede. Os soldados zombam dele como rei. Simão de Cirene carrega a cruz até o Gólgota. Jesus é crucificado entre dois salteadores e insultado por todos. Ao meio-dia, trevas; às três da tarde, Ele clama 'Eloí, Eloí, lamá sabactâni?' e expira. O véu do templo se rasga, e o centurião diz: 'Verdadeiramente este homem era o Filho de Deus.' José de Arimateia o sepulta.",
+  "contexto": "Só o governador romano podia condenar à morte. Pilatos governou a Judeia de 26 a 36 d.C. A acusação apresentada a ele é política: Jesus se diria 'rei dos judeus', o que soava como rebelião contra César. A crucificação era a pena mais vergonhosa de Roma. Marcos menciona que Simão era 'pai de Alexandre e de Rufo' (v. 21), provavelmente porque os leitores em Roma os conheciam (Rm 16.13 cita um Rufo).",
+  "cronologia": "Sexta-feira, por volta de abril de 30 d.C. Marcos marca as horas: de manhã cedo, Jesus é entregue a Pilatos; à 'hora terceira' (9h), é crucificado; da 'hora sexta' à 'hora nona' (12h às 15h), há trevas; perto das 15h, morre; antes do pôr do sol, quando começava o sábado, é sepultado.",
+  "secoes": [
+    { "ref": "1–5", "titulo": "Diante de Pilatos", "texto": "De manhã, o conselho amarra Jesus e o entrega a Pilatos. 'Tu és o Rei dos Judeus?' 'Tu o dizes.' Os sacerdotes o acusam de muitas coisas. Pilatos pergunta se Ele não responde nada; Jesus fica em silêncio, e Pilatos se maravilha." },
+    { "ref": "6–15", "titulo": "Barrabás", "texto": "Na festa, Pilatos costumava soltar um preso. Barrabás estava preso com rebeldes que tinham cometido homicídio numa revolta. Pilatos oferece soltar 'o Rei dos Judeus', sabendo que os sacerdotes o entregaram por inveja. Mas os sacerdotes incitam a multidão a pedir Barrabás. 'Que farei então daquele a quem chamais o Rei dos Judeus?' 'Crucifica-o!' 'Mas que mal fez ele?' Gritam mais. Pilatos, querendo satisfazer a multidão, solta Barrabás, manda açoitar Jesus e o entrega para ser crucificado." },
+    { "ref": "16–20", "titulo": "Coroado de espinhos", "texto": "No pretório, a tropa inteira se reúne. Vestem Jesus de púrpura, tecem uma coroa de espinhos e o saúdam: 'Salve, Rei dos Judeus!' Batem com uma cana em sua cabeça, cospem nele e se ajoelham em zombaria. Depois tiram a púrpura, vestem suas roupas e o levam para crucificar." },
+    { "ref": "21–32", "titulo": "A crucificação", "texto": "Obrigam Simão Cireneu, que vinha do campo, a carregar a cruz. No Gólgota, oferecem vinho com mirra, um anestésico, e Jesus não aceita. Crucificam-no e repartem suas vestes por sorteio, às nove da manhã. A acusação diz: 'O REI DOS JUDEUS.' Crucificam com Ele dois salteadores. Os que passam blasfemam: 'Tu que destróis o templo, salva-te a ti mesmo.' Os sacerdotes zombam: 'Salvou os outros, a si mesmo não pode salvar-se. Desça agora da cruz, para que vejamos e creiamos.' Até os crucificados o injuriam." },
+    { "ref": "33–41", "titulo": "Verdadeiramente era o Filho de Deus", "texto": "Do meio-dia às três, há trevas sobre a terra. Jesus clama em alta voz: 'Eloí, Eloí, lamá sabactâni?', 'Deus meu, Deus meu, por que me desamparaste?' Alguns pensam que chama Elias; um corre e lhe dá vinagre numa esponja. Jesus dá um grande brado e expira. O véu do templo se rasga de alto a baixo. O centurião, que estava em frente, vendo como Ele expirou, diz: 'Verdadeiramente este homem era o Filho de Deus.' De longe, mulheres observam: Maria Madalena, Maria mãe de Tiago e José, e Salomé, que o serviam desde a Galileia." },
+    { "ref": "42–47", "titulo": "O sepultamento", "texto": "Ao entardecer, véspera do sábado, José de Arimateia, membro respeitado do conselho que esperava o Reino de Deus, ousa pedir o corpo a Pilatos. Pilatos se admira de que já tenha morrido e confirma com o centurião. José compra um lençol fino, tira o corpo da cruz, envolve-o e o põe num sepulcro cavado na rocha, rolando uma pedra na entrada. Maria Madalena e Maria, mãe de José, veem onde Ele foi posto." }
+  ],
+  "palavras": [
+    { "termo": "Eloí, Eloí, lamá sabactâni", "original": "’Ĕlāhî ’Ĕlāhî lĕmâ šĕbaqtanî", "lingua": "aramaico", "significado": "Marcos registra o grito em aramaico, a língua de Jesus: o início do Salmo 22. Jesus experimenta o abandono que o pecado merece, para que nós sejamos aceitos." },
+    { "termo": "expirou", "original": "exepneusen", "lingua": "grego", "significado": "'Soltou o fôlego'. Da mesma raiz de pneuma (espírito, sopro). Jesus morre com um grande brado, não como alguém sem forças." },
+    { "termo": "rasgou-se", "original": "eschisthē", "lingua": "grego", "significado": "O mesmo verbo usado quando os céus 'se rasgam' no batismo (Mc 1.10). No começo e no fim do Evangelho, Deus rasga o que separava o céu da terra." },
+    { "termo": "centurião", "original": "kentyriōn", "lingua": "grego (do latim)", "significado": "Marcos usa a palavra latina, para seus leitores romanos. Um oficial romano, comandante da execução, faz a confissão que é o ponto alto do livro: Jesus é o Filho de Deus (Mc 1.1)." }
+  ],
+  "cristo": "Jesus é o Rei verdadeiro coroado de espinhos, o inocente trocado pelo culpado Barrabás, o justo do Salmo 22 que sofre o abandono. Ele não desce da cruz justamente para salvar os outros. Em sua morte, o véu se rasga e o acesso a Deus se abre. E, pela primeira vez em Marcos, um ser humano o confessa como Filho de Deus diante da cruz.",
+  "conexoes": [
+    { "ref": "Salmo 22.1, 7–8, 18", "texto": "O grito de abandono, o escárnio e as vestes repartidas." },
+    { "ref": "Isaías 53.9, 12", "texto": "Contado com os transgressores; sepultado com o rico." },
+    { "ref": "Amós 8.9", "texto": "Farei que o sol se ponha ao meio-dia." },
+    { "ref": "Hebreus 10.19–20", "texto": "Pelo sangue de Jesus, um novo caminho através do véu." },
+    { "ref": "Romanos 16.13", "texto": "Saudai Rufo, provável filho de Simão de Cirene." }
+  ],
+  "reflexao": [
+    "Pilatos cedeu 'querendo satisfazer a multidão'. Em que decisões você é tentado a agradar pessoas em vez de fazer o que é certo?",
+    "Simão foi obrigado a carregar a cruz de Jesus, e sua família parece ter se tornado cristã. Como Deus pode usar algo que você não escolheu?",
+    "O centurião viu como Jesus morreu e creu. O que a cruz revela a você sobre quem é Jesus?"
+  ]
+}

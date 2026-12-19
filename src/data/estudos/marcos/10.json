@@ -1,0 +1,31 @@
+{
+  "resumo": "A caminho de Jerusalém, Jesus ensina sobre o casamento, voltando ao plano da criação, e acolhe as crianças com indignação contra os discípulos que as afastavam. Um homem rico pergunta como herdar a vida eterna; Jesus, olhando para ele, o ama e o chama a vender tudo e segui-lo, mas ele vai embora triste. Jesus anuncia pela terceira vez sua morte, ensina que o maior é quem serve, pois Ele veio dar a vida em resgate de muitos, e cura o cego Bartimeu, que o segue pelo caminho.",
+  "contexto": "Na Judeia além do Jordão (Pereia), Jesus ensina enquanto caminha. O divórcio era amplamente aceito entre os judeus, mas só o homem podia pedi-lo; Marcos, escrevendo para Roma, onde mulheres também podiam se divorciar, registra a palavra de Jesus para os dois lados (vv. 11–12). Jericó era a última parada dos peregrinos antes da subida de cerca de 25 km até Jerusalém. Mendigos costumavam ficar à beira da estrada na época das festas.",
+  "cronologia": "Nas semanas que antecedem a Páscoa de 30 d.C., na viagem final para Jerusalém. No v. 32, Jesus vai 'adiante deles', subindo para Jerusalém, enquanto os discípulos o seguem com espanto e medo.",
+  "secoes": [
+    { "ref": "1–12", "titulo": "Desde o princípio", "texto": "Os fariseus perguntam se é lícito ao marido repudiar a mulher. Jesus pergunta o que Moisés mandou, e eles falam da carta de divórcio. Jesus explica que foi por causa da dureza do coração, mas 'desde o princípio da criação, Deus os fez macho e fêmea', e os dois se tornam uma só carne. 'O que Deus ajuntou não o separe o homem.' Em casa, acrescenta que quem se divorcia e casa com outro comete adultério, seja o homem ou a mulher." },
+    { "ref": "13–16", "titulo": "Deixai vir a mim os pequeninos", "texto": "Trazem crianças para Jesus tocar, e os discípulos repreendem. Jesus fica indignado: 'Deixai vir os pequeninos a mim, e não os impeçais, porque dos tais é o Reino de Deus.' Quem não receber o Reino como criança não entrará nele. E, tomando-as nos braços, as abençoa, impondo as mãos." },
+    { "ref": "17–31", "titulo": "Olhando para ele, o amou", "texto": "Um homem corre, ajoelha-se e pergunta: 'Bom Mestre, que farei para herdar a vida eterna?' Jesus lembra os mandamentos. 'Tudo isso guardei desde a minha mocidade.' Marcos registra: 'Jesus, olhando para ele, o amou' e disse: 'Falta-te uma coisa: vai, vende tudo o que tens, dá-o aos pobres, e terás um tesouro no céu; e vem, segue-me.' Ele se entristece e vai embora, porque tinha muitas propriedades. Jesus diz que é difícil os ricos entrarem no Reino, mais fácil um camelo passar pelo fundo de uma agulha. 'Para os homens é impossível, mas não para Deus.' A quem deixar tudo por Ele e pelo evangelho, promete cem vezes mais, 'com perseguições', e a vida eterna." },
+    { "ref": "32–34", "titulo": "Subindo para Jerusalém", "texto": "Jesus vai à frente, e os discípulos o seguem com espanto e medo. Ele anuncia em detalhes: o Filho do Homem será entregue, condenado, entregue aos gentios, escarnecido, cuspido, açoitado e morto; e ao terceiro dia ressuscitará." },
+    { "ref": "35–45", "titulo": "Para servir e dar a vida", "texto": "Tiago e João pedem para sentar à direita e à esquerda de Jesus na glória. 'Não sabeis o que pedis. Podeis beber o cálice que eu bebo?' 'Podemos.' Os outros dez se indignam. Jesus reúne todos: entre os gentios, os governantes dominam; entre vocês não será assim. Quem quiser ser grande seja servo; quem quiser ser o primeiro seja escravo de todos. 'Porque o Filho do Homem também não veio para ser servido, mas para servir e dar a sua vida em resgate de muitos.'" },
+    { "ref": "46–52", "titulo": "Bartimeu", "texto": "Saindo de Jericó, o cego Bartimeu, filho de Timeu, mendigo à beira do caminho, grita: 'Jesus, Filho de Davi, tem misericórdia de mim!' Muitos mandam que se cale, mas ele grita mais. Jesus para e manda chamá-lo. 'Tem bom ânimo; levanta-te, que ele te chama.' Bartimeu lança fora a capa, salta e vai até Jesus. 'Que queres que te faça?' 'Mestre, que eu tenha vista.' 'Vai, a tua fé te salvou.' Logo ele vê, e segue Jesus pelo caminho." }
+  ],
+  "palavras": [
+    { "termo": "amou", "original": "ēgapēsen", "lingua": "grego", "significado": "Só Marcos registra esse detalhe. O chamado exigente de Jesus nasce do amor, não da dureza: Ele quer libertar o homem do que o prendia." },
+    { "termo": "resgate", "original": "lytron", "lingua": "grego", "significado": "O preço pago para libertar um escravo ou prisioneiro. Jesus resume sua missão: dar a vida como pagamento pela libertação de muitos." },
+    { "termo": "Filho de Davi", "original": "huios Dauid", "lingua": "grego", "significado": "Título messiânico: o rei prometido da linhagem de Davi. Bartimeu, cego, enxerga o que muitos não viam." },
+    { "termo": "pelo caminho", "original": "en tē hodō", "lingua": "grego", "significado": "Uma expressão importante em Marcos 8–10: o 'caminho' de Jesus para Jerusalém e a cruz. Bartimeu, curado, segue Jesus nesse caminho." }
+  ],
+  "cristo": "Jesus é o Filho do Homem que veio servir e dar a vida em resgate, o Mestre que ama mesmo quem vai embora, o Senhor que acolhe crianças e o Filho de Davi que para por um mendigo cego. Ele caminha à frente rumo à cruz, sabendo exatamente o que o espera.",
+  "conexoes": [
+    { "ref": "Gênesis 1.27; 2.24", "texto": "Homem e mulher os criou; uma só carne." },
+    { "ref": "Isaías 53.10–12", "texto": "O servo dá a vida como oferta e leva o pecado de muitos." },
+    { "ref": "Filipenses 2.5–8", "texto": "Cristo tomou a forma de servo." },
+    { "ref": "Mateus 19–20", "texto": "Os mesmos episódios em Mateus." }
+  ],
+  "reflexao": [
+    "Jesus olhou para o homem rico e o amou antes de fazer o pedido difícil. Como isso muda a forma como você ouve os chamados de Deus?",
+    "Que 'capa' Bartimeu deixou para trás? O que você precisa largar para ir até Jesus?",
+    "Que mudança concreta o 'não será assim entre vós' pede da forma como você exerce influência ou liderança?"
+  ]
+}

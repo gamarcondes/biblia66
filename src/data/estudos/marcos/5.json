@@ -1,0 +1,28 @@
+{
+  "resumo": "Em território gentio, Jesus liberta um homem possuído por uma 'Legião' de demônios, que vivia nos sepulcros e se feria com pedras; os demônios entram numa manada de porcos que se precipita no mar. O homem, já em perfeito juízo, quer seguir Jesus, mas é enviado a contar em sua terra o que Deus fez por ele. Do outro lado do mar, uma mulher doente há doze anos toca o manto de Jesus e é curada, e Jesus ressuscita a filha de Jairo, dizendo: 'Talitá cumi.'",
+  "contexto": "A região dos gerasenos (ou gadarenos) ficava na Decápolis, a leste do mar da Galileia, onde vivia uma maioria não judia: por isso criavam porcos. Sepulcros eram lugares impuros. Uma legião romana tinha cerca de 6 mil soldados. A mulher com hemorragia era considerada impura (Lv 15.25–27), assim como tudo o que ela tocasse; tocar um cadáver também tornava impuro. Jesus enfrenta, neste capítulo, três situações de impureza extrema.",
+  "cronologia": "Logo após a tempestade acalmada (Mc 4.35–41), por volta de 28–29 d.C. Jesus atravessa o mar até a Decápolis e depois volta para a margem judaica, provavelmente perto de Cafarnaum, onde Jairo era chefe da sinagoga.",
+  "secoes": [
+    { "ref": "1–20", "titulo": "Legião", "texto": "Um homem com espírito imundo vive nos sepulcros; ninguém consegue prendê-lo, nem com correntes. Dia e noite grita e se fere com pedras. Ao ver Jesus de longe, corre e se prostra: 'Que tenho eu contigo, Jesus, Filho do Deus Altíssimo?' 'Qual é o teu nome?' 'Legião, porque somos muitos.' Os demônios pedem para entrar nos porcos; cerca de dois mil se lançam no mar. O povo encontra o homem sentado, vestido e em perfeito juízo, e fica com medo. Pedem que Jesus vá embora. O homem quer ir com Ele, mas Jesus diz: 'Vai para tua casa, e anuncia quão grandes coisas o Senhor te fez.' Ele prega por toda a Decápolis." },
+    { "ref": "21–34", "titulo": "Quem tocou nas minhas vestes?", "texto": "Jairo, chefe da sinagoga, cai aos pés de Jesus: sua filhinha está morrendo. Jesus vai com ele, cercado pela multidão. Uma mulher que sofria de hemorragia havia doze anos, que gastara tudo com médicos e só piorava, pensa: 'Se tão somente tocar nas suas vestes, sararei.' Ela toca e sente-se curada. Jesus percebe que saiu poder dele e pergunta quem o tocou. Tremendo, ela confessa tudo. 'Filha, a tua fé te salvou; vai em paz, e sê curada deste teu mal.'" },
+    { "ref": "35–43", "titulo": "Talitá cumi", "texto": "Chegam notícias: a menina morreu, não incomode mais o Mestre. Jesus diz a Jairo: 'Não temas, crê somente.' Leva Pedro, Tiago e João. Na casa, há choro e alvoroço. 'A menina não está morta, mas dorme.' Riem dele. Jesus entra com os pais, toma a mão da menina e diz: 'Talitá cumi', que quer dizer 'Menina, a ti te digo, levanta-te.' Ela se levanta e anda; tinha doze anos. Jesus manda que lhe deem de comer." }
+  ],
+  "palavras": [
+    { "termo": "Legião", "original": "Legiōn", "lingua": "grego (do latim)", "significado": "Uma unidade do exército romano. O nome indica uma opressão múltipla e esmagadora, e talvez lembrasse a ocupação romana sentida na região." },
+    { "termo": "salvou", "original": "sesōken", "lingua": "grego", "significado": "Do verbo sōzō, que significa curar, salvar e restaurar. A mulher recebe mais que a cura física: é chamada 'filha' e restaurada publicamente." },
+    { "termo": "Talitá cumi", "original": "Ṭalyĕtā’ qûmî", "lingua": "aramaico", "significado": "'Menina, levanta-te'. Marcos preserva as palavras exatas de Jesus na língua que Ele falava, provavelmente como Pedro as lembrava." },
+    { "termo": "dorme", "original": "katheudei", "lingua": "grego", "significado": "Jesus não nega a morte, mas mostra que, para Ele, a morte é como um sono do qual se pode acordar." }
+  ],
+  "cristo": "Jesus tem autoridade sobre uma legião de demônios, sobre a doença incurável e sobre a própria morte. Ele não se torna impuro ao tocar o impuro; ao contrário, sua pureza e vida passam para os outros. É chamado 'Filho do Deus Altíssimo' e é chamado de Senhor no testemunho do homem liberto.",
+  "conexoes": [
+    { "ref": "Isaías 65.1–4", "texto": "Um povo que habita nos sepulcros e come carne de porco." },
+    { "ref": "Levítico 15.25–27", "texto": "A impureza da mulher com fluxo de sangue." },
+    { "ref": "1 Reis 17.17–24", "texto": "Elias ressuscita o filho da viúva." },
+    { "ref": "Mateus 8.28–9.26", "texto": "Os mesmos milagres em Mateus." }
+  ],
+  "reflexao": [
+    "O povo preferiu os porcos a Jesus. O que você tem medo de perder se Jesus agir na sua vida?",
+    "O homem liberto foi enviado à própria casa. Para quem você pode contar 'quão grandes coisas o Senhor fez' por você?",
+    "'Não temas, crê somente.' Em que situação aparentemente sem saída você precisa ouvir isso hoje?"
+  ]
+}

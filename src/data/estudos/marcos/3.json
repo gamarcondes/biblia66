@@ -1,0 +1,30 @@
+{
+  "resumo": "Num sábado, Jesus cura na sinagoga um homem com a mão atrofiada, olhando com indignação para os que esperavam acusá-lo; os fariseus e herodianos começam a planejar sua morte. Multidões de muitas regiões o procuram. No monte, Ele escolhe doze 'para que estivessem com ele e os mandasse a pregar'. Sua família acha que Ele está fora de si, e os escribas dizem que expulsa demônios por Belzebu. Jesus responde e declara que sua verdadeira família é quem faz a vontade de Deus.",
+  "contexto": "Fariseus e herodianos eram adversários: os primeiros rejeitavam a influência pagã, os segundos apoiavam Herodes e Roma. Unirem-se contra Jesus mostra como Ele incomodava a todos. Na cultura da época, a honra da família era muito importante; um filho mais velho que deixava a profissão e o lar para pregar e era acusado pelos líderes trazia vergonha. Por isso a família vai 'prendê-lo'.",
+  "cronologia": "Por volta de 28 d.C., na Galileia. O v. 6 marca o primeiro plano registrado em Marcos para matar Jesus, ainda no começo do ministério. As multidões vêm da Judeia, de Jerusalém, da Idumeia, de além do Jordão e da região de Tiro e Sidom.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "Estende a tua mão", "texto": "Na sinagoga, observam Jesus para ver se Ele curará no sábado. Ele chama o homem para o meio e pergunta: 'É lícito no sábado fazer bem, ou fazer mal? Salvar a vida, ou matar?' Eles se calam. Jesus olha ao redor 'com indignação, condoendo-se da dureza do seu coração', e diz: 'Estende a tua mão.' Ela fica sã. Os fariseus saem e se reúnem com os herodianos para matá-lo." },
+    { "ref": "7–12", "titulo": "Multidões de toda parte", "texto": "Jesus se retira para o mar, seguido por uma enorme multidão de várias regiões. Pede um barquinho para não ser esmagado. Os doentes se lançam sobre Ele para tocá-lo, e os espíritos imundos caem diante dele gritando: 'Tu és o Filho de Deus.' Ele os proíbe de revelar quem Ele é." },
+    { "ref": "13–19", "titulo": "Os doze", "texto": "Jesus sobe ao monte e chama os que quer. Escolhe doze 'para que estivessem com ele, e os mandasse a pregar, e para que tivessem o poder de expulsar os demônios'. Dá a Simão o nome de Pedro, e a Tiago e João o apelido de Boanerges, 'filhos do trovão'. A lista termina com Judas Iscariotes, 'o que o entregou'." },
+    { "ref": "20–30", "titulo": "Está fora de si?", "texto": "A multidão é tanta que nem conseguem comer. A família de Jesus sai para prendê-lo, dizendo: 'Está fora de si.' Os escribas de Jerusalém dizem que Ele tem Belzebu. Jesus responde com parábolas: se Satanás se levanta contra si mesmo, seu reino acaba; ninguém saqueia a casa do valente sem antes amarrá-lo. E adverte: todos os pecados serão perdoados, mas quem blasfemar contra o Espírito Santo, atribuindo ao diabo a obra de Deus, não tem perdão." },
+    { "ref": "31–35", "titulo": "Minha mãe e meus irmãos", "texto": "A mãe e os irmãos de Jesus chegam e mandam chamá-lo. Ele olha para os que estão sentados ao seu redor e diz: 'Eis aqui minha mãe e meus irmãos. Porquanto qualquer que fizer a vontade de Deus, esse é meu irmão, e minha irmã, e minha mãe.'" }
+  ],
+  "palavras": [
+    { "termo": "indignação", "original": "orgē", "lingua": "grego", "significado": "'Ira'. Marcos é o único Evangelho que registra essa emoção de Jesus aqui, junto com tristeza. É uma ira santa contra a dureza que prefere regras a pessoas." },
+    { "termo": "dureza", "original": "pōrōsis", "lingua": "grego", "significado": "Endurecimento, como um calo ou pedra. Um coração insensível à necessidade dos outros e à ação de Deus." },
+    { "termo": "Boanerges", "original": "Boanērges", "lingua": "aramaico", "significado": "'Filhos do trovão'. Talvez pelo temperamento impulsivo de Tiago e João, que quiseram mandar fogo do céu sobre uma aldeia (Lc 9.54)." },
+    { "termo": "fora de si", "original": "exestē", "lingua": "grego", "significado": "'Saiu de si', 'perdeu o juízo'. Até a própria família não entendia Jesus naquele momento; depois, Maria e seus irmãos estariam entre os discípulos (At 1.14)." }
+  ],
+  "cristo": "Jesus é o Senhor do sábado, que restaura em vez de destruir; o 'mais forte' que amarra Satanás e liberta seus prisioneiros; e o centro de uma nova família, formada pela obediência a Deus. Ele chama os doze primeiro para estar com Ele, e só depois para fazer.",
+  "conexoes": [
+    { "ref": "Isaías 49.24–25", "texto": "A presa será tirada ao valente; Deus libertará os cativos." },
+    { "ref": "Ezequiel 36.26", "texto": "Tirarei o coração de pedra e darei um coração de carne." },
+    { "ref": "João 7.5", "texto": "Nem mesmo seus irmãos criam nele." },
+    { "ref": "Mateus 12.22–50", "texto": "Belzebu e a família de Jesus em Mateus." }
+  ],
+  "reflexao": [
+    "O que deixa Jesus indignado neste capítulo? O que isso diz sobre o que importa para Ele?",
+    "Jesus chamou os doze primeiro 'para que estivessem com ele'. Como está sua convivência com Jesus antes do seu serviço?",
+    "Já se sentiu incompreendido pela família por causa da fé? Como as palavras do v. 35 consolam você?"
+  ]
+}

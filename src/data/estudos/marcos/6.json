@@ -1,0 +1,31 @@
+{
+  "resumo": "Jesus é rejeitado em Nazaré, onde as pessoas o conhecem como 'o carpinteiro, filho de Maria'. Ele envia os doze, dois a dois, para pregar o arrependimento e curar. Marcos conta então a morte de João Batista na festa de Herodes. Na volta dos apóstolos, Jesus os convida a descansar, mas, vendo a multidão como ovelhas sem pastor, ensina e alimenta mais de cinco mil pessoas. À noite, anda sobre o mar até os discípulos aflitos e, em Genesaré, todos os que tocam em suas vestes são curados.",
+  "contexto": "Nazaré era uma aldeia pequena, de poucas centenas de habitantes, onde todos se conheciam. Chamar alguém de 'filho de Maria', e não de José, podia soar como insinuação sobre seu nascimento. 'Carpinteiro' (tektōn) era o artesão que trabalhava com madeira e pedra. Herodes Antipas governava a Galileia e era chamado de 'rei' pelo povo, embora Roma lhe desse só o título de tetrarca.",
+  "cronologia": "Por volta de 29 d.C., perto da Páscoa (Jo 6.4), cerca de um ano antes da crucificação. A missão dos doze e a morte de João acontecem ao mesmo tempo: enquanto o Reino avança, o precursor é morto.",
+  "secoes": [
+    { "ref": "1–6", "titulo": "Sem honra em sua terra", "texto": "Em Nazaré, Jesus ensina na sinagoga, e todos se admiram: de onde vem essa sabedoria? 'Não é este o carpinteiro, filho de Maria, irmão de Tiago, José, Judas e Simão?' E se escandalizam. Jesus diz que um profeta só não tem honra em sua terra e entre os seus. Ali não pôde fazer muitos milagres, e se admirou da incredulidade deles." },
+    { "ref": "7–13", "titulo": "Dois a dois", "texto": "Jesus envia os doze, dois a dois, com autoridade sobre os espíritos imundos. Não devem levar pão, alforje nem dinheiro, só um bordão e sandálias. Onde não forem recebidos, sacudam o pó dos pés. Eles saem pregando o arrependimento, expulsam demônios, ungem doentes com óleo e os curam." },
+    { "ref": "14–29", "titulo": "A morte de João Batista", "texto": "Herodes pensa que Jesus é João ressuscitado. Marcos conta: Herodes prendeu João por causa de Herodias, mulher de seu irmão Filipe, porque João dizia que esse casamento era ilícito. Herodias o odiava, mas Herodes temia João, sabendo que era justo, e gostava de ouvi-lo. No banquete de aniversário, a filha de Herodias dança, e Herodes jura dar-lhe até metade do reino. Ela pede a cabeça de João num prato. Herodes, entristecido mas preso ao juramento, manda executá-lo." },
+    { "ref": "30–44", "titulo": "Ovelhas sem pastor", "texto": "Os apóstolos voltam e contam tudo. Jesus os convida: 'Vinde vós, aqui à parte, a um lugar deserto, e repousai um pouco.' Mas a multidão chega antes. Jesus tem compaixão, porque eram como ovelhas sem pastor, e começa a ensinar. No fim do dia, com cinco pães e dois peixes, manda o povo sentar-se em grupos de cem e de cinquenta na relva verde, abençoa e reparte. Todos comem, sobram doze cestos, e eram cinco mil homens." },
+    { "ref": "45–52", "titulo": "Sou eu, não temais", "texto": "Jesus manda os discípulos atravessarem o mar e sobe ao monte para orar. De madrugada, vê que remam com dificuldade contra o vento e vai até eles andando sobre o mar, como se quisesse passar adiante. Eles gritam, pensando que é um fantasma. 'Tende bom ânimo; sou eu, não temais.' Entra no barco e o vento cessa. Marcos comenta que eles não tinham entendido o milagre dos pães, porque o coração estava endurecido." },
+    { "ref": "53–56", "titulo": "Em Genesaré", "texto": "Ao chegarem a Genesaré, as pessoas reconhecem Jesus e trazem doentes em macas de toda parte. Nas aldeias, cidades e campos, colocam os enfermos nas praças e pedem para tocar na orla de suas vestes; todos os que tocam ficam curados." }
+  ],
+  "palavras": [
+    { "termo": "escandalizavam", "original": "eskandalizonto", "lingua": "grego", "significado": "'Tropeçavam'. A familiaridade com Jesus fez com que não conseguissem ver quem Ele era." },
+    { "termo": "admirou-se", "original": "ethaumazen", "lingua": "grego", "significado": "Jesus se admira da incredulidade deles. Em outros lugares, Ele se admira da fé (Mt 8.10). A fé e a incredulidade surpreendem o próprio Jesus." },
+    { "termo": "como se quisesse passar", "original": "ēthelen parelthein", "lingua": "grego", "significado": "Lembra quando Deus 'passou' diante de Moisés e de Elias para revelar sua glória (Êx 33.19–22; 1Rs 19.11). É uma manifestação divina." },
+    { "termo": "endurecido", "original": "pepōrōmenē", "lingua": "grego", "significado": "Os discípulos também podem ter o coração endurecido, como os fariseus (Mc 3.5). Marcos mostra com honestidade a lentidão deles em entender." }
+  ],
+  "cristo": "Jesus é o profeta rejeitado pelos seus, o Pastor compassivo de Ezequiel 34 que alimenta o rebanho na 'relva verde' do Salmo 23, e o Senhor que caminha sobre o mar e diz 'Eu sou'. O destino de João antecipa o seu: o profeta fiel é morto por governantes fracos.",
+  "conexoes": [
+    { "ref": "Números 27.17; Ezequiel 34.5", "texto": "Ovelhas sem pastor." },
+    { "ref": "Salmo 23.1–2", "texto": "Em verdes pastos me faz deitar." },
+    { "ref": "Jó 9.8", "texto": "Deus anda sobre as ondas do mar." },
+    { "ref": "Mateus 13.53–14.36", "texto": "Os mesmos episódios em Mateus." }
+  ],
+  "reflexao": [
+    "Os moradores de Nazaré achavam que já conheciam Jesus. Em que você pode estar 'acostumado demais' com Ele?",
+    "Jesus convidou os discípulos para descansar. Como está o equilíbrio entre trabalho e descanso na sua vida?",
+    "Jesus viu os discípulos remando com dificuldade. O que significa saber que Ele vê suas lutas?"
+  ]
+}

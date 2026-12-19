@@ -1,0 +1,29 @@
+{
+  "resumo": "Passado o sábado, Maria Madalena, Maria mãe de Tiago e Salomé vão ao sepulcro levar aromas, preocupadas com quem removeria a pedra. Encontram-na removida e um jovem vestido de branco que anuncia: 'Buscais a Jesus Nazareno, que foi crucificado; já ressuscitou, não está aqui.' Ele manda avisar os discípulos 'e Pedro' que Jesus vai adiante deles para a Galileia. Elas fogem tremendo e assustadas. Os vv. 9–20, ausentes dos manuscritos mais antigos, resumem aparições de Jesus a Maria Madalena, a dois discípulos e aos onze, a missão a todo o mundo e a ascensão.",
+  "contexto": "Os aromas eram usados para honrar o corpo, já que o sepultamento tinha sido feito às pressas antes do sábado. A pedra que fechava os túmulos podia pesar mais de uma tonelada e rolava num sulco. O testemunho de mulheres tinha pouco valor legal, o que torna improvável que a história tenha sido inventada com elas como primeiras testemunhas.",
+  "cronologia": "Domingo, 'o primeiro dia da semana', ao nascer do sol, no terceiro dia depois da crucificação, por volta de abril de 30 d.C. Os vv. 9–20 resumem eventos dos 40 dias seguintes, até a ascensão.",
+  "secoes": [
+    { "ref": "1–8", "titulo": "Ressuscitou, não está aqui", "texto": "As mulheres compram aromas e vão ao sepulcro muito cedo, perguntando quem lhes removeria a pedra. Ao olharem, a pedra, que era muito grande, já está removida. Entram e veem um jovem vestido de branco, sentado à direita, e ficam espantadas. 'Não vos assusteis. Buscais a Jesus Nazareno, que foi crucificado; já ressuscitou, não está aqui; eis o lugar onde o puseram. Mas ide, dizei a seus discípulos, e a Pedro, que ele vai adiante de vós para a Galileia; ali o vereis, como ele vos disse.' Elas saem fugindo, tremendo e assombradas, e não dizem nada a ninguém, porque tinham medo." },
+    { "ref": "9–20", "titulo": "O final mais longo", "texto": "Estes versículos resumem as aparições: Jesus aparece primeiro a Maria Madalena, que conta aos discípulos, mas eles não creem; depois a dois que iam para o campo; por fim aos onze à mesa, repreendendo sua incredulidade. Ele os envia: 'Ide por todo o mundo, pregai o evangelho a toda criatura.' Promete sinais que acompanhariam os que cressem. Jesus é recebido no céu e se assenta à direita de Deus, e os discípulos pregam por toda parte, com o Senhor cooperando com eles." }
+  ],
+  "palavras": [
+    { "termo": "ressuscitou", "original": "ēgerthē", "lingua": "grego", "significado": "'Foi levantado'. A forma passiva aponta para Deus como quem o ressuscitou. É o centro da fé cristã (1Co 15.14)." },
+    { "termo": "e a Pedro", "original": "kai tō Petrō", "lingua": "grego", "significado": "Só Marcos registra esse detalhe. Pedro, que tinha negado Jesus três vezes, é mencionado pelo nome: um convite pessoal à restauração. Marcos, que segundo a tradição escrevia as memórias de Pedro, guardou essa frase." },
+    { "termo": "vai adiante", "original": "proagei", "lingua": "grego", "significado": "Como um pastor que vai à frente das ovelhas. Jesus tinha prometido isso em Marcos 14.28: depois de ressuscitar, iria adiante deles para a Galileia." },
+    { "termo": "assombro", "original": "ekstasis", "lingua": "grego", "significado": "Daí vem 'êxtase': ficar fora de si, atônito. O medo das mulheres é a reação humana diante de algo que só Deus poderia fazer." }
+  ],
+  "cristo": "Jesus Nazareno, o crucificado, ressuscitou. Ele cumpre o que disse três vezes no caminho e vai adiante dos discípulos que o abandonaram, chamando inclusive Pedro pelo nome. A ressurreição confirma que Ele é, como Marcos disse no primeiro versículo, o Cristo, o Filho de Deus.",
+  "conexoes": [
+    { "ref": "Marcos 8.31; 9.31; 10.34", "texto": "Os três anúncios de que ressuscitaria." },
+    { "ref": "Marcos 14.28", "texto": "Depois de ressuscitar, irei adiante de vós para a Galileia." },
+    { "ref": "1 Coríntios 15.3–8", "texto": "Cristo ressuscitou ao terceiro dia e apareceu a Pedro e aos doze." },
+    { "ref": "João 21.15–19", "texto": "A restauração de Pedro." },
+    { "ref": "Mateus 28.16–20", "texto": "A Grande Comissão em Mateus." }
+  ],
+  "debate": "Os manuscritos mais antigos e importantes de Marcos terminam no v. 8, com as mulheres em silêncio e com medo. Os vv. 9–20 (o 'final longo') aparecem na maioria dos manuscritos posteriores, mas muitos estudiosos, inclusive evangélicos, entendem que foram acrescentados depois, resumindo relatos dos outros Evangelhos e de Atos. Por isso muitas Bíblias os colocam entre colchetes. Alguns pensam que Marcos terminou de propósito no v. 8, deixando o leitor diante da pergunta: e você, vai contar? Outros pensam que o final original se perdeu. Os ensinos centrais dos vv. 9–20 aparecem em outras partes do Novo Testamento.",
+  "reflexao": [
+    "As mulheres foram ao túmulo preocupadas com a pedra, e Deus já a tinha removido. Que 'pedra' preocupa você hoje?",
+    "O anjo disse 'e a Pedro'. O que significa para você saber que Jesus chama pelo nome quem falhou?",
+    "Se o Evangelho termina com as mulheres em silêncio, como você vai continuar essa história contando a outros?"
+  ]
+}

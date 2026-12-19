@@ -1,0 +1,29 @@
+{
+  "resumo": "Fariseus e escribas de Jerusalém criticam os discípulos por comerem sem lavar as mãos segundo a tradição. Jesus denuncia que eles anulam a Palavra de Deus com suas tradições, como no caso do 'Corbã', e ensina que o que contamina vem do coração. Marcos explica que, com isso, Jesus declarou puros todos os alimentos. Depois, na região de Tiro, cura a filha de uma mulher siro-fenícia que insiste com humildade e fé, e na Decápolis cura um surdo-gago com a palavra 'Efatá'.",
+  "contexto": "Marcos explica costumes judaicos para seus leitores romanos: lavar as mãos até o cotovelo, os copos e utensílios. A tradição oral dos anciãos tinha centenas de regras. 'Corbã' significava 'oferta a Deus': alguém declarava seus bens como Corbã para não precisar sustentar os pais, embora continuasse usando-os. A mulher era grega de religião e siro-fenícia de origem, uma pagã completa.",
+  "cronologia": "Por volta de 29 d.C., depois da multiplicação dos pães. Jesus sai da Galileia para a região pagã de Tiro e Sidom, ao norte, e volta pela Decápolis, a leste do mar. É um período em que Jesus ministra entre não judeus.",
+  "secoes": [
+    { "ref": "1–13", "titulo": "A tradição dos homens", "texto": "Os fariseus perguntam por que os discípulos comem com mãos 'impuras'. Jesus cita Isaías: 'Este povo honra-me com os lábios, mas o seu coração está longe de mim.' Eles deixam o mandamento de Deus para seguir tradições humanas. Exemplo: Moisés mandou honrar pai e mãe, mas eles permitem dizer 'é Corbã' e deixar os pais desamparados. 'Invalidando assim a palavra de Deus pela vossa tradição.'" },
+    { "ref": "14–23", "titulo": "Do coração", "texto": "Jesus chama a multidão: nada que entra no homem pode contaminá-lo; o que sai dele é que contamina. Em casa, explica aos discípulos: a comida vai ao estômago e sai, e Marcos comenta: assim Jesus declarava puros todos os alimentos. 'Do interior do coração dos homens saem os maus pensamentos, os adultérios, as prostituições, os homicídios, os furtos, a avareza, as maldades, o engano, a dissolução, a inveja, a blasfêmia, a soberba, a loucura.'" },
+    { "ref": "24–30", "titulo": "As migalhas dos filhos", "texto": "Na região de Tiro, uma mulher grega, siro-fenícia, se lança aos pés de Jesus pedindo que liberte sua filha. Jesus diz: deixa primeiro saciar os filhos; não é bom tirar o pão dos filhos e lançá-lo aos cachorrinhos. Ela responde: 'Sim, Senhor; mas também os cachorrinhos comem, debaixo da mesa, as migalhas dos filhos.' 'Por essa palavra, vai; o demônio já saiu de tua filha.' Em casa, ela encontra a menina deitada e livre." },
+    { "ref": "31–37", "titulo": "Efatá", "texto": "Na Decápolis, trazem um surdo que falava com dificuldade. Jesus o leva à parte, longe da multidão, coloca os dedos nos seus ouvidos, toca sua língua com saliva, olha para o céu, suspira e diz: 'Efatá', isto é, 'abre-te'. Os ouvidos se abrem e a língua se solta. Jesus pede silêncio, mas quanto mais pede, mais divulgam: 'Tudo faz bem; faz ouvir os surdos e falar os mudos.'" }
+  ],
+  "palavras": [
+    { "termo": "Corbã", "original": "qorbān", "lingua": "hebraico", "significado": "'Oferta', algo consagrado a Deus. A religião era usada como desculpa para fugir do dever de amar a família." },
+    { "termo": "declarando puros", "original": "katharizōn", "lingua": "grego", "significado": "Marcos tira a conclusão: as leis alimentares do Antigo Testamento, que separavam Israel dos povos, cumpriram sua função. A igreja só entenderia isso plenamente depois (At 10)." },
+    { "termo": "Efatá", "original": "’eppattaḥ", "lingua": "aramaico", "significado": "'Abre-te!'. Mais uma palavra aramaica de Jesus preservada por Marcos." },
+    { "termo": "suspirou", "original": "estenaxen", "lingua": "grego", "significado": "Um gemido profundo, talvez de compaixão pelo sofrimento humano ou de oração. Paulo usa a mesma ideia para a criação e o Espírito que gemem (Rm 8.22–26)." }
+  ],
+  "cristo": "Jesus é o Senhor que interpreta a Lei com autoridade e vê o coração. Sua bondade alcança os gentios: a mulher pagã e os moradores da Decápolis. Ao abrir ouvidos surdos e soltar línguas presas, Ele cumpre Isaías 35: Deus veio para salvar. A multidão resume: 'Tudo faz bem', ecoando Gênesis 1, quando Deus viu que tudo era bom.",
+  "conexoes": [
+    { "ref": "Isaías 29.13", "texto": "Este povo me honra com os lábios." },
+    { "ref": "Isaías 35.4–6", "texto": "Deus virá e vos salvará; os ouvidos dos surdos se abrirão." },
+    { "ref": "Atos 10.9–16", "texto": "A visão de Pedro: não chames impuro o que Deus purificou." },
+    { "ref": "Mateus 15.1–31", "texto": "Os mesmos ensinos e a mulher cananeia em Mateus." }
+  ],
+  "reflexao": [
+    "Que tradição, costume ou regra pode estar sendo usado na sua vida como desculpa para não amar alguém?",
+    "Leia a lista dos vv. 21–22 devagar. Qual dessas coisas você reconhece no seu coração?",
+    "Jesus tratou o surdo com cuidado individual, longe da multidão. Como você tem experimentado o cuidado pessoal de Deus?"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "resumo": "Marcos começa sem genealogia nem infância: 'Princípio do evangelho de Jesus Cristo, Filho de Deus.' João Batista prepara o caminho, Jesus é batizado e tentado no deserto e começa a pregar: 'O tempo está cumprido, e o Reino de Deus está próximo.' Em ritmo acelerado, Ele chama pescadores, expulsa um espírito imundo na sinagoga de Cafarnaum, cura a sogra de Pedro e muitos doentes, ora de madrugada e purifica um leproso, cuja divulgação faz Jesus não poder mais entrar abertamente nas cidades.",
+  "contexto": "O Evangelho de Marcos é o mais curto e, para muitos estudiosos, o primeiro a ser escrito. A tradição antiga diz que João Marcos, companheiro de Paulo e Barnabé e depois de Pedro, escreveu em Roma, por volta de 60–70 d.C., registrando a pregação de Pedro. Ele escreve para cristãos não judeus, por isso explica costumes judaicos e traduz palavras aramaicas. Seu estilo é rápido: usa a palavra 'logo' (euthys) mais de 40 vezes.",
+  "cronologia": "Do início da pregação de João Batista (por volta de 27–28 d.C.) aos primeiros dias do ministério de Jesus na Galileia. Os vv. 21–34 descrevem um único sábado em Cafarnaum, do culto na sinagoga até a noite, um 'dia típico' de Jesus.",
+  "secoes": [
+    { "ref": "1–8", "titulo": "O princípio do evangelho", "texto": "Marcos cita Malaquias e Isaías: Deus envia seu mensageiro para preparar o caminho do Senhor. João aparece no deserto pregando o batismo de arrependimento. Toda a Judeia vai até ele. Ele anuncia alguém mais poderoso, de quem não é digno de desatar as sandálias, que batizará com o Espírito Santo." },
+    { "ref": "9–13", "titulo": "Batismo e deserto", "texto": "Jesus vem de Nazaré e é batizado. Ao sair da água, vê os céus se 'rasgando', e o Espírito desce como pomba; a voz diz: 'Tu és o meu Filho amado, em quem me comprazo.' Logo o Espírito o 'impele' ao deserto, onde é tentado por Satanás por 40 dias, entre as feras, e os anjos o servem." },
+    { "ref": "14–20", "titulo": "Arrependei-vos e crede", "texto": "Depois da prisão de João, Jesus prega na Galileia: 'O tempo está cumprido, e o Reino de Deus está próximo. Arrependei-vos, e crede no evangelho.' Chama Simão e André: 'Vinde após mim, e eu farei que sejais pescadores de homens.' Logo deixam as redes. Tiago e João deixam o pai Zebedeu no barco com os empregados." },
+    { "ref": "21–28", "titulo": "Autoridade na sinagoga", "texto": "No sábado, em Cafarnaum, Jesus ensina na sinagoga, e todos se maravilham, porque ensina com autoridade, não como os escribas. Um homem com espírito imundo grita: 'Sei quem és: o Santo de Deus.' Jesus o repreende: 'Cala-te, e sai dele.' O espírito sai, e a fama de Jesus se espalha por toda a Galileia." },
+    { "ref": "29–34", "titulo": "A cidade à porta", "texto": "Na casa de Simão e André, a sogra de Simão está com febre. Jesus a toma pela mão e a levanta; a febre a deixa, e ela os serve. Ao pôr do sol, quando o sábado acabava, trazem todos os doentes e endemoninhados, e 'toda a cidade se ajuntou à porta'. Jesus cura muitos e não deixa os demônios falarem, porque o conheciam." },
+    { "ref": "35–39", "titulo": "Oração de madrugada", "texto": "Muito cedo, ainda escuro, Jesus sai a um lugar deserto para orar. Simão e os outros o encontram: 'Todos te buscam.' Mas Jesus responde: 'Vamos às aldeias vizinhas, para que eu ali também pregue; porque para isso vim.' A popularidade não o desvia da missão." },
+    { "ref": "40–45", "titulo": "O leproso", "texto": "Um leproso se ajoelha: 'Se queres, bem podes tornar-me limpo.' Jesus, movido de compaixão, estende a mão, toca nele e diz: 'Quero, sê limpo.' Manda que vá ao sacerdote e não conte a ninguém. Mas o homem espalha a notícia, e Jesus já não pode entrar abertamente nas cidades: fica em lugares desertos, e as pessoas vão até Ele. O leproso, que vivia fora, agora está dentro; Jesus, que estava dentro, fica fora." }
+  ],
+  "palavras": [
+    { "termo": "evangelho", "original": "euangelion", "lingua": "grego", "significado": "'Boa notícia'. No Império Romano, era usada para anunciar vitórias e o nascimento do imperador. Marcos anuncia a verdadeira boa notícia: Jesus Cristo, Filho de Deus." },
+    { "termo": "logo", "original": "euthys", "lingua": "grego", "significado": "'Imediatamente', 'em seguida'. É a marca do estilo de Marcos, que conta a história em ritmo acelerado, como quem não pode esperar para chegar à cruz e à ressurreição." },
+    { "termo": "rasgando", "original": "schizomenous", "lingua": "grego", "significado": "Os céus se 'rasgam' no batismo; no fim, o véu do templo se 'rasga' (Mc 15.38), com o mesmo verbo. A obra de Jesus abre o acesso a Deus." },
+    { "termo": "compaixão", "original": "splanchnistheis", "lingua": "grego", "significado": "Uma compaixão profunda, 'das entranhas'. Alguns manuscritos trazem 'indignado' no v. 41, como se Jesus se indignasse com a doença e a exclusão." }
+  ],
+  "cristo": "Desde a primeira linha, Marcos diz quem é Jesus: o Cristo, o Filho de Deus. O Pai o confirma no batismo, e até os demônios o reconhecem. Ele é o Senhor anunciado por Isaías, que traz o Reino com autoridade sobre doenças, impureza e espíritos, e que toca os intocáveis.",
+  "conexoes": [
+    { "ref": "Isaías 40.3; Malaquias 3.1", "texto": "O mensageiro que prepara o caminho do Senhor." },
+    { "ref": "Isaías 64.1", "texto": "'Oh! se fendesses os céus, e descesses!'" },
+    { "ref": "Mateus 4.1–22", "texto": "A tentação e o chamado dos pescadores em Mateus." },
+    { "ref": "Atos 12.12, 25; 1 Pedro 5.13", "texto": "João Marcos e sua ligação com Pedro." }
+  ],
+  "reflexao": [
+    "Jesus orava de madrugada, mesmo com toda a cidade à sua procura. Onde está seu 'lugar deserto' com Deus?",
+    "Os discípulos deixaram tudo 'logo'. Há algo que você está adiando em sua resposta a Jesus?",
+    "Quem são os 'leprosos' de hoje, as pessoas que a sociedade deixa de fora? Como tocá-los como Jesus?"
+  ]
+}

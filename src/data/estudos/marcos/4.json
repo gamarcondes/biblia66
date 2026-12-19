@@ -1,0 +1,30 @@
+{
+  "resumo": "Jesus ensina à beira do mar, de dentro de um barco, por parábolas: o semeador e os solos, a candeia que não se esconde, a medida com que medimos, a semente que cresce sozinha enquanto o lavrador dorme e o grão de mostarda. À tarde, atravessa o mar com os discípulos e dorme num travesseiro na popa durante uma grande tempestade. Acordado pelos discípulos apavorados, repreende o vento e diz ao mar: 'Cala-te, aquieta-te.' Eles perguntam: 'Quem é este, que até o vento e o mar lhe obedecem?'",
+  "contexto": "O mar da Galileia é um lago de água doce, cercado de montes, a cerca de 200 metros abaixo do nível do mar. Ventos frios descem pelos vales e encontram o ar quente do lago, criando tempestades repentinas e violentas, perigosas até para pescadores experientes como os discípulos. Os barcos de pesca da época tinham cerca de 8 metros; um deles foi encontrado em 1986 e é chamado de 'barco de Jesus'.",
+  "cronologia": "Por volta de 28–29 d.C., na Galileia, no mesmo dia (v. 35, 'naquele dia, sendo já tarde'). Marcos reúne várias parábolas, entre elas uma que só ele registra: a semente que cresce sozinha (vv. 26–29).",
+  "secoes": [
+    { "ref": "1–20", "titulo": "O semeador e os solos", "texto": "Jesus conta de um semeador cuja semente cai no caminho, em pedregais, entre espinhos e em boa terra. Em particular, explica aos doze que a eles foi dado o mistério do Reino. A semente é a palavra: Satanás a arranca de alguns; outros a recebem com alegria, mas desistem na perseguição; em outros, os cuidados do mundo, a sedução das riquezas e outras ambições a sufocam; os de boa terra ouvem, recebem e dão fruto, trinta, sessenta e cem por um." },
+    { "ref": "21–25", "titulo": "A candeia e a medida", "texto": "Uma candeia não é posta debaixo de um alqueire ou de uma cama, mas no velador. O que está escondido será revelado. 'Atendei ao que ides ouvir': com a medida com que medirem, serão medidos; a quem tem, mais será dado. Quem ouve com atenção recebe mais entendimento." },
+    { "ref": "26–29", "titulo": "A semente que cresce sozinha", "texto": "O Reino é como um homem que lança semente na terra. Ele dorme e acorda, noite e dia, e a semente brota e cresce sem que ele saiba como. A terra produz por si mesma: primeiro a erva, depois a espiga, depois o grão cheio. Quando o fruto está maduro, vem a colheita. O crescimento do Reino é obra de Deus, não da ansiedade humana." },
+    { "ref": "30–34", "titulo": "O grão de mostarda", "texto": "O Reino é como um grão de mostarda, a menor semente que se plantava, que cresce e se torna maior que todas as hortaliças, com ramos onde as aves fazem ninho. Jesus ensinava com muitas parábolas, segundo o que podiam ouvir, e explicava tudo aos discípulos em particular." },
+    { "ref": "35–41", "titulo": "Cala-te, aquieta-te", "texto": "À tarde, atravessam o mar. Uma grande tempestade levanta ondas que enchem o barco. Jesus dorme na popa sobre uma almofada. Os discípulos o acordam: 'Mestre, não se te dá que pereçamos?' Ele se levanta, repreende o vento e diz ao mar: 'Cala-te, aquieta-te.' Vem grande bonança. 'Por que sois tão tímidos? Ainda não tendes fé?' Cheios de temor, perguntam: 'Quem é este?'" }
+  ],
+  "palavras": [
+    { "termo": "mistério", "original": "mystērion", "lingua": "grego", "significado": "Um segredo que Deus revela. O mistério é que o Reino chegou em Jesus de modo humilde e escondido, como semente." },
+    { "termo": "por si mesma", "original": "automatē", "lingua": "grego", "significado": "Daí vem 'automático'. A terra produz sem que o lavrador entenda ou controle. O Reino cresce pelo poder de Deus." },
+    { "termo": "Cala-te, aquieta-te", "original": "Siōpa, pephimōso", "lingua": "grego", "significado": "Literalmente 'Silêncio! Fica amordaçado!'. É a mesma linguagem que Jesus usa para calar um demônio (Mc 1.25). Ele fala com o mar como seu Senhor." },
+    { "termo": "temor", "original": "phobos megas", "lingua": "grego", "significado": "'Grande temor'. Os discípulos tinham medo da tempestade; depois da calmaria, sentem um medo maior: o temor reverente diante de alguém com poder divino." }
+  ],
+  "cristo": "Jesus é o semeador da palavra, aquele que traz o Reino em forma de semente pequena, mas destinada a crescer. No barco, Ele dorme como homem cansado e acalma o mar como Deus, que no Antigo Testamento domina as águas. A pergunta 'Quem é este?' atravessa todo o Evangelho de Marcos.",
+  "conexoes": [
+    { "ref": "Salmo 89.9", "texto": "Tu dominas o ímpeto do mar; quando as suas ondas se levantam, tu as fazes aquietar." },
+    { "ref": "Salmo 107.28–29", "texto": "Clamaram ao Senhor, e Ele fez cessar a tormenta." },
+    { "ref": "1 Coríntios 3.6–7", "texto": "Eu plantei, Apolo regou, mas Deus deu o crescimento." },
+    { "ref": "Mateus 13.1–35", "texto": "As parábolas do Reino em Mateus." }
+  ],
+  "reflexao": [
+    "Que tipo de solo está seu coração esta semana? O que sufoca a palavra em você?",
+    "A parábola da semente que cresce sozinha alivia sua ansiedade sobre resultados? Em que área você precisa confiar no crescimento que vem de Deus?",
+    "Os discípulos perguntaram 'não te importas?'. Você já sentiu que Deus dormia na sua tempestade? O que este texto diz a você?"
+  ]
+}
