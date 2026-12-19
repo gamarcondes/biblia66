@@ -1,0 +1,32 @@
+{
+  "resumo": "Nicodemos, um líder religioso, procura Jesus à noite e ouve que é preciso nascer de novo, pelo Espírito, para ver o Reino de Deus. Jesus explica que Deus amou o mundo e deu seu Filho para que quem crê tenha vida eterna. No fim, João Batista testemunha com alegria que Jesus deve crescer e ele diminuir.",
+  "contexto": "O Evangelho de João foi escrito pelo apóstolo João, provavelmente em Éfeso, por volta de 85–95 d.C., 'para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome' (Jo 20.31). Nicodemos era fariseu (grupo que estudava e guardava a Lei com rigor) e membro do Sinédrio, o conselho que governava a vida religiosa judaica. Ir 'de noite' pode indicar cautela ou simplesmente um momento tranquilo de conversa; João também usa noite e luz como símbolos.",
+  "cronologia": "A cena acontece no início do ministério público de Jesus, por volta de 27–28 d.C., em Jerusalém, durante a Páscoa, logo depois de Ele purificar o templo (Jo 2.13–25). É antes da prisão de João Batista (v. 24), ou seja, antes do grande ministério na Galileia narrado em Mateus, Marcos e Lucas.",
+  "secoes": [
+    { "ref": "1–8", "titulo": "É preciso nascer de novo", "texto": "Nicodemos começa elogiando Jesus como mestre. Jesus vai direto ao ponto: ninguém vê o Reino de Deus sem nascer de novo. Nicodemos entende literalmente ('voltar ao ventre da mãe?'), e Jesus explica: é um nascimento 'de água e do Espírito', uma obra de Deus que, como o vento, não se controla, mas cujos efeitos se veem." },
+    { "ref": "9–15", "titulo": "O Filho do Homem levantado", "texto": "Jesus se espanta: um mestre de Israel deveria conhecer as promessas de um coração novo e do Espírito (Ez 36.25–27). Ele então aponta para Números 21: quando o povo morria picado por serpentes, Moisés levantou uma serpente de bronze, e quem olhava vivia. Assim o Filho do Homem seria 'levantado' — na cruz — para que quem crê tenha vida." },
+    { "ref": "16–21", "titulo": "Deus amou o mundo", "texto": "O versículo mais conhecido da Bíblia resume o evangelho: a origem é o amor de Deus, o presente é o Filho, o meio é crer, e o resultado é vida eterna em vez de perdição. Jesus não veio para condenar, mas para salvar; a condenação acontece quando as pessoas preferem as trevas à luz." },
+    { "ref": "22–36", "titulo": "Ele deve crescer", "texto": "Os discípulos de João Batista ficam incomodados porque todos estão indo a Jesus. João responde com humildade e alegria: ele é apenas o 'amigo do noivo'; o noivo é Jesus. 'Convém que ele cresça e que eu diminua.' O capítulo fecha com o mesmo tema: quem crê no Filho tem vida eterna." }
+  ],
+  "palavras": [
+    { "termo": "nascer de novo", "original": "gennēthē anōthen", "lingua": "grego", "significado": "A palavra 'anōthen' significa tanto 'de novo' quanto 'do alto'. Jesus provavelmente usa os dois sentidos: é um novo começo que vem de Deus. Nicodemos só entendeu o primeiro." },
+    { "termo": "Espírito / vento", "original": "pneuma", "lingua": "grego", "significado": "Assim como 'ruach' em hebraico, 'pneuma' significa espírito, vento e sopro. Por isso a comparação do v. 8 funciona tão bem no original." },
+    { "termo": "unigênito", "original": "monogenēs", "lingua": "grego", "significado": "'Único', 'único em sua espécie'. Destaca que Jesus é o Filho de Deus de modo único e incomparável." },
+    { "termo": "mundo", "original": "kosmos", "lingua": "grego", "significado": "Em João, muitas vezes indica a humanidade afastada de Deus. O espantoso do v. 16 é que Deus ama justamente esse mundo rebelde." },
+    { "termo": "levantado", "original": "hypsoō", "lingua": "grego", "significado": "Significa 'erguer' e também 'exaltar'. João usa a palavra para a cruz (Jo 8.28; 12.32–33): o momento da maior humilhação é também a exaltação de Jesus." }
+  ],
+  "cristo": "Todo o capítulo é sobre Cristo: Ele é quem desceu do céu (v. 13), o Filho do Homem levantado na cruz como a serpente no deserto (v. 14), o presente do amor do Pai (v. 16), a luz que veio ao mundo (v. 19) e o noivo anunciado por João Batista (v. 29). O novo nascimento acontece pela fé nele.",
+  "conexoes": [
+    { "ref": "Números 21.4–9", "texto": "A serpente de bronze: olhar e viver." },
+    { "ref": "Ezequiel 36.25–27", "texto": "A promessa de água purificadora, coração novo e Espírito dentro de nós." },
+    { "ref": "Tito 3.5", "texto": "Salvos 'pelo lavar da regeneração e renovação do Espírito Santo'." },
+    { "ref": "1 Pedro 1.3, 23", "texto": "Regenerados para uma viva esperança, pela Palavra de Deus." },
+    { "ref": "João 19.39", "texto": "Nicodemos reaparece no sepultamento de Jesus, levando mirra e aloés." }
+  ],
+  "debate": "Sobre 'nascer da água e do Espírito' (v. 5), há interpretações diferentes entre cristãos: alguns entendem a água como o batismo; outros como a purificação prometida em Ezequiel 36, que o Espírito realiza; outros ainda como o nascimento natural. Em todas, o ponto central é o mesmo: a vida nova é obra de Deus.",
+  "reflexao": [
+    "Nicodemos era religioso e estudioso, e mesmo assim precisava nascer de novo. O que isso ensina sobre religião e fé?",
+    "Leia João 3.16 colocando seu nome no lugar de 'o mundo'. O que isso desperta em você?",
+    "Em que áreas da sua vida Cristo precisa 'crescer' e você 'diminuir'?"
+  ]
+}

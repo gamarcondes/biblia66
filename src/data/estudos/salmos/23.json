@@ -1,0 +1,29 @@
+{
+  "resumo": "Davi descreve o Senhor como seu pastor, que cuida, guia, protege e acompanha até nos momentos mais escuros. O salmo começa no campo, com ovelhas, e termina numa festa na casa de Deus.",
+  "contexto": "Davi foi pastor de ovelhas antes de ser rei (1Sm 16.11; 17.34–35). Ele sabia na prática o que é conduzir um rebanho por regiões secas, procurar água e pasto, e defendê-lo de leões e ursos. No antigo Oriente Próximo, 'pastor' também era um título de reis: chamar o Senhor de 'meu pastor' é dizer que Ele é o verdadeiro Rei, que cuida pessoalmente de cada um.",
+  "cronologia": "Escrito por Davi, por volta de 1000 a.C., no período do reino unido de Israel (1–2 Samuel). Não sabemos em que fase da vida de Davi ele foi composto; muitos imaginam os anos de perseguição por Saul ou a fuga de Absalão, quando ele conheceu 'vales escuros' e 'inimigos'.",
+  "secoes": [
+    { "ref": "1–3", "titulo": "O Pastor que provê e guia", "texto": "'Nada me faltará' resume tudo: com esse pastor, o necessário não falta. Ele leva a pastos verdes e águas tranquilas (descanso e sustento), restaura a alma (renova as forças) e guia pelos 'caminhos da justiça', os caminhos certos — 'por amor do seu nome', isto é, porque a reputação do pastor está em jogo." },
+    { "ref": "4", "titulo": "Presença no vale escuro", "texto": "O tom muda: Davi deixa de falar 'sobre' Deus ('Ele') e passa a falar 'com' Deus ('tu estás comigo'). O vale não desaparece, mas o medo sim, por causa da presença do Pastor. A vara servia para defender o rebanho; o cajado, curvo, para conduzir e resgatar ovelhas." },
+    { "ref": "5–6", "titulo": "O Anfitrião que recebe", "texto": "A imagem passa do campo para a casa: Deus é o anfitrião generoso que prepara um banquete, mesmo com inimigos olhando. Ungir a cabeça com óleo era honra dada a um convidado especial; o cálice transbordando fala de abundância. A bondade e o amor fiel de Deus 'perseguem' o salmista a vida toda, e o fim é morar na casa do Senhor." }
+  ],
+  "palavras": [
+    { "termo": "SENHOR", "original": "YHWH", "lingua": "hebraico", "significado": "O nome pessoal de Deus revelado a Moisés (Êx 3.14–15), ligado a 'Eu Sou'. Muitas Bíblias o escrevem em maiúsculas (SENHOR). Davi não diz apenas 'um deus é pastor', mas 'o Deus da aliança é o meu pastor'." },
+    { "termo": "alma", "original": "nephesh", "lingua": "hebraico", "significado": "Não é só a parte 'espiritual', mas a pessoa inteira, a vida, o fôlego. 'Restaura a minha alma' é 'me faz reviver, me devolve as forças'." },
+    { "termo": "sombra da morte", "original": "tsalmawet", "lingua": "hebraico", "significado": "Pode ser traduzido como 'trevas profundas'. Inclui a morte, mas também qualquer situação de escuridão e perigo extremo." },
+    { "termo": "bondade", "original": "hesed", "lingua": "hebraico", "significado": "Uma das palavras mais ricas do Antigo Testamento: amor leal, fiel à aliança, que não desiste. Traduzida também por 'misericórdia' ou 'amor fiel'." },
+    { "termo": "me seguirão", "original": "radaf", "lingua": "hebraico", "significado": "Verbo forte, usado para perseguir inimigos. Aqui, quem 'persegue' Davi não são adversários, mas a bondade e o amor de Deus." }
+  ],
+  "cristo": "Jesus disse: 'Eu sou o bom pastor; o bom pastor dá a sua vida pelas ovelhas' (Jo 10.11). Ele é chamado de 'grande Pastor das ovelhas' (Hb 13.20) e 'Supremo Pastor' (1Pe 5.4). O Pastor do Salmo 23 se revela em Cristo, que não apenas acompanha no vale da morte, mas passou por ela e ressuscitou. A mesa preparada lembra a ceia que Ele deixou e o banquete final no reino (Ap 19.9).",
+  "conexoes": [
+    { "ref": "João 10.11–15", "texto": "Jesus, o bom pastor que conhece suas ovelhas e dá a vida por elas." },
+    { "ref": "Ezequiel 34.11–16", "texto": "Deus promete ele mesmo pastorear o seu povo e buscar a ovelha perdida." },
+    { "ref": "Isaías 40.11", "texto": "'Como pastor ele apascentará o seu rebanho' e levará os cordeirinhos no colo." },
+    { "ref": "Apocalipse 7.17", "texto": "O Cordeiro será o pastor e guiará às fontes da água da vida." }
+  ],
+  "reflexao": [
+    "Em que área da sua vida você tem sentido que 'algo falta'? Como este salmo fala a isso?",
+    "Qual 'vale escuro' você enfrenta hoje? O que muda ao lembrar 'tu estás comigo'?",
+    "Você costuma falar 'sobre' Deus ou 'com' Deus? Como fazer do verso 4 uma oração?"
+  ]
+}

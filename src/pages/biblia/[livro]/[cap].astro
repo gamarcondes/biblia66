@@ -2,6 +2,8 @@
 import Base from "../../../layouts/Base.astro";
 import Icon from "../../../components/Icon.astro";
 import { BOOKS, chapterText, type Book } from "../../../data/books";
+import { getEstudo } from "../../../data/estudos";
+import Study from "../../../components/Study.astro";
 
 export function getStaticPaths() {
   return BOOKS.flatMap((b) =>
@@ -18,7 +20,11 @@ const next = ch < book.chapters ? { href: `/biblia/${book.slug}/${ch + 1}`, labe
   : nextBook ? { href: `/biblia/${nextBook.slug}/1`, label: `${nextBook.name} 1` } : null;
 const title = book.chapters === 1 ? book.name : `${book.name} ${ch}`;
 const first = verses[0];
-const description = `Leia ${title} na Bíblia Livre: ${first.length > 120 ? first.slice(0, 117).trimEnd() + "…" : first}`;
+const estudo = getEstudo(book.slug, ch);
+const clip = (t: string, n: number) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t);
+const description = estudo
+  ? clip(`${title}: ${estudo.resumo} Leia o texto e o estudo com contexto, palavras no original e reflexão.`, 158)
+  : `Leia ${title} na Bíblia Livre: ${clip(first, 120)}`;
 const jsonLd = {
   "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "Bíblia", item: "https://compreendabiblia.com/biblia" },
@@ -28,7 +34,7 @@ const jsonLd = {
 };
 const key = `${book.slug}/${ch}`;
 ---
-<Base title={`Ler ${title} online`} description={description} ogType="article" jsonLd={jsonLd}>
+<Base title={estudo ? `${title}: texto, explicação e estudo` : `Ler ${title} online`} description={description} ogType="article" jsonLd={jsonLd}>
   <div class="reader-bar">
     <div class="container narrow bar-inner">
       <label class="sr-only" for="ch-select">Ir para capítulo</label>
@@ -47,12 +53,15 @@ const key = `${book.slug}/${ch}`;
     <header>
       <h1>{book.name} <span>{ch}</span></h1>
       <p class="muted sub">{book.theme} · <a href={`/livro/${book.slug}`}>Sobre o livro</a></p>
+      {estudo && <a class="btn btn-sm study-jump" href="#estudo"><Icon name="sparkles" size={16} /> Ver estudo do capítulo</a>}
     </header>
     <div class="text" id="text">
       {verses.map((v, i) => (
         <p class="v" id={`v${i + 1}`} data-v={i + 1} tabindex="0"><sup>{i + 1}</sup>{v}</p>
       ))}
     </div>
+
+    {estudo && <Study estudo={estudo} title={title} />}
 
     <div class="done">
       <button class="btn btn-lg" id="mark-read" type="button" aria-pressed="false"><Icon name="check" /> <span>Marcar como lido</span></button>
@@ -84,6 +93,7 @@ const key = `${book.slug}/${ch}`;
   h1 { font-size: clamp(2.6rem, 8vw, 4rem); }
   h1 span { color: var(--accent); }
   .sub { margin-top: 6px; }
+  .study-jump { margin-top: 14px; background: var(--accent-soft); border-color: var(--accent); color: var(--primary); }
   .sub a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
   .text { margin-top: 32px; font-family: var(--serif); font-size: calc(var(--reader-size) * 1.12); line-height: 1.75; }
   .v { margin: 0 0 .5em; padding: 2px 6px; margin-inline: -6px; border-radius: 6px; cursor: pointer; transition: background .15s; scroll-margin-top: 140px; }

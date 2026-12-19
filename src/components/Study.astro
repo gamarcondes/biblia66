@@ -1,0 +1,75 @@
+---
+import type { Estudo } from "../data/estudos";
+import Icon from "./Icon.astro";
+interface Props { estudo: Estudo; title: string }
+const { estudo: e, title } = Astro.props;
+const firstVerse = (ref: string) => ref.match(/\d+/)?.[0];
+---
+<section class="study" id="estudo" aria-labelledby="estudo-h">
+  <p class="eyebrow">Estudo do capítulo</p>
+  <h2 id="estudo-h">Entendendo {title}</h2>
+  <p class="lead">{e.resumo}</p>
+
+  <div class="grid2">
+    <div class="box"><h3><Icon name="book" size={16} /> Contexto</h3><p>{e.contexto}</p></div>
+    <div class="box"><h3><Icon name="clock" size={16} /> Na linha do tempo</h3><p>{e.cronologia}</p></div>
+  </div>
+
+  <h3 class="h3">Passo a passo</h3>
+  <ol class="secs">
+    {e.secoes.map((s) => (
+      <li>
+        <a class="vref" href={`#v${firstVerse(s.ref)}`}>v. {s.ref}</a>
+        <h4>{s.titulo}</h4>
+        <p>{s.texto}</p>
+      </li>
+    ))}
+  </ol>
+
+  <h3 class="h3">Palavras no original</h3>
+  <dl class="words">
+    {e.palavras.map((w) => (
+      <div>
+        <dt><span class="pt">“{w.termo}”</span> <span class="orig">{w.original}</span> <span class="lang">{w.lingua}</span></dt>
+        <dd>{w.significado}</dd>
+      </div>
+    ))}
+  </dl>
+
+  <div class="box christ"><h3><Icon name="cross" size={16} /> Cristo neste capítulo</h3><p>{e.cristo}</p></div>
+
+  {e.debate && <div class="box debate"><h3>Interpretações diferentes</h3><p>{e.debate}</p></div>}
+
+  <h3 class="h3">Ligações com outras passagens</h3>
+  <ul class="links">{e.conexoes.map((c) => <li><strong>{c.ref}</strong> — {c.texto}</li>)}</ul>
+
+  <h3 class="h3">Para refletir</h3>
+  <ol class="refl">{e.reflexao.map((r) => <li>{r}</li>)}</ol>
+
+  <p class="ai-note"><Icon name="sparkles" size={14} /> Estudo escrito com auxílio de inteligência artificial. Confira sempre com a sua Bíblia.</p>
+</section>
+<style>
+  .study { scroll-margin-top: 140px; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+  h2 { font-size: clamp(2rem, 5vw, 2.6rem); }
+  .lead { font-size: 1.12rem; margin: 14px 0 24px; }
+  .grid2 { display: grid; gap: 12px; }
+  @media (min-width: 720px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+  .box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+  .box h3 { font-family: var(--sans); font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; color: var(--accent-ink); display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .box p { font-size: .98rem; }
+  .h3 { font-size: 1.7rem; margin: 36px 0 14px; }
+  .secs { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .secs li { padding: 16px 18px; border-left: 3px solid var(--accent); background: var(--bg-soft); border-radius: 0 12px 12px 0; }
+  .vref { font-size: .78rem; font-weight: 600; color: var(--accent-ink); text-decoration: none; }
+  .secs h4 { font-family: var(--serif); font-size: 1.35rem; margin: 2px 0 4px; }
+  .words { display: grid; gap: 10px; margin: 0; }
+  .words div { padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+  .pt { font-weight: 600; }
+  .orig { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--primary); margin-left: 4px; }
+  .lang { font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-left: 4px; }
+  dd { margin: 4px 0 0; font-size: .95rem; color: var(--muted); }
+  .christ { margin-top: 28px; background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 40%, var(--border)); }
+  .debate { margin-top: 12px; }
+  .links, .refl { padding-left: 20px; display: grid; gap: 8px; margin: 0; }
+  .ai-note { margin-top: 32px; font-size: .8rem; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+</style>

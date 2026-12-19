@@ -1,0 +1,30 @@
+{
+  "resumo": "Deus cria os céus e a terra em seis dias, por meio da sua palavra, dando forma e enchendo um mundo que começa 'sem forma e vazio'. Tudo o que Ele faz é bom, e o ponto alto é o ser humano, criado à imagem de Deus para cuidar da criação.",
+  "contexto": "Gênesis 1 abre a Torá (os cinco livros de Moisés) e, com ela, toda a Bíblia. Foi escrito para Israel, um povo recém-saído do Egito, cercado por povos que adoravam o sol, a lua, os rios e os animais. Contra esse pano de fundo, o capítulo afirma que existe um só Deus, que nada disso é divino: o sol e a lua são apenas 'luminares' que Ele colocou no céu. Diferente dos mitos de criação da época, que falam de deuses em guerra, aqui Deus cria sozinho, com calma e soberania, apenas falando.",
+  "cronologia": "É o primeiro ato da história bíblica: 'No princípio'. Tudo o que vem depois — a queda (Gn 3), as alianças, o êxodo, os profetas e Jesus — parte deste mundo bom criado por Deus. A Bíblia termina em Apocalipse 21–22 com novos céus e nova terra, fechando o arco que começa aqui.",
+  "secoes": [
+    { "ref": "1–2", "titulo": "O princípio de tudo", "texto": "O versículo 1 é o título do capítulo: Deus é a origem de tudo o que existe. O versículo 2 descreve o ponto de partida: a terra estava 'desordenada e vazia', coberta de trevas e águas — mas o Espírito de Deus já estava ali, 'movendo-se' como uma ave que paira sobre o ninho." },
+    { "ref": "3–13", "titulo": "Dias 1 a 3: Deus dá forma", "texto": "Nos três primeiros dias, Deus resolve a 'desordem' separando: luz e trevas (dia 1), águas de cima e de baixo (dia 2), mar e terra seca, com a vegetação (dia 3). Ele cria espaços: tempo, céu, mar e terra." },
+    { "ref": "14–25", "titulo": "Dias 4 a 6: Deus enche", "texto": "Nos três dias seguintes, Deus resolve o 'vazio' enchendo os espaços que criou: luminares para o dia e a noite (dia 4, paralelo ao dia 1), peixes e aves para mar e céu (dia 5, paralelo ao dia 2), animais terrestres para a terra (dia 6, paralelo ao dia 3). Repare no refrão 'e viu Deus que era bom'." },
+    { "ref": "26–31", "titulo": "O ser humano, imagem de Deus", "texto": "Tudo muda de tom: 'Façamos'. O ser humano não é criado 'segundo a sua espécie', como os animais, mas à imagem de Deus — homem e mulher, com a mesma dignidade. Recebem uma bênção e uma missão: multiplicar-se e cuidar da terra como representantes de Deus. Ao final, tudo é 'muito bom' (literalmente, 'bom em grande maneira')." }
+  ],
+  "palavras": [
+    { "termo": "criou", "original": "bara'", "lingua": "hebraico", "significado": "Verbo usado na Bíblia apenas com Deus como sujeito. Indica um ato criador que só Deus pode realizar, trazendo à existência algo novo." },
+    { "termo": "desordenada e vazia", "original": "tohu wabohu", "lingua": "hebraico", "significado": "Expressão que soa como rima: 'sem forma e sem conteúdo'. Os dias 1–3 respondem ao 'tohu' (dando forma) e os dias 4–6 ao 'bohu' (enchendo)." },
+    { "termo": "Espírito", "original": "ruach", "lingua": "hebraico", "significado": "Significa espírito, vento e sopro. O mesmo Espírito que dá vida aqui sopra vida no ser humano em Gn 2.7 e reaparece no novo nascimento em João 3." },
+    { "termo": "dia", "original": "yom", "lingua": "hebraico", "significado": "Pode indicar um dia de 24 horas ou um período. Cristãos que creem na Bíblia divergem: uns entendem dias literais, outros dias-era ou uma estrutura literária. Todos concordam que Deus é o Criador e que a criação é boa." },
+    { "termo": "imagem", "original": "tselem", "lingua": "hebraico", "significado": "No mundo antigo, reis colocavam estátuas (imagens) suas nas terras que governavam. Ser 'imagem de Deus' é representar o governo dele na terra, refletindo seu caráter." }
+  ],
+  "cristo": "O Novo Testamento revela que o Filho estava presente na criação: 'Todas as coisas foram feitas por meio dele' (Jo 1.1–3; Cl 1.16). Jesus é a imagem perfeita do Deus invisível (Cl 1.15), aquele que restaura em nós a imagem que o pecado desfigurou. E a luz que brilha nas trevas no dia 1 aponta para Cristo, a luz do mundo (2Co 4.6).",
+  "conexoes": [
+    { "ref": "João 1.1–5", "texto": "'No princípio era o Verbo' — João começa seu evangelho ecoando Gênesis 1." },
+    { "ref": "Salmos 33.6–9", "texto": "'Pela palavra do Senhor foram feitos os céus.'" },
+    { "ref": "Hebreus 11.3", "texto": "Pela fé entendemos que o universo foi criado pela palavra de Deus." },
+    { "ref": "Apocalipse 21.1–5", "texto": "Novos céus e nova terra: a criação restaurada no fim da história." }
+  ],
+  "reflexao": [
+    "O que muda na forma como você vê o mundo ao saber que ele foi criado bom por Deus?",
+    "Como viver hoje como 'imagem de Deus' no trabalho, na família e no cuidado com a criação?",
+    "Que 'desordem e vazio' na sua vida você pode entregar ao Deus que traz ordem e plenitude?"
+  ]
+}
