@@ -17,6 +17,9 @@ const data = {
     // Decide antes de pintar, para a página não mudar de altura depois.
     (function () {
       try {
+        // Quem já usa o site vai direto para a lição do dia.
+        var ja = localStorage.getItem("b66:licao") || localStorage.getItem("b66:last") || localStorage.getItem("b66:read");
+        if (ja && location.search.indexOf("abertura") < 0) { document.documentElement.classList.add("volta"); return; }
         if (matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData)) return;
         if (innerHeight < 480) return; // celular deitado: falta altura para a cena
         var c = document.createElement("canvas").getContext("webgl2");
@@ -37,7 +40,7 @@ const data = {
       <h1 id="hero-h">Os 66 livros da Bíblia, abertos e explicados</h1>
       <p>Leia em português e entenda o contexto, a época e as palavras do original. De graça e sem cadastro.</p>
       <div class="cta">
-        <a href="/biblia/genesis/1" class="btn btn-lg btn-primary">Começar por Gênesis 1</a>
+        <a href="/licao/1" class="btn btn-lg btn-primary">Fazer a lição de 5 minutos</a>
         <a href="#livros" class="btn btn-lg alt">Ver os 66 livros</a>
       </div>
     </div>
@@ -65,6 +68,7 @@ const data = {
 <style>
   /* Mesmo creme, marrom e ocre do resto do site; acompanha o tema claro e o escuro. */
   .rolo { --h: calc(100svh - 60px); position: relative; background: var(--bg-soft); }
+  :global(.volta) .rolo { display: none; }
   .stage { position: relative; height: var(--h); min-height: 480px; container-type: size; overflow: hidden; background: radial-gradient(90% 80% at 60% 40%, var(--bg), var(--bg-soft) 75%); }
   .scene { position: absolute; inset: 0; opacity: 0; transition: opacity .5s; }
   .scene :global(canvas) { width: 100%; height: 100%; display: block; }

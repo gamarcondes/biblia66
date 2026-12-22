@@ -1,0 +1,25 @@
+---
+// Início de quem volta: mostra a lição do dia no lugar da apresentação.
+import LicaoHoje from "./LicaoHoje.astro";
+---
+<section class="hoje" aria-label="Seu dia">
+  <div class="container">
+    <LicaoHoje />
+    <p class="more"><a id="hoje-ler" hidden></a><a href="/?abertura">Ver o rolo da abertura</a></p>
+  </div>
+</section>
+<script>
+  import { store } from "../lib/toast";
+  const last = store.get<{ key: string; label: string } | null>("b66:last", null);
+  if (last?.key) {
+    const a = document.getElementById("hoje-ler") as HTMLAnchorElement;
+    a.href = `/biblia/${last.key}`; a.textContent = `Continuar lendo ${last.label}`; a.hidden = false;
+  }
+</script>
+<style>
+  .hoje { display: none; background: var(--bg-soft); border-bottom: 1px solid var(--border); }
+  :global(.volta) .hoje { display: block; }
+  .container { padding-top: clamp(36px, 8vw, 84px); padding-bottom: clamp(28px, 6vw, 60px); }
+  .more { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 18px; }
+  .more a { min-height: 44px; display: inline-flex; align-items: center; color: var(--accent-ink); text-underline-offset: 3px; }
+</style>

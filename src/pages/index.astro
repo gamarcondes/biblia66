@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import Hoje from "../components/Hoje.astro";
 import Hero from "../components/Hero.astro";
 import ComoFunciona from "../components/ComoFunciona.astro";
 import Overview from "../components/Overview.astro";
@@ -28,6 +29,7 @@ const jsonLd = [
 ---
 <Base jsonLd={jsonLd}>
   <Hero />
+  <Hoje />
   <ComoFunciona />
   <Overview />
   <Library />

@@ -1,0 +1,56 @@
+---
+// Cartão com a lição do dia; usado no início de quem volta e na página da trilha.
+import "../styles/licao.css";
+import { LICOES } from "../data/licoes";
+const data = LICOES.map((l) => [l.titulo, l.ref, l.gancho]);
+const first = LICOES[0];
+---
+<div class="lh" data-licao-hoje>
+  <p class="eyebrow" data-k="rot">Lição 1 de {LICOES.length} · 5 minutos</p>
+  <p class="lh-t" data-k="tit">{first.titulo}</p>
+  <p class="muted" data-k="ref">{first.ref}</p>
+  <div class="lh-a">
+    <a class="btn btn-primary btn-lg" href="/licao/1" data-k="go">Começar a lição</a>
+    <a class="btn btn-lg" href="/licao#revisar" data-k="rev" hidden>Revisar</a>
+  </div>
+  <div class="lc-week" data-k="sem"></div>
+  <script type="application/json" set:html={JSON.stringify(data)} />
+</div>
+<style>
+  :global(html:not(.no-js)) .lh:not(.pronto) { visibility: hidden; }
+  .lh-t { font-family: var(--serif); font-weight: 600; font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.05; text-wrap: balance; }
+  .lh .muted { margin-top: 10px; font-size: 1.08rem; max-width: 34em; }
+  .lh-a { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .lh-a .btn { min-height: 52px; }
+</style>
+<script>
+  import { devidas, feitaHoje, ler, pintarSemana, proxima, TOTAL } from "../lib/licao";
+  document.querySelectorAll<HTMLElement>("[data-licao-hoje]").forEach((box) => {
+    const k = (n: string) => box.querySelector<HTMLElement>(`[data-k="${n}"]`)!;
+    const data: [string, string, string][] = JSON.parse(box.querySelector("script")!.textContent!);
+    const e = ler(), n = proxima(e), rev = devidas(e).length;
+    const go = k("go") as HTMLAnchorElement;
+    const revisar = k("rev") as HTMLAnchorElement;
+    revisar.hidden = !rev || (!!n && !feitaHoje(e)); // dentro da lição a revisão já vem junto
+    revisar.textContent = rev === 1 ? "Revisar 1 pergunta" : `Revisar ${rev} perguntas`;
+    if (!n) {
+      k("rot").textContent = "Trilha concluída";
+      k("tit").textContent = "Da criação à ressurreição";
+      k("ref").textContent = rev ? "Há perguntas prontas para você relembrar." : "Você fez as 30 lições. As perguntas voltam quando estiver na hora de relembrar.";
+      go.href = "/licao#trilha"; go.textContent = "Rever as lições";
+    } else if (feitaHoje(e)) {
+      k("rot").textContent = "Lição de hoje concluída";
+      k("tit").textContent = "Até amanhã.";
+      k("ref").textContent = n > 1 ? `Na próxima: ${data[n - 2][2]}` : "";
+      go.href = `/licao/${n}`; go.textContent = `Quero fazer a lição ${n} agora`;
+      go.classList.remove("btn-primary");
+    } else {
+      k("rot").textContent = `Lição ${n} de ${TOTAL} · 5 minutos`;
+      k("tit").textContent = data[n - 1][0];
+      k("ref").textContent = data[n - 1][1];
+      go.href = `/licao/${n}`; go.textContent = n === 1 ? "Começar a lição" : "Fazer a lição de hoje";
+    }
+    pintarSemana(k("sem"));
+    box.classList.add("pronto");
+  });
+</script>

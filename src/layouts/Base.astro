@@ -22,20 +22,20 @@ const ogImage = new URL("/og.png", Astro.site).href;
 const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
 const nav = [
+  { href: "/licao", label: "Lição diária" },
   { href: "/#livros", label: "Livros" },
   { href: "/biblia", label: "Ler a Bíblia" },
   { href: "/#linha-do-tempo", label: "Linha do tempo" },
   { href: "/plano", label: "Plano de leitura" },
   { href: "/#quiz", label: "Quiz" },
-  { href: "/#comparar", label: "Comparar" },
   { href: "/busca", label: "Busca" },
 ];
 const bottom = [
   { href: "/", label: "Início", icon: "home" },
+  { href: "/licao", label: "Lição", icon: "sparkles" },
   { href: "/biblia", label: "Bíblia", icon: "book" },
   { href: "/plano", label: "Plano", icon: "calendar" },
   { href: "/busca", label: "Busca", icon: "search" },
-  { href: "/#quiz", label: "Quiz", icon: "quiz" },
 ] as const;
 const current = (href: string) =>
   href === "/" ? path === "/" : !href.includes("#") && (path === href || path.startsWith(href + "/"));
@@ -120,6 +120,7 @@ const current = (href: string) =>
           <div>
             <h2 class="f-title">Estudar</h2>
             <ul>
+              <li><a href="/licao">Lição diária</a></li>
               <li><a href="/plano">Plano de leitura</a></li>
               <li><a href="/busca">Busca na Bíblia</a></li>
               <li><a href="/#quiz">Quiz</a></li>

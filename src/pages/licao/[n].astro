@@ -1,0 +1,105 @@
+---
+import "../../styles/licao.css";
+import Base from "../../layouts/Base.astro";
+import Icon from "../../components/Icon.astro";
+import { LICOES, type Licao } from "../../data/licoes";
+export const getStaticPaths = () => LICOES.map((l) => ({ params: { n: String(l.n) }, props: { l } }));
+const { l } = Astro.props as { l: Licao };
+const next = LICOES[l.n];
+---
+<Base title={`${l.titulo}: ${l.capitulo} em 5 minutos`} description={`Lição ${l.n} da trilha Da criação à ressurreição. ${l.ref}: leia o trecho, descubra o que ele significa e responda duas perguntas.`} ogType="article">
+  <article class="container lc" data-n={l.n}>
+    <h1 class="sr-only">Lição {l.n}: {l.titulo} ({l.ref})</h1>
+    <div class="lc-top">
+      <a href="/licao" aria-label="Sair da lição"><Icon name="left" size={22} /></a>
+      <div class="progress" aria-hidden="true"><span id="lc-bar" style="width:4%"></span></div>
+    </div>
+
+    <section class="lc-step on" id="palpite">
+      <p class="eyebrow">Lição {l.n} de {LICOES.length} · Seu palpite</p>
+      <h2 tabindex="-1">{l.palpite.q}</h2>
+      <div class="lc-opts">{l.palpite.o.map((o) => <button type="button">{o}</button>)}</div>
+      <p class="lc-fb" aria-live="polite"></p>
+      <button type="button" class="btn btn-primary btn-lg lc-next" disabled>Ler o trecho</button>
+    </section>
+
+    <section class="lc-step">
+      <p class="eyebrow">{l.ref}</p>
+      <h2 tabindex="-1">{l.titulo}</h2>
+      <div class="lc-text">{l.versos.map((v) => <p><sup>{v.n}</sup>{v.t}</p>)}</div>
+      <button type="button" class="btn btn-primary btn-lg lc-next">Ver a descoberta</button>
+    </section>
+
+    <section class="lc-step">
+      <p class="eyebrow">A descoberta</p>
+      <h2 tabindex="-1">O que está acontecendo aqui</h2>
+      <p class="lc-note" id="meu-palpite" hidden></p>
+      <div class="lc-body">{l.descoberta.map((p) => <p>{p}</p>)}</div>
+      {l.palavra && (
+        <div class="lc-word"><strong>{l.palavra.termo}</strong> <em>{l.palavra.original}</em><p>{l.palavra.significado}</p></div>
+      )}
+      <button type="button" class="btn btn-primary btn-lg lc-next">Continuar</button>
+    </section>
+
+    {l.perguntas.map((p, i) => (
+      <section class="lc-step lc-q" data-certa={p.certa} data-e={p.e} data-id={p.id}>
+        <p class="eyebrow">Pergunta {i + 1} de 2</p>
+        <h2 tabindex="-1">{p.q}</h2>
+        <div class="lc-opts">{p.o.map((o) => <button type="button">{o}</button>)}</div>
+        <p class="lc-fb" aria-live="polite"></p>
+        <noscript><p>Resposta: {p.o[p.certa]}. {p.e}</p></noscript>
+        <button type="button" class="btn btn-primary btn-lg lc-next" disabled>Continuar</button>
+      </section>
+    ))}
+
+    <section class="lc-step lc-end" id="fim">
+      <p class="eyebrow">Lição {l.n} concluída</p>
+      <h2 tabindex="-1">Por hoje é isso.</h2>
+      <div class="lc-week" id="lc-week"></div>
+      <h3>Para levar no dia</h3>
+      <p>{l.hoje}</p>
+      {l.gancho ? <><h3>Na próxima lição</h3><p>{l.gancho}</p></> : <><h3>Você terminou a trilha</h3><p>Trinta lições, da criação à ressurreição. As perguntas ainda voltam de vez em quando, para você não esquecer.</p></>}
+      <div class="lc-links">
+        <a class="btn btn-primary btn-lg" href="/">Encerrar por hoje</a>
+        <a class="btn btn-lg" href={l.estudo}>Aprofundar em {l.capitulo}</a>
+        {next && <a class="btn btn-lg" href={next.href}>Fazer a lição {next.n}</a>}
+      </div>
+      <p class="lc-note" style="font-size:.85rem;margin-top:28px">Lição escrita com auxílio de inteligência artificial. Confira sempre com a sua Bíblia.</p>
+    </section>
+  </article>
+</Base>
+<script>
+  import { carregar, concluir, devidas, ligar, montar, pintarSemana, tocar } from "../../lib/licao";
+  const root = document.querySelector<HTMLElement>(".lc")!;
+  const n = Number(root.dataset.n);
+  const bar = document.getElementById("lc-bar")!;
+
+  const palpite = document.getElementById("palpite")!;
+  const ops = [...palpite.querySelectorAll<HTMLButtonElement>(".lc-opts button")];
+  ops.forEach((b) => b.addEventListener("click", () => {
+    ops.forEach((x) => x.classList.toggle("pick", x === b));
+    palpite.querySelector(".lc-fb")!.textContent = "Palpite guardado. Agora veja o que o texto diz.";
+    palpite.querySelector<HTMLButtonElement>(".lc-next")!.disabled = false;
+    const m = document.getElementById("meu-palpite")!;
+    m.textContent = `Seu palpite foi: “${b.textContent}”.`;
+    m.hidden = false;
+  }));
+
+  const qs = [...root.querySelectorAll<HTMLElement>(".lc-q")];
+  qs.forEach((q) => ligar(q, Number(q.dataset.certa), q.dataset.e!, () => (q.querySelector<HTMLButtonElement>(".lc-next")!.disabled = false)));
+
+  const iniciar = () => tocar(root, (el, i, total) => {
+    bar.style.width = `${Math.max(4, (i / (total - 1)) * 100)}%`;
+    if (el.id !== "fim") return;
+    concluir(n, qs.map((q) => q.dataset.id!));
+    pintarSemana(document.getElementById("lc-week")!);
+  });
+
+  // Antes da lição nova, até três perguntas que estão na hora de lembrar.
+  const ids = devidas().filter((id) => !id.startsWith(`${n}-`)).slice(0, 3);
+  if (!ids.length) iniciar();
+  else {
+    palpite.classList.remove("on");
+    carregar(ids).then((ps) => ps.forEach((p) => palpite.before(montar(p, "Você lembra?")))).catch(() => {}).finally(iniciar);
+  }
+</script>
