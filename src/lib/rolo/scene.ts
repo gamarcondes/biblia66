@@ -6,10 +6,12 @@ import * as tex from "./textures";
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const range = (p: number, a: number, b: number) => clamp((p - a) / (b - a));
 const smooth = (t: number) => t * t * (3 - 2 * t);
+const ease = (t: number) => 0.5 * t + 0.5 * smooth(t);
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
 
 // Etapas do progresso
-const UNROLL = [0.03, 0.42], RELEASE = [0.4, 0.52], STACK = [0.5, 0.68], TURN = [0.62, 0.95];
+// As etapas se sobrepõem um pouco: assim o movimento nunca para no meio da rolagem.
+const UNROLL = [0, 0.46], RELEASE = [0.43, 0.6], STACK = [0.46, 0.68], TURN = [0.58, 0.96];
 const THICK = 0.02, CORE = 0.055, STACK_H = 0.13;
 
 export type Rolo = ReturnType<typeof createRolo>;
@@ -28,8 +30,8 @@ export function createRolo(host: HTMLElement, data: tex.PageData, opts: { lite: 
   camera.position.z = 8;
   const viewH = 2 * 8 * Math.tan((14 * Math.PI) / 180);
 
-  scene.add(new THREE.HemisphereLight("#fff4de", "#33476b", 1.25));
-  const key = new THREE.DirectionalLight("#ffe9c4", 2.5);
+  scene.add(new THREE.HemisphereLight("#fff6e6", "#8a6a4c", 1.3));
+  const key = new THREE.DirectionalLight("#fff0d9", 2.4);
   key.castShadow = true;
   key.shadow.mapSize.setScalar(opts.lite ? 1024 : 2048);
   Object.assign(key.shadow.camera, { left: -3.4, right: 3.4, top: 3.4, bottom: -3.4, near: 1, far: 16 });
@@ -63,7 +65,7 @@ export function createRolo(host: HTMLElement, data: tex.PageData, opts: { lite: 
     const keep = <T extends { dispose(): void }>(x: T) => (trash.push(x), x);
 
     // Folha
-    const sx = portrait ? 40 : 240, sy = portrait ? 180 : 14;
+    const sx = portrait ? 32 : 200, sy = portrait ? 130 : 6;
     const geo = keep(new THREE.PlaneGeometry(HX * 2, HY * 2, sx, sy));
     const flat = (geo.attributes.position.array as Float32Array).slice();
     const front = keep(tex.scrollFront(portrait, scale, aniso));
@@ -159,68 +161,84 @@ export function createRolo(host: HTMLElement, data: tex.PageData, opts: { lite: 
     });
 
     // Sombra no fundo
-    const floor = new THREE.Mesh(keep(new THREE.PlaneGeometry(30, 30)), keep(new THREE.ShadowMaterial({ color: "#04101f", opacity: 0.42 })));
+    const floor = new THREE.Mesh(keep(new THREE.PlaneGeometry(30, 30)), keep(new THREE.ShadowMaterial({ color: "#3a2210", opacity: 0.27 })));
     floor.receiveShadow = true;
     group.add(floor);
     root.add(group);
 
+    // A folha é curva em um eixo só. Basta calcular o perfil desse eixo e repeti-lo nos vértices,
+    // normais inclusive; é bem mais leve que recalcular a malha inteira a cada quadro.
+    const cols = sx + 1, rows = sy + 1;
+    const pos = geo.attributes.position as THREE.BufferAttribute, nor = geo.attributes.normal as THREE.BufferAttribute;
+    pos.setUsage(THREE.DynamicDrawUsage); nor.setUsage(THREE.DynamicDrawUsage);
+    geo.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 12);
+    const line = (n: number) => ({ p: new Float32Array(n), z: new Float32Array(n), np: new Float32Array(n), nz: new Float32Array(n) });
+    const X = line(cols), Y = line(rows);
+    const xs0 = Float32Array.from({ length: cols }, (_, c) => flat[c * 3]);
+    const ys0 = Float32Array.from({ length: rows }, (_, q) => flat[q * cols * 3 + 1]);
+    function normals(l: ReturnType<typeof line>, dir: number) {
+      const n = l.p.length;
+      for (let i = 0; i < n; i++) {
+        const a = Math.max(0, i - 1), b = Math.min(n - 1, i + 1);
+        const dp = (l.p[b] - l.p[a]) * dir, dz = (l.z[b] - l.z[a]) * dir, len = Math.hypot(dp, dz) || 1;
+        l.np[i] = -dz / len; l.nz[i] = dp / len;
+      }
+    }
+
     let backIsPage = false;
     function pose(p: number) {
-      const s = mix(portrait ? 0.3 : 0.2, A, smooth(range(p, UNROLL[0], UNROLL[1])));
+      const s = mix(portrait ? 0.3 : 0.2, A, ease(range(p, UNROLL[0], UNROLL[1])));
       const release = range(p, RELEASE[0], RELEASE[1]);
       const stack = smooth(range(p, STACK[0], STACK[1]));
       const turn = range(p, TURN[0], TURN[1]);
       const R = Math.sqrt(CORE * CORE + (THICK * (A - s)) / Math.PI);
-      const arr = geo.attributes.position.array as Float32Array;
       const wave = 0.02 * (1 - stack);
       // Ondulação sempre para cima, para a folha nunca atravessar o miolo
       const ripple = (a: number) => wave * (1 + Math.sin(a * 4.2 + 0.6)) * Math.sin((clamp((s - Math.abs(a)) / 0.4) * Math.PI) / 2);
 
-      if (s < A - 1e-4) {
-        for (let i = 0; i < flat.length; i += 3) {
-          const x = flat[i], y = flat[i + 1];
-          const a = portrait ? y : x;
-          const over = Math.abs(a) - s;
-          let na = a, z = ripple(a);
-          if (over > 0) {
-            // Espiral: quanto mais folha enrolada, mais grosso o rolo
-            const phi = ((R - Math.sqrt(Math.max(0, R * R - (THICK * over) / Math.PI))) * 2 * Math.PI) / THICK;
-            const r = R - (THICK * phi) / (2 * Math.PI);
-            na = Math.sign(a) * (s + r * Math.sin(phi));
-            z = R - r * Math.cos(phi);
-          }
-          arr[i] = portrait ? x : na;
-          arr[i + 1] = portrait ? na : y;
-          arr[i + 2] = z;
-        }
-      } else {
-        // Folha que vira: a borda livre vai na frente e puxa o resto
-        const cols = sx + 1, lead = 0.55;
-        let px = hinge, pz = 0;
-        const xs = new Float32Array(cols), zs = new Float32Array(cols);
-        for (let c = 0; c < cols; c++) {
-          const x = flat[c * 3], d = x - hinge;
-          const base = profile(Math.abs(d)) * stack + (portrait ? 0 : ripple(x));
-          if (d <= 0) { xs[c] = x; zs[c] = base + 0.006; px = x; continue; }
-          const psi = Math.PI * smooth(clamp(turn * (1 + lead) - lead * (1 - d / leaf)));
-          const step = (HX * 2) / sx;
-          px += Math.cos(psi) * step;
-          pz += Math.sin(psi) * step;
-          xs[c] = px;
-          zs[c] = Math.max(0, pz) + base + 0.006 + 0.01 * turn;
-        }
-        for (let i = 0, v = 0; i < flat.length; i += 3, v++) {
-          const c = v % cols;
-          arr[i] = xs[c]; arr[i + 1] = flat[i + 1];
-          arr[i + 2] = zs[c] + (portrait ? ripple(flat[i + 1]) : 0);
+      const flatOut = s >= A - 1e-4;
+      const [src, bend] = portrait ? [ys0, Y] : [xs0, X];
+      for (let i = 0; i < src.length; i++) {
+        const a = src[i], over = Math.abs(a) - s;
+        bend.p[i] = a; bend.z[i] = ripple(a);
+        if (over > 0) {
+          // Espiral: quanto mais folha enrolada, mais grosso o rolo
+          const phi = ((R - Math.sqrt(Math.max(0, R * R - (THICK * over) / Math.PI))) * 2 * Math.PI) / THICK;
+          const rad = R - (THICK * phi) / (2 * Math.PI);
+          bend.p[i] = Math.sign(a) * (s + rad * Math.sin(phi));
+          bend.z[i] = R - rad * Math.cos(phi);
         }
       }
-      geo.attributes.position.needsUpdate = true;
-      geo.computeVertexNormals();
-      geo.computeBoundingSphere();
+      if (portrait) { X.p.set(xs0); X.z.fill(0); }
+      if (flatOut) {
+        // Folha que vira: a borda livre vai na frente e puxa o resto
+        const lead = 0.55, step = (HX * 2) / sx;
+        let px = hinge, pz = 0;
+        for (let c = 0; c < cols; c++) {
+          const x = xs0[c], d = x - hinge;
+          const base = profile(Math.abs(d)) * stack + (portrait ? 0 : ripple(x)) + 0.006 * stack;
+          if (d <= 0) { X.p[c] = px = x; X.z[c] = base; continue; }
+          const psi = Math.PI * smooth(clamp(turn * (1 + lead) - lead * (1 - d / leaf)));
+          px += Math.cos(psi) * step;
+          pz += Math.sin(psi) * step;
+          X.p[c] = px;
+          X.z[c] = Math.max(0, pz) + base + 0.01 * turn;
+        }
+      }
+      normals(X, 1);
+      if (portrait) normals(Y, -1);
+      const arr = pos.array as Float32Array, na = nor.array as Float32Array;
+      for (let q = 0, i = 0; q < rows; q++) {
+        const y = portrait ? Y.p[q] : ys0[q], z = portrait ? Y.z[q] : 0, ny = portrait ? Y.np[q] : 0, nz = portrait ? Y.nz[q] : 1;
+        for (let c = 0; c < cols; c++, i += 3) {
+          arr[i] = X.p[c]; arr[i + 1] = y; arr[i + 2] = X.z[c] + z;
+          na[i] = X.np[c] * nz; na[i + 1] = ny; na[i + 2] = X.nz[c] * nz;
+        }
+      }
+      pos.needsUpdate = nor.needsUpdate = true;
 
       // O verso só recebe o texto quando a folha já está aberta e ele não aparece
-      const wantPage = !!leafBack && p > RELEASE[1];
+      const wantPage = !!leafBack && flatOut;
       if (wantPage !== backIsPage) {
         const m = sheetBack.material as THREE.MeshStandardMaterial;
         m.map = wantPage ? leafBack : back;
@@ -239,7 +257,12 @@ export function createRolo(host: HTMLElement, data: tex.PageData, opts: { lite: 
       const show = stack > 0.001;
       blocks.forEach((b) => { b.visible = show; b.scale.z = Math.max(0.001, stack); });
       cover.visible = show;
-      cover.scale.set(mix(0.93, 1, stack), mix(0.93, 1, stack), Math.max(0.01, stack));
+      // No celular o lado esquerdo sai de trás da folha, em vez de surgir pronto
+      const slide = portrait ? smooth(clamp(stack / 0.85)) : 1;
+      blocks[1].scale.x = Math.max(0.001, slide);
+      blocks[1].position.x = hinge * (1 - slide);
+      cover.position.x = hinge + (leaf / 2) * (1 - slide);
+      cover.scale.set(mix(0.93, 1, stack) * (0.5 + 0.5 * slide), mix(0.93, 1, stack), Math.max(0.01, stack));
       cover.position.z = -STACK_H * stack - 0.0175 * stack - 0.002;
       floor.position.z = mix(-0.16, -STACK_H - 0.05, stack);
 
@@ -261,34 +284,39 @@ export function createRolo(host: HTMLElement, data: tex.PageData, opts: { lite: 
         mix(portrait ? -0.09 : -0.13, 0, open),
       );
     }
-    return { pose, dispose() { root.remove(group); trash.forEach((t) => t.dispose()); } };
+    /** Envia texturas e programas à placa de vídeo antes da primeira rolagem. */
+    function warm() {
+      trash.forEach((t) => { if (t instanceof THREE.Texture) renderer.initTexture(t); });
+      for (const q of [0.52, 0.8]) { pose(q); renderer.render(scene, camera); }
+    }
+    return { pose, warm, dispose() { root.remove(group); trash.forEach((t) => t.dispose()); } };
   }
 
   // ── Laço de desenho sob demanda ──
-  let frame = 0, visible = true, last = 0, slow = 0, drawn = 0;
+  let frame = 0, visible = true, last = 0, moving = 0, spent = 0, lower = false;
   function draw(now: number) {
     frame = 0;
     if (!built || !visible) return;
-    light.x += (light.tx - light.x) * 0.09;
-    light.y += (light.ty - light.y) * 0.09;
-    key.position.set(-2.2 + light.x * 4.2, 3 + light.y * 3, 5.2);
-    progress += (target - progress) * 0.16;           // suaviza os degraus da roda do mouse
-    if (Math.abs(target - progress) < 0.0004) progress = target;
-    built.pose(progress);
-    renderer.render(scene, camera);
-    drawn++;
-    // Aparelho lento: reduz a resolução e, se preciso, a sombra
+    // Aparelho lento: a resolução só baixa entre um movimento e outro, nunca no meio dele
+    if (lower) { lower = false; renderer.setPixelRatio((dpr = Math.max(1, dpr - 0.25))); }
     const dt = now - last;
     last = now;
-    if (dt < 200 && drawn > 10) {
-      slow = dt > 30 ? slow + 1 : Math.max(0, slow - 1);
-      if (slow > 12) {
-        slow = 0;
-        if (dpr > 1) renderer.setPixelRatio((dpr = Math.max(1, dpr - 0.5)));
-        else if (key.shadow.mapSize.x > 512) { key.shadow.mapSize.setScalar(512); key.shadow.map?.dispose(); key.shadow.map = null; }
-      }
+    const step = dt > 0 && dt < 100 ? dt : 16.7;
+    if (dt < 100) { moving++; spent += dt; }
+    // Suavização pelo tempo, igual em telas de 30, 60 ou 120 quadros
+    const k = 1 - Math.exp(-step / 95), kl = 1 - Math.exp(-step / 180);
+    progress += (target - progress) * k;
+    if (Math.abs(target - progress) < 0.0003) progress = target;
+    light.x += (light.tx - light.x) * kl;
+    light.y += (light.ty - light.y) * kl;
+    key.position.set(-2.2 + light.x * 4.2, 3 + light.y * 3, 5.2);
+    built.pose(progress);
+    renderer.render(scene, camera);
+    if (progress !== target || Math.abs(light.tx - light.x) + Math.abs(light.ty - light.y) > 0.004) return request();
+    if (moving > 25) {
+      if (spent / moving > 21 && dpr > 1) { lower = true; request(); }
+      moving = spent = 0;
     }
-    if (Math.abs(light.tx - light.x) + Math.abs(light.ty - light.y) > 0.004 || progress !== target) request();
   }
   const request = () => { if (!frame && visible) frame = requestAnimationFrame(draw); };
 
@@ -300,7 +328,7 @@ export function createRolo(host: HTMLElement, data: tex.PageData, opts: { lite: 
     camera.updateProjectionMatrix();
     viewW = viewH * camera.aspect;
     const next = camera.aspect < 0.95;
-    if (!built || next !== portrait) { portrait = next; built?.dispose(); built = build(); }
+    if (!built || next !== portrait) { portrait = next; built?.dispose(); built = build(); built.warm(); }
     request();
   }
   const ro = new ResizeObserver(resize);
@@ -316,6 +344,8 @@ export function createRolo(host: HTMLElement, data: tex.PageData, opts: { lite: 
     /** Posição da luz, de -1 a 1 em cada eixo. */
     setLight(x: number, y: number) { light.tx = Math.max(-1, Math.min(1, x)); light.ty = Math.max(-1, Math.min(1, y)); request(); },
     setVisible(v: boolean) { visible = v; if (v) { last = 0; request(); } },
+    /** Só a conta da geometria, para medir desempenho. */
+    pose(p: number) { built?.pose(p); },
     /** Usado para gerar as imagens estáticas do hero. */
     snapshot(p: number) { progress = target = p; light.x = light.tx; light.y = light.ty; built?.pose(p); renderer.render(scene, camera); return el.toDataURL("image/png"); },
   };

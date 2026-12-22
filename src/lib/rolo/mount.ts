@@ -12,23 +12,28 @@ export function mountRolo(section: HTMLElement) {
   }));
   let rolo: import("./scene").Rolo | undefined;
 
+  // Medidas guardadas: ler o layout a cada quadro atrasa a rolagem.
+  let travel = 1, top = 0;
+  const measure = () => { travel = section.offsetHeight - stage.offsetHeight; top = parseFloat(getComputedStyle(stage).top) || 0; };
   const progress = () => {
-    const travel = section.offsetHeight - stage.offsetHeight;
-    const top = parseFloat(getComputedStyle(stage).top) || 0;
     return Math.min(1, Math.max(0, (top - section.getBoundingClientRect().top) / travel));
   };
+  const shown = new Map<HTMLElement, number>();
   const update = () => {
     const p = progress();
+    rolo?.setProgress(p);
     for (const { el, from, to } of steps) {
       const fade = 0.045;
-      const o = Math.min(from <= 0 ? 1 : (p - from) / fade, to >= 1 ? 1 : (to - p) / fade, 1);
-      el.style.opacity = String(Math.max(0, o));
+      const o = Math.max(0, Math.min(from <= 0 ? 1 : (p - from) / fade, to >= 1 ? 1 : (to - p) / fade, 1));
+      if (shown.get(el) === o) continue;
+      shown.set(el, o);
+      el.style.opacity = String(o);
       el.style.visibility = o > 0.02 ? "visible" : "hidden";
     }
-    rolo?.setProgress(p);
   };
   addEventListener("scroll", update, { passive: true });
-  addEventListener("resize", update);
+  addEventListener("resize", () => { measure(); update(); });
+  measure();
   update();
 
   const giveUp = () => { root.classList.remove("rolo-3d"); steps.forEach(({ el }) => el.removeAttribute("style")); removeEventListener("scroll", update); };
@@ -61,7 +66,8 @@ export function mountRolo(section: HTMLElement) {
     };
     if (!touch) stage.addEventListener("pointermove", (e) => point(e.clientX, e.clientY), { passive: true });
     // No toque a luz acompanha o dedo, sem impedir a rolagem.
-    stage.addEventListener("touchmove", (e) => point(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+    // Só na horizontal: na vertical o dedo já está rolando a página.
+    stage.addEventListener("touchmove", (e) => rolo!.setLight((e.touches[0].clientX / innerWidth) * 2 - 1, 0), { passive: true });
 
     const btn = section.querySelector<HTMLButtonElement>(".tilt")!;
     if (!touch || !("DeviceOrientationEvent" in window)) return;

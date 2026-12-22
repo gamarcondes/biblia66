@@ -37,7 +37,7 @@ const data = {
       <h1 id="hero-h">Os 66 livros da Bíblia, abertos e explicados</h1>
       <p>Leia em português e entenda o contexto, a época e as palavras do original. De graça e sem cadastro.</p>
       <div class="cta">
-        <a href="/biblia/genesis/1" class="btn btn-lg go">Começar por Gênesis 1</a>
+        <a href="/biblia/genesis/1" class="btn btn-lg btn-primary">Começar por Gênesis 1</a>
         <a href="#livros" class="btn btn-lg alt">Ver os 66 livros</a>
       </div>
     </div>
@@ -46,7 +46,7 @@ const data = {
     <p class="cap" data-from="0.24" data-to="0.5">O começo de Gênesis em hebraico: lido da direita para a esquerda, só com consoantes.</p>
     <div class="cap end" data-from="0.86" data-to="1">
       <p>O mesmo trecho em português, com as palavras explicadas.</p>
-      <a href="/biblia/genesis/1#estudo" class="btn go">Abrir o estudo de Gênesis 1</a>
+      <a href="/biblia/genesis/1#estudo" class="btn btn-primary">Abrir o estudo de Gênesis 1</a>
     </div>
   </div>
   <figure class="still">
@@ -63,9 +63,9 @@ const data = {
   mountRolo(document.querySelector<HTMLElement>(".rolo")!);
 </script>
 <style>
-  /* Azul do pano que cobria os objetos sagrados (Números 4), cor de papiro e o vermelho das rubricas. */
-  .rolo { --blue: #16305a; --papyrus: #f0dfb6; --red: #a5381a; --h: calc(100svh - 60px); position: relative; color: #f6ecd6; background: var(--blue); }
-  .stage { position: relative; height: var(--h); min-height: 480px; container-type: size; overflow: hidden; background: radial-gradient(90% 80% at 60% 40%, #24477e, var(--blue) 70%); }
+  /* Mesmo creme, marrom e ocre do resto do site; acompanha o tema claro e o escuro. */
+  .rolo { --h: calc(100svh - 60px); position: relative; background: var(--bg-soft); }
+  .stage { position: relative; height: var(--h); min-height: 480px; container-type: size; overflow: hidden; background: radial-gradient(90% 80% at 60% 40%, var(--bg), var(--bg-soft) 75%); }
   .scene { position: absolute; inset: 0; opacity: 0; transition: opacity .5s; }
   .scene :global(canvas) { width: 100%; height: 100%; display: block; }
   .ready .scene { opacity: 1; }
@@ -77,17 +77,12 @@ const data = {
   .intro { position: absolute; inset: 0; margin: auto; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; pointer-events: none; }
   .intro > * { max-width: 600px; pointer-events: auto; }
   h1 { font-family: "Frank Ruhl Libre", Georgia, serif; font-weight: 600; font-size: clamp(2.3rem, 5.2vw, 4.7rem); line-height: 1.02; letter-spacing: -.02em; }
-  .intro p { margin-top: 22px; max-width: 460px; font-size: 1.15rem; color: #d9dfea; }
+  .intro p { margin-top: 22px; max-width: 460px; font-size: 1.15rem; color: var(--muted); }
   .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
   .btn { min-height: 48px; }
-  .go { background: var(--papyrus); color: #2b1c12; border-color: var(--papyrus); font-weight: 600; }
-  .alt { background: transparent; color: #f6ecd6; border-color: #7f97bd; }
-  .btn:hover { border-color: #fff; }
-  .rolo :focus-visible { outline-color: #fff; }
-
   .cap { position: absolute; inset-inline: 20px; bottom: 28px; margin: 0 auto; max-width: 620px; text-align: center; font-size: 1.12rem; opacity: 0; visibility: hidden; text-wrap: balance; }
   .end { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; max-width: 860px; }
-  .tilt { position: absolute; right: 12px; top: 10px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #7f97bd; background: var(--blue); color: #f6ecd6; font-size: .82rem; }
+  .tilt { position: absolute; right: 12px; top: 10px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--fg); font-size: .82rem; }
 
   .still { margin: 0; padding: 24px 20px 56px; text-align: center; }
   .still img { margin: 0 auto; width: min(100%, 1000px); height: auto; }
