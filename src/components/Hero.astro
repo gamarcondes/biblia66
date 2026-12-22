@@ -1,31 +1,127 @@
 ---
+import "@fontsource/frank-ruhl-libre/latin-400.css";
+import "@fontsource/frank-ruhl-libre/latin-600.css";
+import "@fontsource/frank-ruhl-libre/hebrew-500.css";
+import bible from "../data/biblia-livre.json";
+import { getEstudo } from "../data/estudos";
 import Icon from "./Icon.astro";
+
+const genesis = getEstudo("genesis", 1)!;
+const data = {
+  verses: (bible as string[][][])[0][0].slice(0, 5),
+  words: genesis.palavras.map(({ termo, original, significado }) => ({ termo, original, significado: significado.split(". ")[0].replace(/\.?$/, ".") })),
+};
 ---
-<section class="hero">
-  <div class="container hero-inner">
-    <p class="pill"><Icon name="sparkles" size={14} /> Bíblia66 interativa</p>
-    <h1>Síntese dos <em>66 livros</em> da Bíblia</h1>
-    <p class="lead">Uma visão clara, teológica e cristocêntrica de toda a Escritura — da criação à consumação, em uma única história de redenção.</p>
-    <div class="cta">
-      <a href="/#livros" class="btn btn-primary btn-lg"><Icon name="book" /> Ver os 66 livros</a>
-      <a href="/biblia" class="btn btn-lg">Ler a Bíblia</a>
+<section class="rolo" aria-labelledby="hero-h">
+  <script is:inline>
+    // Decide antes de pintar, para a página não mudar de altura depois.
+    (function () {
+      try {
+        if (matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData)) return;
+        if (innerHeight < 480) return; // celular deitado: falta altura para a cena
+        var c = document.createElement("canvas").getContext("webgl2");
+        if (!c) return;
+        var x = c.getExtension("WEBGL_lose_context"); if (x) x.loseContext();
+        document.documentElement.classList.add("rolo-3d");
+      } catch (e) {}
+    })();
+  </script>
+  <div class="stage">
+    <picture class="poster">
+      <source media="(max-aspect-ratio: 95/100)" srcset="/rolo/fechado-v.webp" width="760" height="760" />
+      <img src="/rolo/fechado-h.webp" alt="" width="1100" height="1100" fetchpriority="high" />
+    </picture>
+    <div class="scene" aria-hidden="true"></div>
+
+    <div class="container intro" data-from="0" data-to="0.17">
+      <h1 id="hero-h">Os 66 livros da Bíblia, abertos e explicados</h1>
+      <p>Leia em português e entenda o contexto, a época e as palavras do original. De graça e sem cadastro.</p>
+      <div class="cta">
+        <a href="/biblia/genesis/1" class="btn btn-lg go">Começar por Gênesis 1</a>
+        <a href="#livros" class="btn btn-lg alt">Ver os 66 livros</a>
+      </div>
     </div>
-    <a href="#visao-geral" class="scroll-hint">Explorar <Icon name="arrowDown" size={16} /></a>
+    <button type="button" class="tilt" data-from="0" data-to="0.17" hidden>Mover a luz inclinando o celular</button>
+
+    <p class="cap" data-from="0.24" data-to="0.5">O começo de Gênesis em hebraico: lido da direita para a esquerda, só com consoantes.</p>
+    <div class="cap end" data-from="0.86" data-to="1">
+      <p>O mesmo trecho em português, com as palavras explicadas.</p>
+      <a href="/biblia/genesis/1#estudo" class="btn go">Abrir o estudo de Gênesis 1</a>
+    </div>
   </div>
+  <figure class="still">
+    <picture>
+      <source media="(max-width: 700px)" srcset="/rolo/livro-v.webp" width="547" height="676" />
+      <img src="/rolo/livro-h.webp" alt="Livro aberto em Gênesis 1: o texto em português e, ao lado, a explicação de palavras do hebraico." width="1600" height="930" loading="lazy" />
+    </picture>
+    <figcaption>O mesmo trecho em português, com as palavras explicadas.</figcaption>
+  </figure>
+  <script type="application/json" set:html={JSON.stringify(data).replace(/</g, "\\u003c")} />
 </section>
+<script>
+  import { mountRolo } from "../lib/rolo/mount";
+  mountRolo(document.querySelector<HTMLElement>(".rolo")!);
+</script>
 <style>
-  .hero { position: relative; overflow: hidden; background:
-    radial-gradient(60% 50% at 70% 10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%),
-    radial-gradient(50% 40% at 10% 60%, color-mix(in srgb, var(--primary) 12%, transparent), transparent 70%); }
-  .hero-inner { text-align: center; padding: 72px 20px 56px; display: flex; flex-direction: column; align-items: center; }
-  @media (min-width: 768px) { .hero-inner { padding: 120px 20px 80px; } }
-  .pill { display: inline-flex; gap: 8px; align-items: center; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--border); color: var(--muted); }
-  .pill :global(svg) { color: var(--accent-ink); }
-  h1 { margin-top: 24px; font-size: clamp(2.8rem, 9vw, 5.6rem); line-height: 1; max-width: 900px; }
-  h1 em { font-style: italic; color: var(--accent); }
-  .lead { margin-top: 22px; max-width: 620px; font-size: clamp(1.05rem, 2.4vw, 1.25rem); color: var(--muted); }
-  .cta { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; width: 100%; }
-  @media (max-width: 480px) { .cta .btn { width: 100%; } }
-  @media (max-width: 767px) { .scroll-hint { display: none !important; } }
-  .scroll-hint { margin-top: 48px; display: inline-flex; flex-direction: column; align-items: center; gap: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+  /* Azul do pano que cobria os objetos sagrados (Números 4), cor de papiro e o vermelho das rubricas. */
+  .rolo { --blue: #16305a; --papyrus: #f0dfb6; --red: #a5381a; --h: calc(100svh - 60px); position: relative; color: #f6ecd6; background: var(--blue); }
+  .stage { position: relative; height: var(--h); min-height: 480px; container-type: size; overflow: hidden; background: radial-gradient(90% 80% at 60% 40%, #24477e, var(--blue) 70%); }
+  .scene { position: absolute; inset: 0; opacity: 0; transition: opacity .5s; }
+  .scene :global(canvas) { width: 100%; height: 100%; display: block; }
+  .ready .scene { opacity: 1; }
+  /* A imagem usa a mesma conta de tamanho e posição da cena 3D */
+  .poster { --u: min(33.33vw, calc(var(--h) * .33)); position: absolute; left: 77%; top: 50%; width: calc(var(--u) * 2.8); height: calc(var(--u) * 2.8); transform: translate(-50%, -50%); transition: opacity .5s .15s; }
+  .poster img { width: 100%; height: 100%; }
+  .ready .poster { opacity: 0; }
+
+  .intro { position: absolute; inset: 0; margin: auto; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; pointer-events: none; }
+  .intro > * { max-width: 600px; pointer-events: auto; }
+  h1 { font-family: "Frank Ruhl Libre", Georgia, serif; font-weight: 600; font-size: clamp(2.3rem, 5.2vw, 4.7rem); line-height: 1.02; letter-spacing: -.02em; }
+  .intro p { margin-top: 22px; max-width: 460px; font-size: 1.15rem; color: #d9dfea; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .btn { min-height: 48px; }
+  .go { background: var(--papyrus); color: #2b1c12; border-color: var(--papyrus); font-weight: 600; }
+  .alt { background: transparent; color: #f6ecd6; border-color: #7f97bd; }
+  .btn:hover { border-color: #fff; }
+  .rolo :focus-visible { outline-color: #fff; }
+
+  .cap { position: absolute; inset-inline: 20px; bottom: 28px; margin: 0 auto; max-width: 620px; text-align: center; font-size: 1.12rem; opacity: 0; visibility: hidden; text-wrap: balance; }
+  .end { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; max-width: 860px; }
+  .tilt { position: absolute; right: 12px; top: 10px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #7f97bd; background: var(--blue); color: #f6ecd6; font-size: .82rem; }
+
+  .still { margin: 0; padding: 24px 20px 56px; text-align: center; }
+  .still img { margin: 0 auto; width: min(100%, 1000px); height: auto; }
+  .still figcaption { margin-top: 12px; font-size: 1.12rem; }
+
+  :global(.rolo-3d) .rolo { height: 420svh; }
+  :global(.rolo-3d) .stage { position: sticky; top: 60px; }
+  :global(.rolo-3d) .still { display: none; }
+
+  @media (max-width: 1023px) { .rolo { --h: calc(100svh - 60px - 64px - env(safe-area-inset-bottom)); } }
+  @media (max-aspect-ratio: 95/100) {
+    .poster { --u: min(36vw, calc(var(--h) * .333)); left: 50%; top: 70%; }
+    .intro { justify-content: flex-start; padding-top: clamp(24px, 5svh, 64px); align-items: center; text-align: center; }
+    .intro p { margin-top: 14px; font-size: 1.05rem; }
+    .cta { justify-content: center; margin-top: 20px; }
+    .cap { bottom: 18px; font-size: 1.02rem; }
+    .tilt { top: auto; bottom: 10px; right: 50%; transform: translateX(50%); white-space: nowrap; }
+    :global(.rolo-3d) .rolo { height: 360svh; }
+  }
+  /* Telas baixas (inclusive iPhone com as barras do Safari): menos itens, para o rolo ficar livre */
+  @container (max-height: 660px) and (max-aspect-ratio: 95/100) {
+    .intro { padding-top: 20px; }
+    h1 { font-size: clamp(1.8rem, 8.4vw, 2.6rem); }
+    .intro p { margin-top: 10px; font-size: 1rem; line-height: 1.45; }
+    .cta { margin-top: 16px; }
+    .alt, .tilt { display: none; }
+  }
+  /* Celular deitado */
+  @media (max-height: 479px) and (min-aspect-ratio: 95/100) {
+    .stage { min-height: 260px; }
+    h1 { font-size: 1.9rem; }
+    .intro > * { max-width: 62%; }
+    .intro p { margin-top: 10px; font-size: 1rem; line-height: 1.4; }
+    .cta { margin-top: 16px; }
+  }
+  @media (max-width: 480px) { .cta .btn { padding-inline: 18px; font-size: .95rem; } }
 </style>

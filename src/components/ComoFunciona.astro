@@ -1,0 +1,46 @@
+---
+// Mostra o estudo com um trecho real do site (Jo 4.10), lido dos próprios dados.
+import bible from "../data/biblia-livre.json";
+import { getEstudo, ESTUDOS_POR_LIVRO } from "../data/estudos";
+import { BOOKS } from "../data/books";
+const e = getEstudo("joao", 4)!;
+const verse = (bible as string[][][])[42][3][9];
+const word = e.palavras[0];
+const [before, after] = verse.split(word.termo);
+const first = (t: string, n: number) => t.split(/(?<=\.)\s+(?=[A-Z])/).slice(0, n).join(" ");
+const ready = BOOKS.filter((b) => ESTUDOS_POR_LIVRO[b.slug]).map((b) => ({ ...b, n: ESTUDOS_POR_LIVRO[b.slug] }));
+const total = ready.reduce((s, b) => s + b.n, 0);
+---
+<section class="section" id="como-funciona">
+  <div class="container">
+    <h2>Um versículo, três perguntas</h2>
+    <blockquote>
+      <p>{before}<mark>{word.termo}</mark>{after}</p>
+      <cite>João 4.10</cite>
+    </blockquote>
+    <dl>
+      <div><dt>O que a palavra queria dizer?</dt><dd><em>{word.original}</em>, em {word.lingua}. {word.significado}</dd></div>
+      <div><dt>O que estava acontecendo?</dt><dd>{first(e.contexto, 2)}</dd></div>
+      <div><dt>Quando foi?</dt><dd>{first(e.cronologia, 2)}</dd></div>
+    </dl>
+    <p class="go"><a class="btn btn-primary btn-lg" href="/biblia/joao/4#estudo">Ler o estudo de João 4</a></p>
+    <p class="ready"><strong>{total} capítulos já têm estudo:</strong> {ready.map((b, i) => <><a href={b.n === 1 ? `/biblia/${b.slug}/23` : `/livro/${b.slug}`}>{b.n === 1 ? "Salmo 23" : b.name}</a>{i < ready.length - 1 ? ", " : "."}</>)} Os outros livros têm o texto completo e uma página de apresentação.</p>
+  </div>
+</section>
+<style>
+  h2 { font-size: clamp(2rem, 5vw, 3.1rem); }
+  blockquote { margin: 28px 0 44px; max-width: 900px; }
+  blockquote p { font-family: var(--serif); font-size: clamp(1.5rem, 3.4vw, 2.3rem); line-height: 1.3; }
+  mark { background: none; color: inherit; box-shadow: inset 0 -.12em #a5381a; }
+  :global(.dark) mark { box-shadow: inset 0 -.12em #e0805f; }
+  cite { display: block; margin-top: 10px; font-style: normal; color: var(--muted); }
+  dl { display: grid; gap: 28px; margin: 0; }
+  @media (min-width: 860px) { dl { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
+  dl div { border-top: 1px solid var(--fg); padding-top: 14px; }
+  dt { font-weight: 600; font-size: 1.05rem; }
+  dd { margin: 8px 0 0; color: var(--muted); }
+  dd em { font-family: var(--serif); font-size: 1.2em; color: var(--fg); }
+  .go { margin-top: 36px; }
+  .ready { margin-top: 28px; max-width: 720px; color: var(--muted); }
+  .ready strong { color: var(--fg); }
+</style>

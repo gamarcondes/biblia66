@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Hero from "../components/Hero.astro";
+import ComoFunciona from "../components/ComoFunciona.astro";
 import Overview from "../components/Overview.astro";
 import Library from "../components/Library.astro";
 import Timeline from "../components/Timeline.astro";
@@ -27,26 +28,24 @@ const jsonLd = [
 ---
 <Base jsonLd={jsonLd}>
   <Hero />
+  <ComoFunciona />
   <Overview />
   <Library />
   <Timeline />
   <Story />
-  <section class="section">
-    <div class="container narrow">
-      <div class="card plan-cta reveal">
-        <div>
-          <p class="eyebrow">Plano de leitura</p>
-          <h2>Leia a Bíblia inteira em um ano</h2>
-          <p class="muted">Cerca de 3 capítulos por dia, com o progresso salvo no seu aparelho. Sem cadastro.</p>
-        </div>
-        <a href="/plano" class="btn btn-primary btn-lg"><Icon name="calendar" /> Começar o plano</a>
-      </div>
+  <section class="plan">
+    <div class="container">
+      <h2>A Bíblia inteira em um ano</h2>
+      <p>Cerca de 3 capítulos por dia, com o progresso salvo no seu aparelho.</p>
+      <a href="/plano" class="btn btn-lg"><Icon name="calendar" /> Começar o plano</a>
     </div>
   </section>
   <Quiz />
   <Comparator />
 </Base>
 <style>
-  .plan-cta { padding: 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; background: linear-gradient(135deg, var(--card), var(--accent-soft)); }
-  .plan-cta h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: 8px; }
+  .plan { background: #16305a; color: #f6ecd6; padding: clamp(72px, 14vw, 150px) 0; }
+  .plan h2 { font-size: clamp(2.6rem, 8vw, 6rem); max-width: 10em; }
+  .plan p { margin: 18px 0 30px; font-size: 1.15rem; color: #d9dfea; }
+  .plan .btn { min-height: 48px; background: #f0dfb6; color: #2b1c12; border-color: #f0dfb6; font-weight: 600; }
 </style>
