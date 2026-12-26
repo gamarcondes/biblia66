@@ -1,0 +1,135 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import { BOOKS } from "../data/books";
+const livros = BOOKS.map((b) => [b.slug, b.name]);
+---
+<Base title="Meu caderno: grifos e notas" description="Todos os versículos que você grifou e as notas que escreveu durante a leitura da Bíblia, em um só lugar." noindex>
+  <div class="container narrow page">
+    <h1>Meu caderno</h1>
+    <p class="muted sub" id="cd-sub">Seus grifos e notas aparecem aqui.</p>
+    <div class="acoes" id="cd-acoes" hidden>
+      <button class="btn btn-sm" id="cd-copiar" type="button"><Icon name="copy" size={16} /> Copiar tudo</button>
+      <button class="btn btn-sm" id="cd-baixar" type="button"><Icon name="download" size={16} /> Baixar cópia</button>
+    </div>
+    <div class="vazio card" id="cd-vazio" hidden>
+      <h2>Ainda está em branco</h2>
+      <p>Durante a leitura, toque em um versículo e escolha Grifar ou Anotar. Ele aparece aqui na hora.</p>
+      <a class="btn btn-primary" id="cd-ler" href="/biblia">Escolher um capítulo</a>
+    </div>
+    <div id="cd-lista" data-livros={JSON.stringify(livros)}></div>
+    <p class="aviso muted" id="cd-aviso" hidden>O caderno fica só neste aparelho. Se você limpar os dados do navegador, ele se perde. Baixe uma cópia de vez em quando.</p>
+  </div>
+</Base>
+<style>
+  .page { padding-top: 40px; padding-bottom: 72px; min-height: 60svh; }
+  h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); }
+  .sub { margin-top: 6px; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .acoes[hidden], .vazio[hidden] { display: none; }
+  .acoes .btn { min-height: 44px; }
+  .vazio { margin-top: 28px; padding: 24px; display: grid; gap: 12px; justify-items: start; }
+  .vazio h2 { font-size: 1.7rem; }
+  #cd-lista :global(h2) { font-size: 1.9rem; margin: 40px 0 6px; }
+  #cd-lista :global(article) { padding: 18px 0; border-bottom: 1px solid var(--border); }
+  #cd-lista :global(blockquote) { margin: 6px 0 0; font-family: var(--serif); font-size: 1.3rem; line-height: 1.55; }
+  #cd-lista :global(.g mark) { background: var(--hl); color: inherit; border-radius: 4px; padding: 1px 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  #cd-lista :global(.n) { margin-top: 10px; padding: 12px 14px; background: var(--bg-soft); border-radius: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #cd-lista :global(.topo) { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  #cd-lista :global(a) { font-weight: 600; font-size: .9rem; color: var(--accent-ink); text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 44px; }
+  #cd-lista :global(button) { min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--muted); font: 500 .85rem var(--sans); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .aviso { margin-top: 28px; font-size: .88rem; }
+</style>
+<script>
+  import { store, toast } from "../lib/toast";
+  type Item = { key: string; v: number; ref: string; texto: string; grifo: boolean; nota?: string };
+  const $ = (id: string) => document.getElementById(id)!;
+  const hl = store.get<Record<string, number[]>>("b66:hl", {});
+  const notas = store.get<Record<string, Record<string, string>>>("b66:notas", {});
+  const lista = $("cd-lista");
+  const livros: [string, string][] = JSON.parse(lista.dataset.livros!);
+  let itens: Item[] = [];
+
+  const el = (tag: string, cls = "", txt = "") => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; };
+  const plural = (n: number, um: string, varios: string) => `${n} ${n === 1 ? um : varios}`;
+  function resumo() {
+    const g = itens.filter((i) => i.grifo).length, n = itens.filter((i) => i.nota).length;
+    $("cd-sub").textContent = itens.length ? `${plural(g, "grifo", "grifos")} e ${plural(n, "nota", "notas")}` : "Seus grifos e notas aparecem aqui.";
+    $("cd-acoes").hidden = $("cd-aviso").hidden = !itens.length;
+  }
+  function salvar() { store.set("b66:hl", hl); store.set("b66:notas", notas); resumo(); }
+
+  function artigo(it: Item) {
+    const a = el("article", it.grifo ? "g" : "");
+    const topo = el("div", "topo"), link = el("a", "", it.ref) as HTMLAnchorElement, tirar = el("button", "", "Remover") as HTMLButtonElement;
+    link.href = `/biblia/${it.key}#v${it.v}`;
+    tirar.type = "button"; tirar.setAttribute("aria-label", `Remover ${it.ref} do caderno`);
+    topo.append(link, tirar);
+    const q = el("blockquote"); q.append(el(it.grifo ? "mark" : "span", "", it.texto));
+    a.append(topo, q);
+    if (it.nota) a.append(el("p", "n", it.nota));
+    tirar.addEventListener("click", () => {
+      const resto = (hl[it.key] ?? []).filter((n) => n !== it.v);
+      if (resto.length) hl[it.key] = resto; else delete hl[it.key];
+      if (notas[it.key]) { delete notas[it.key][it.v]; if (!Object.keys(notas[it.key]).length) delete notas[it.key]; }
+      itens = itens.filter((x) => x !== it);
+      salvar();
+      const r = el("article"), linha = el("div", "topo"), volta = el("button", "", "Desfazer") as HTMLButtonElement;
+      linha.append(el("span", "muted", `${it.ref} removido`), volta); r.append(linha);
+      a.replaceWith(r); volta.focus();
+      volta.addEventListener("click", () => {
+        if (it.grifo) hl[it.key] = [...(hl[it.key] ?? []), it.v].sort((x, y) => x - y);
+        if (it.nota) (notas[it.key] ??= {})[it.v] = it.nota;
+        itens.push(it); ordenar(); salvar();
+        r.replaceWith(a); tirar.focus();
+      });
+    });
+    return a;
+  }
+  const pos = new Map(livros.map(([s], i) => [s, i]));
+  const ordem = (i: Item) => { const [s, c] = i.key.split("/"); return pos.get(s)! * 1e6 + +c * 1e3 + i.v; };
+  const ordenar = () => itens.sort((a, b) => ordem(a) - ordem(b));
+
+  async function montar() {
+    const chaves = [...new Set([...Object.keys(hl), ...Object.keys(notas)])].filter((k) => pos.has(k.split("/")[0]));
+    const slugs = [...new Set(chaves.map((k) => k.split("/")[0]))];
+    if (slugs.length) $("cd-sub").textContent = "Abrindo seu caderno…";
+    const textos = Object.fromEntries(await Promise.all(slugs.map(async (s) => {
+      const r = await fetch(`/dados/livros/${s}.json`);
+      if (!r.ok) throw new Error(String(r.status));
+      return [s, (await r.json()) as string[][]] as const;
+    })));
+    for (const key of chaves) {
+      const [s, c] = key.split("/"), nome = livros[pos.get(s)!][1];
+      const vs = new Set([...(hl[key] ?? []), ...Object.keys(notas[key] ?? {}).map(Number)]);
+      for (const v of vs) {
+        const texto = textos[s][+c - 1]?.[v - 1];
+        if (texto) itens.push({ key, v, ref: `${nome} ${c}:${v}`, texto, grifo: !!hl[key]?.includes(v), nota: notas[key]?.[v] });
+      }
+    }
+    ordenar(); resumo();
+    if (!itens.length) {
+      $("cd-vazio").hidden = false;
+      const last = store.get<{ key: string; label: string } | null>("b66:last", null);
+      if (last?.key) { const a = $("cd-ler") as HTMLAnchorElement; a.href = `/biblia/${last.key}`; a.textContent = `Continuar em ${last.label}`; }
+      return;
+    }
+    let livro = "";
+    for (const it of itens) {
+      const s = it.key.split("/")[0];
+      if (s !== livro) { livro = s; lista.append(el("h2", "", livros[pos.get(s)!][1])); }
+      lista.append(artigo(it));
+    }
+  }
+  const comoTexto = () => "Meu caderno da Bíblia\n\n" + itens.map((i) => `${i.ref}\n“${i.texto}”${i.nota ? `\nNota: ${i.nota}` : ""}`).join("\n\n") + "\n\nTexto: Bíblia Livre (CC BY)\n";
+  $("cd-copiar").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(comoTexto()); toast("Caderno copiado"); } catch { toast("Não foi possível copiar"); }
+  });
+  $("cd-baixar").addEventListener("click", () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([comoTexto()], { type: "text/plain;charset=utf-8" }));
+    a.download = "meu-caderno-biblia.txt"; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  });
+  montar().catch(() => { $("cd-sub").textContent = "Não foi possível abrir os textos. Verifique a internet e recarregue a página. Seus grifos continuam salvos."; });
+</script>

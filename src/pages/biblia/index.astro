@@ -13,6 +13,7 @@ const groups = Object.keys(GROUPS) as GroupId[];
     <div class="card last" id="last" hidden>
       <span class="muted">Continuar de onde parou:</span> <a id="last-link" class="btn btn-primary btn-sm" href="#"></a>
     </div>
+    <p class="cad"><a href="/caderno">Meu caderno: grifos e notas</a></p>
     {["AT", "NT"].map((t) => (
       <section class="testament">
         <h2>{t === "AT" ? "Antigo Testamento" : "Novo Testamento"}</h2>
@@ -40,6 +41,8 @@ const groups = Object.keys(GROUPS) as GroupId[];
   .page { padding-top: 40px; padding-bottom: 72px; }
   h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); }
   .last { padding: 14px 18px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; max-width: 560px; margin: 0 auto 32px; }
+  .cad { text-align: center; }
+  .cad a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-ink); text-underline-offset: 3px; }
   .testament { margin-top: 36px; }
   .testament > h2 { font-size: 2.2rem; margin-bottom: 8px; }
   .grp h3 { font-family: var(--sans); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-ink); margin: 24px 0 10px; }

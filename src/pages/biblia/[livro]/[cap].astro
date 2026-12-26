@@ -3,6 +3,7 @@ import Base from "../../../layouts/Base.astro";
 import Icon from "../../../components/Icon.astro";
 import { BOOKS, chapterText, type Book } from "../../../data/books";
 import { getEstudo } from "../../../data/estudos";
+import { ligarPalavras } from "../../../data/ancoras";
 import Study from "../../../components/Study.astro";
 
 export function getStaticPaths() {
@@ -21,6 +22,13 @@ const next = ch < book.chapters ? { href: `/biblia/${book.slug}/${ch + 1}`, labe
 const title = book.chapters === 1 ? book.name : `${book.name} ${ch}`;
 const first = verses[0];
 const estudo = getEstudo(book.slug, ch);
+const trechos = estudo ? ligarPalavras(`${book.slug}/${ch}`, verses, estudo.palavras) : verses.map((v) => [v]);
+// Cada explicação aparece logo depois do último versículo do trecho que ela explica.
+const fimDe = new Map<number, { i: number; titulo: string; ref: string }[]>();
+estudo?.secoes.forEach((s, i) => {
+  const fim = Math.min(+s.ref.match(/\d+$/)![0], verses.length);
+  fimDe.set(fim, [...(fimDe.get(fim) ?? []), { i, titulo: s.titulo, ref: s.ref }]);
+});
 const clip = (t: string, n: number) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t);
 const description = estudo
   ? clip(`${title}: ${estudo.resumo} Leia o texto e o estudo com contexto, palavras no original e reflexão.`, 158)
@@ -42,6 +50,8 @@ const key = `${book.slug}/${ch}`;
         {Array.from({ length: book.chapters }, (_, i) => <option value={i + 1} selected={i + 1 === ch}>{book.name} {i + 1}</option>)}
       </select>
       <div class="tools">
+        <button class="icon-btn" id="ouvir" type="button" aria-label="Ouvir o capítulo" hidden><Icon name="volume" size={20} /></button>
+        {estudo && <button class="icon-btn" id="ajuda" type="button" aria-pressed="true" aria-label="Mostrar explicações no texto"><Icon name="sparkles" size={20} /></button>}
         <button class="icon-btn" id="font-dec" type="button" aria-label="Diminuir letra"><span class="a-sm">A</span></button>
         <button class="icon-btn" id="font-inc" type="button" aria-label="Aumentar letra"><span class="a-lg">A</span></button>
       </div>
@@ -54,10 +64,14 @@ const key = `${book.slug}/${ch}`;
       <h1>{book.name} <span>{ch}</span></h1>
       <p class="muted sub">{book.theme} · <a href={`/livro/${book.slug}`}>Sobre o livro</a></p>
       {estudo && <a class="btn btn-sm study-jump" href="#estudo"><Icon name="sparkles" size={16} /> Ver estudo do capítulo</a>}
+      {estudo && <p class="dica muted">Toque nas palavras sublinhadas para ver o original.</p>}
     </header>
     <div class="text" id="text">
-      {verses.map((v, i) => (
-        <p class="v" id={`v${i + 1}`} data-v={i + 1} tabindex="0"><sup>{i + 1}</sup>{v}</p>
+      {trechos.map((ts, i) => (
+        <Fragment>
+          <p class="v" id={`v${i + 1}`} data-v={i + 1} tabindex="0"><sup>{i + 1}</sup>{ts.map((t) => typeof t === "string" ? t : <a class="w" href={`#palavra-${t.i}`}>{t.t}</a>)}</p>
+          {fimDe.get(i + 1)?.map((s) => <a class="ent" href={`#secao-${s.i}`}><Icon name="sparkles" size={15} /><span>Entenda os versículos {s.ref}: <b>{s.titulo}</b></span></a>)}
+        </Fragment>
       ))}
     </div>
 
@@ -76,10 +90,32 @@ const key = `${book.slug}/${ch}`;
 
   <div class="vbar card" id="vbar" hidden role="toolbar" aria-label="Ações do versículo">
     <span id="vbar-ref" class="vref"></span>
-    <button class="btn btn-sm" id="vb-hl" type="button"><Icon name="highlighter" size={16} /> Grifar</button>
-    <button class="btn btn-sm" id="vb-copy" type="button"><Icon name="copy" size={16} /> Copiar</button>
-    <button class="btn btn-sm" id="vb-share" type="button"><Icon name="share" size={16} /> Enviar</button>
+    <button id="vb-hl" type="button"><Icon name="highlighter" size={20} /><span>Grifar</span></button>
+    <button id="vb-nota" type="button"><Icon name="note" size={20} /><span>Anotar</span></button>
+    <button id="vb-ouvir" type="button" hidden><Icon name="volume" size={20} /><span>Ouvir</span></button>
+    <button id="vb-copy" type="button"><Icon name="copy" size={20} /><span>Copiar</span></button>
+    <button id="vb-share" type="button"><Icon name="share" size={20} /><span>Enviar</span></button>
   </div>
+
+  <div class="player card" id="player" hidden role="region" aria-label="Leitura em voz alta">
+    <button class="icon-btn" id="pl-ant" type="button" aria-label="Versículo anterior"><Icon name="left" size={20} /></button>
+    <button class="icon-btn pl-play" id="pl-play" type="button" aria-label="Ouvir"><span class="i-play"><Icon name="play" size={20} /></span><span class="i-pause"><Icon name="pause" size={20} /></span></button>
+    <button class="icon-btn" id="pl-prox" type="button" aria-label="Próximo versículo"><Icon name="right" size={20} /></button>
+    <span class="pl-txt" id="pl-txt"></span>
+    <button class="pl-ritmo" id="pl-ritmo" type="button" aria-label="Velocidade: normal">1×</button>
+    <button class="icon-btn" id="pl-x" type="button" aria-label="Fechar leitura"><Icon name="x" size={18} /></button>
+  </div>
+
+  <dialog class="folha" id="dlg-palavra" aria-label="Palavra no original">
+    <div id="palavra-corpo"></div>
+    <form method="dialog"><button class="btn btn-primary">Continuar lendo</button></form>
+  </dialog>
+  <dialog class="folha" id="dlg-nota" aria-labelledby="nota-ref">
+    <h2 id="nota-ref"></h2>
+    <label for="nota-txt">Sua nota</label>
+    <textarea id="nota-txt" class="input" rows="5" maxlength="2000"></textarea>
+    <div class="folha-btns"><button class="btn btn-primary" id="nota-ok" type="button">Salvar nota</button><button class="btn" id="nota-x" type="button">Cancelar</button></div>
+  </dialog>
 </Base>
 
 <style>
@@ -106,13 +142,53 @@ const key = `${book.slug}/${ch}`;
   .done { display: flex; justify-content: center; margin-top: 40px; }
   .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
   .credit { margin-top: 36px; font-size: .8rem; text-align: center; }
-  .vbar { position: fixed; left: 50%; transform: translateX(-50%); bottom: 88px; z-index: 50; display: flex; gap: 6px; align-items: center; padding: 8px; border-radius: 999px; flex-wrap: nowrap; max-width: calc(100vw - 24px); overflow-x: auto; }
-  .vref { font-weight: 600; font-size: .85rem; padding: 0 8px; white-space: nowrap; }
-  @media (min-width: 1024px) { .vbar { bottom: 28px; } }
+  .dica { font-size: .88rem; margin-top: 10px; }
+  :global(.no-js) .dica { display: none; }
+  .w { color: inherit; text-decoration: underline dotted var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .w:hover { background: var(--accent-soft); }
+  .ent { display: flex; gap: 8px; align-items: center; min-height: 44px; margin: 2px 0 14px; padding: 8px 0; font-family: var(--sans); font-size: .9rem; line-height: 1.4; color: var(--accent-ink); text-decoration: none; }
+  .ent :global(svg) { flex: none; }
+  .ent:hover b { text-decoration: underline; text-underline-offset: 3px; }
+  .ent b { font-weight: 600; }
+  .text :global(.ent-txt) { margin: -8px 0 20px; padding: 14px 16px; background: var(--bg-soft); border-radius: 12px; font-family: var(--sans); font-size: 1rem; line-height: 1.65; }
+  .text.limpo .ent, .text.limpo :global(.ent-txt) { display: none; }
+  .text.limpo .w { text-decoration: none; }
+  #ajuda[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent-soft); }
+  .v.nota::after { content: "nota"; font-family: var(--sans); font-size: .68rem; font-weight: 600; color: var(--accent-ink); background: var(--accent-soft); border-radius: 6px; padding: 2px 6px; margin-left: 8px; vertical-align: middle; }
+  .v.falando { background: var(--accent-soft); }
+  .vbar, .player { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(80px + env(safe-area-inset-bottom)); z-index: 50; width: min(440px, calc(100vw - 24px)); }
+  .vbar { display: flex; flex-wrap: wrap; padding: 10px 8px 6px; }
+  .vbar[hidden], .player[hidden], .vbar button[hidden], .icon-btn[hidden] { display: none; }
+  .vref { flex: 0 0 100%; font-weight: 600; font-size: .85rem; padding: 0 8px 4px; }
+  .vbar button { flex: 1 1 18%; min-width: 0; padding: 0; min-height: 52px; border: 0; background: none; color: var(--fg); font: 500 .75rem var(--sans); display: grid; justify-items: center; align-content: center; gap: 4px; cursor: pointer; border-radius: 10px; }
+  .vbar button:hover { background: var(--bg-soft); }
+  .player { display: flex; align-items: center; gap: 2px; padding: 8px; }
+  .player .icon-btn { width: 44px; height: 44px; flex: none; }
+  .pl-play { background: var(--primary) !important; color: var(--primary-fg) !important; }
+  .pl-play span { display: grid; }
+  .pl-play .i-pause, .player.tocando .i-play { display: none; }
+  .player.tocando .i-pause { display: grid; }
+  .pl-txt { flex: 1; min-width: 0; font-size: .85rem; padding-left: 6px; }
+  .pl-txt :global(a) { color: var(--accent-ink); }
+  .pl-ritmo { min-width: 48px; height: 44px; border: 0; background: none; color: var(--fg); font: 600 .85rem var(--sans); cursor: pointer; border-radius: 10px; }
+  .folha { width: min(560px, 100vw); max-width: 100vw; max-height: 80svh; overflow: auto; margin: auto auto 0; padding: 24px 22px calc(22px + env(safe-area-inset-bottom)); border: 0; border-radius: 20px 20px 0 0; background: var(--card); color: var(--fg); }
+  .folha::backdrop { background: rgb(20 12 6 / .45); }
+  .folha form, .folha-btns { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .folha h2 { font-size: 1.7rem; margin-bottom: 12px; }
+  .folha label { display: block; font-size: .85rem; margin-bottom: 6px; color: var(--muted); }
+  .folha textarea { width: 100%; font-family: var(--sans); font-size: 1rem; line-height: 1.5; resize: vertical; }
+  .folha :global(.pt) { display: block; color: var(--muted); }
+  .folha :global(.orig) { display: block; font-family: var(--serif); font-style: italic; font-size: 2.2rem; line-height: 1.2; color: var(--primary); margin: 4px 0; }
+  .folha :global(.lang) { margin: 0; font-size: .85rem; color: var(--muted); }
+  .folha :global(dd) { margin: 14px 0 0; font-size: 1.05rem; line-height: 1.6; }
+  :global(body:has(.vbar:not([hidden]), .player:not([hidden])) .toast) { bottom: calc(190px + env(safe-area-inset-bottom)); }
+  @media (min-width: 720px) { .folha { margin: auto; border-radius: 20px; } }
+  @media (min-width: 1024px) { .vbar, .player { bottom: 28px; } }
 </style>
 
 <script>
   import { toast, store } from "../../../lib/toast";
+  import { criarLeitor, temVoz } from "../../../lib/ouvir";
 
   const article = document.querySelector<HTMLElement>(".reader")!;
   const key = article.dataset.key!;
@@ -124,7 +200,7 @@ const key = `${book.slug}/${ch}`;
   const sel = document.getElementById("ch-select") as HTMLSelectElement;
   sel.addEventListener("change", () => (location.href = `/biblia/${slug}/${sel.value}`));
   document.addEventListener("keydown", (e) => {
-    if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement || document.querySelector("dialog[open]") || e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.key === "ArrowLeft") (document.getElementById("prev-link") as HTMLAnchorElement | null)?.click();
     if (e.key === "ArrowRight") (document.getElementById("next-link") as HTMLAnchorElement | null)?.click();
   });
@@ -168,25 +244,31 @@ const key = `${book.slug}/${ch}`;
   const verseText = (v: HTMLElement) => v.textContent!.replace(/^\d+/, "").trim();
   const ref = (v: HTMLElement) => `${bookName} ${ch}:${v.dataset.v}`;
 
+  // Notas
+  const notas = store.get<Record<string, Record<string, string>>>("b66:notas", {});
+  verses.forEach((v) => v.classList.toggle("nota", !!notas[key]?.[v.dataset.v!]));
+
   function select(v: HTMLElement | null) {
     current?.classList.remove("sel");
     current = v === current ? null : v;
     if (!current) { bar.hidden = true; return; }
     current.classList.add("sel");
     document.getElementById("vbar-ref")!.textContent = ref(current);
-    hlBtn.lastChild!.textContent = current.classList.contains("hl") ? " Tirar grifo" : " Grifar";
+    hlBtn.querySelector("span")!.textContent = current.classList.contains("hl") ? "Tirar" : "Grifar";
+    document.querySelector("#vb-nota span")!.textContent = notas[key]?.[current.dataset.v!] ? "Ver nota" : "Anotar";
     bar.hidden = false;
   }
+
   verses.forEach((v) => {
     v.addEventListener("click", () => select(v));
-    v.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(v); } });
+    v.addEventListener("keydown", (e) => { if (e.target === v && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(v); } });
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") select(null); });
 
   hlBtn.addEventListener("click", () => {
     if (!current) return;
     const n = +current.dataset.v!;
-    if (current.classList.toggle("hl")) mine.add(n); else mine.delete(n);
+    if (current.classList.toggle("hl")) { mine.add(n); toast("Grifado. Está no seu caderno."); } else mine.delete(n);
     if (mine.size) hl[key] = [...mine].sort((a, b) => a - b); else delete hl[key];
     store.set("b66:hl", hl);
     select(null);
@@ -206,4 +288,119 @@ const key = `${book.slug}/${ch}`;
       try { await navigator.clipboard.writeText(`${text}\n${url}`); toast("Link do versículo copiado"); } catch { toast("Não foi possível copiar"); }
     }
   });
+
+  // Janelas: tocar fora fecha
+  const abrir = (d: HTMLDialogElement) => { d.showModal(); d.scrollTop = 0; };
+  document.querySelectorAll<HTMLDialogElement>("dialog.folha").forEach((d) => d.addEventListener("click", (e) => { if (e.target === d) d.close(); }));
+
+  const dlgNota = document.getElementById("dlg-nota") as HTMLDialogElement;
+  const notaTxt = document.getElementById("nota-txt") as HTMLTextAreaElement;
+  let notaDe: HTMLElement | null = null;
+  document.getElementById("vb-nota")!.addEventListener("click", () => {
+    if (!current) return;
+    notaDe = current;
+    document.getElementById("nota-ref")!.textContent = ref(notaDe);
+    notaTxt.value = notas[key]?.[notaDe.dataset.v!] ?? "";
+    select(null);
+    abrir(dlgNota);
+    notaTxt.focus();
+  });
+  document.getElementById("nota-x")!.addEventListener("click", () => dlgNota.close());
+  document.getElementById("nota-ok")!.addEventListener("click", () => {
+    const n = notaDe!.dataset.v!, txt = notaTxt.value.trim();
+    const cap = (notas[key] ??= {});
+    if (txt) cap[n] = txt; else delete cap[n];
+    if (!Object.keys(cap).length) delete notas[key];
+    store.set("b66:notas", notas);
+    notaDe!.classList.toggle("nota", !!txt);
+    dlgNota.close();
+    toast(txt ? "Nota salva no seu caderno" : "Nota apagada");
+  });
+
+  // Palavra no original: usa o que já está escrito no estudo, mais abaixo na página
+  const dlgPalavra = document.getElementById("dlg-palavra") as HTMLDialogElement;
+  document.querySelectorAll<HTMLAnchorElement>(".w").forEach((a) => a.addEventListener("click", (e) => {
+    e.preventDefault(); e.stopPropagation();
+    const nos = document.querySelector(a.hash)!.cloneNode(true).childNodes;
+    document.getElementById("palavra-corpo")!.replaceChildren(...nos);
+    // Quando esta tradução usa outro termo, mostra os dois
+    const pt = document.querySelector("#palavra-corpo .pt")!, termo = pt.textContent!.replace(/[“”]/g, ""), aqui = a.textContent!;
+    if (!termo.toLowerCase().split(" / ").includes(aqui.toLowerCase())) pt.textContent = `“${aqui}” neste texto, “${termo}” no estudo`;
+    select(null);
+    abrir(dlgPalavra);
+  }));
+
+  // Explicação no meio do texto
+  const texto = document.getElementById("text")!;
+  document.querySelectorAll<HTMLAnchorElement>(".ent").forEach((a) => {
+    a.setAttribute("role", "button"); a.setAttribute("aria-expanded", "false");
+    const alternar = (e: Event) => {
+      e.preventDefault();
+      const aberto = a.nextElementSibling?.classList.contains("ent-txt") ? a.nextElementSibling : null;
+      if (aberto) aberto.remove();
+      else {
+        const p = document.createElement("p");
+        p.className = "ent-txt";
+        p.textContent = document.querySelector(`${a.hash} p`)!.textContent;
+        a.after(p);
+      }
+      a.setAttribute("aria-expanded", String(!aberto));
+    };
+    a.addEventListener("click", alternar);
+    a.addEventListener("keydown", (e) => { if (e.key === " ") alternar(e); });
+  });
+  const ajuda = document.getElementById("ajuda");
+  const pintarAjuda = (on: boolean) => { texto.classList.toggle("limpo", !on); ajuda?.setAttribute("aria-pressed", String(on)); };
+  if (ajuda) {
+    pintarAjuda(store.get("b66:ajuda", true));
+    ajuda.addEventListener("click", () => {
+      const on = texto.classList.contains("limpo");
+      pintarAjuda(on); store.set("b66:ajuda", on);
+      toast(on ? "Explicações no texto" : "Só o texto bíblico");
+    });
+  }
+
+  // Ouvir
+  if (temVoz) {
+    const player = document.getElementById("player")!;
+    const txt = document.getElementById("pl-txt")!, play = document.getElementById("pl-play")!, rit = document.getElementById("pl-ritmo")!;
+    const mostrar = (n: number, tocando: boolean) => {
+      player.classList.toggle("tocando", tocando);
+      play.setAttribute("aria-label", tocando ? "Pausar" : "Ouvir");
+      txt.textContent = `Versículo ${n + 1}`;
+      verses.forEach((v, i) => v.classList.toggle("falando", i === n));
+      const r = verses[n].getBoundingClientRect();
+      if (r.top < 130 || r.bottom > innerHeight - 170)
+        verses[n].scrollIntoView({ block: r.height > innerHeight - 300 ? "start" : "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    };
+    const leitor = criarLeitor({
+      textos: verses.map(verseText),
+      aoMudar: mostrar,
+      aoErro: toast,
+      aoFim: () => {
+        player.classList.remove("tocando");
+        play.setAttribute("aria-label", "Ouvir de novo");
+        verses.forEach((v) => v.classList.remove("falando"));
+        const prox = document.getElementById("next-link") as HTMLAnchorElement | null;
+        txt.textContent = "Fim do capítulo.";
+        if (prox) { const a = document.createElement("a"); a.href = prox.pathname + "#ouvir"; a.textContent = `Ir para ${prox.textContent!.trim()}`; txt.append(" ", a); }
+      },
+    });
+    const abrirPlayer = (n: number) => { select(null); player.hidden = false; leitor.tocar(n); };
+    const b = document.getElementById("ouvir")!, vb = document.getElementById("vb-ouvir")!;
+    b.hidden = vb.hidden = false;
+    b.addEventListener("click", () => { if (player.hidden) abrirPlayer(0); else leitor.alternar(); });
+    vb.addEventListener("click", () => { if (current) abrirPlayer(+current.dataset.v! - 1); });
+    play.addEventListener("click", leitor.alternar);
+    document.getElementById("pl-ant")!.addEventListener("click", () => leitor.pular(-1));
+    document.getElementById("pl-prox")!.addEventListener("click", () => leitor.pular(1));
+    document.getElementById("pl-x")!.addEventListener("click", () => { leitor.parar(); player.hidden = true; verses.forEach((v) => v.classList.remove("falando")); });
+    const RITMOS = [1, 1.25, 1.5, 0.8];
+    let r = Math.max(0, RITMOS.indexOf(store.get("b66:ritmo", 1)));
+    const pintarRitmo = () => { const s = String(RITMOS[r]).replace(".", ","); rit.textContent = `${s}×`; rit.setAttribute("aria-label", `Velocidade: ${s}`); leitor.ritmo(RITMOS[r]); };
+    pintarRitmo();
+    rit.addEventListener("click", () => { r = (r + 1) % RITMOS.length; store.set("b66:ritmo", RITMOS[r]); pintarRitmo(); });
+    // Vindo do capítulo anterior: o navegador só deixa falar depois de um toque
+    if (location.hash === "#ouvir") { player.hidden = false; txt.textContent = "Toque para ouvir"; }
+  }
 </script>

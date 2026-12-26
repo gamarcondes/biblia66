@@ -17,8 +17,8 @@ const firstVerse = (ref: string) => ref.match(/\d+/)?.[0];
 
   <h3 class="h3">Passo a passo</h3>
   <ol class="secs">
-    {e.secoes.map((s) => (
-      <li>
+    {e.secoes.map((s, i) => (
+      <li id={`secao-${i}`}>
         <a class="vref" href={`#v${firstVerse(s.ref)}`}>v. {s.ref}</a>
         <h4>{s.titulo}</h4>
         <p>{s.texto}</p>
@@ -28,8 +28,8 @@ const firstVerse = (ref: string) => ref.match(/\d+/)?.[0];
 
   <h3 class="h3">Palavras no original</h3>
   <dl class="words">
-    {e.palavras.map((w) => (
-      <div>
+    {e.palavras.map((w, i) => (
+      <div id={`palavra-${i}`}>
         <dt><span class="pt">“{w.termo}”</span> <span class="orig">{w.original}</span> <span class="lang">{w.lingua}</span></dt>
         <dd>{w.significado}</dd>
       </div>
@@ -60,6 +60,7 @@ const firstVerse = (ref: string) => ref.match(/\d+/)?.[0];
   .h3 { font-size: 1.7rem; margin: 36px 0 14px; }
   .secs { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
   .secs li { padding: 16px 18px; border-left: 3px solid var(--accent); background: var(--bg-soft); border-radius: 0 12px 12px 0; }
+  .secs li, .words div { scroll-margin-top: 140px; }
   .vref { font-size: .78rem; font-weight: 600; color: var(--accent-ink); text-decoration: none; }
   .secs h4 { font-family: var(--serif); font-size: 1.35rem; margin: 2px 0 4px; }
   .words { display: grid; gap: 10px; margin: 0; }
