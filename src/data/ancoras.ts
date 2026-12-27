@@ -79,6 +79,12 @@ genesis/49|derradeiros|1|últimos dias
 genesis/49|Pastor|24|o Pastor, e a Pedra de Israel
 genesis/50|embalsamar|2|embalsamassem
 genesis/50|tornou|20|encaminhou para o bem
+exodo/5|Senhor|22|Senhor, por que
+exodo/12|levedura|19|levedura
+exodo/19|trombeta|16|trombeta
+exodo/21|resgate|30|resgate
+exodo/38|bases|27|bases do santuário
+exodo/40|testemunho|20|testemunho
 joao/1|Verbo|1|Palavra
 joao/1|graça|14|graça e de verdade
 joao/1|Pedro|42|Cefas

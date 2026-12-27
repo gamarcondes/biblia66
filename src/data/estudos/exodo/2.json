@@ -1,0 +1,88 @@
+{
+  "resumo": "Uma mãe da tribo de Levi esconde o filho por três meses e depois o coloca em uma cesta no rio. A filha do faraó o encontra, tem compaixão e o adota, e a própria mãe do menino é paga para criá-lo. Adulto, Moisés mata um egípcio que feria um hebreu e precisa fugir para Midiã. Ali defende sete moças junto a um poço, casa-se com Zípora e vive como estrangeiro. Enquanto isso, Israel clama, e Deus ouve, lembra, vê e conhece.",
+  "contexto": "Contos do Oriente antigo falam de reis salvos das águas quando bebês, como Sargão de Acade. Aqui a direção é outra: o menino sai do palácio para se identificar com escravos. Midiã ficava provavelmente a leste do golfo de Ácaba, e os midianitas descendiam de Abraão por Quetura (Gn 25.2).",
+  "cronologia": "Durante a opressão no Egito. Segundo Atos 7.23–30, Moisés tinha cerca de quarenta anos quando fugiu e passou outros quarenta em Midiã.",
+  "secoes": [
+    {
+      "ref": "1–4",
+      "titulo": "A cesta no rio",
+      "texto": "A mãe vê que o filho era belo e o esconde. Quando já não consegue, prepara 'uma cesta de juncos', veda-a com piche e betume e a coloca na beira do rio. A irmã fica de longe, observando. A mãe obedece à ordem de um jeito inesperado: põe o menino no rio, mas dentro de uma pequena arca."
+    },
+    {
+      "ref": "5–10",
+      "titulo": "A filha do faraó",
+      "texto": "A princesa abre a cesta, vê o menino chorar e tem compaixão. A irmã oferece uma ama, e a mãe recebe o próprio filho de volta, com salário. Quem salva o libertador são mulheres: as parteiras, a mãe, a irmã e a filha do próprio opressor. A princesa lhe dá o nome de Moisés: 'Porque das águas o tirei'."
+    },
+    {
+      "ref": "11–15",
+      "titulo": "Justiça com as próprias mãos",
+      "texto": "Moisés vê um egípcio ferir um hebreu, olha para todos os lados, mata o egípcio e o esconde na areia. No dia seguinte, um hebreu pergunta: 'Quem te pôs a ti por príncipe e juiz sobre nós?'. O desejo era justo, mas o tempo e o modo não eram os de Deus. Ele foge para Midiã."
+    },
+    {
+      "ref": "16–22",
+      "titulo": "Estrangeiro em Midiã",
+      "texto": "Junto a um poço, Moisés defende as filhas do sacerdote e dá água ao rebanho. Continua sendo alguém que defende os fracos. Casa-se com Zípora e chama o filho de Gérson, dizendo: 'Peregrino sou em terra alheia'."
+    },
+    {
+      "ref": "23–25",
+      "titulo": "Deus ouviu",
+      "texto": "O rei morre, mas a escravidão continua. Israel geme e clama. Então vêm quatro ações de Deus: 'ouviu Deus o gemido deles', lembrou-se do pacto, olhou os filhos de Israel e os reconheceu. Nada parece mudar na terra, mas no céu a libertação já começou."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "cesta",
+      "original": "tebah",
+      "lingua": "hebraico",
+      "significado": "A mesma palavra usada para a arca de Noé, e só nesses dois relatos. Nos dois, Deus salva pela água, por meio de uma arca vedada, aquele que vai começar um povo novo."
+    },
+    {
+      "termo": "Moisés",
+      "original": "Mosheh",
+      "lingua": "hebraico",
+      "significado": "Soa como o verbo hebraico mashah, 'tirar para fora'. No egípcio, um nome parecido significa 'filho'. Aquele que foi tirado das águas vai tirar o povo pelas águas."
+    },
+    {
+      "termo": "Gérson",
+      "original": "Gershom",
+      "lingua": "hebraico",
+      "significado": "Soa como 'estrangeiro ali' (ger sham). O nome conta a dor de Moisés, sem lugar no Egito nem em Israel."
+    },
+    {
+      "termo": "pacto",
+      "original": "berit",
+      "lingua": "hebraico",
+      "significado": "Aliança, compromisso solene. Deus age porque prometeu a Abraão, Isaque e Jacó, e não porque Israel merecia."
+    },
+    {
+      "termo": "lembrou-se",
+      "original": "zakar",
+      "lingua": "hebraico",
+      "significado": "Na Bíblia, quando Deus 'se lembra', Ele não recupera algo esquecido: começa a agir em favor de alguém."
+    }
+  ],
+  "cristo": "Moisés é rejeitado pelos seus na primeira vez ('Quem te pôs por príncipe?') e volta depois como libertador. Estêvão usa isso para falar de Jesus, rejeitado pelo próprio povo e feito por Deus Senhor e Salvador (At 7.35–37, 51–52). Moisés deixou o palácio para sofrer com escravos (Hb 11.24–26); Jesus deixou a glória para se fazer servo.",
+  "conexoes": [
+    {
+      "ref": "Hebreus 11.23–27",
+      "texto": "A fé dos pais de Moisés e a escolha dele de sofrer com o povo de Deus."
+    },
+    {
+      "ref": "Atos 7.20–29",
+      "texto": "Estêvão conta a juventude de Moisés."
+    },
+    {
+      "ref": "Gênesis 6.14",
+      "texto": "Noé também é salvo em uma arca vedada com betume."
+    },
+    {
+      "ref": "Salmo 34.17",
+      "texto": "O SENHOR ouve quando os justos clamam."
+    }
+  ],
+  "reflexao": [
+    "A mãe de Moisés fez o que podia e entregou o resto a Deus. O que você precisa colocar na 'cesta' hoje?",
+    "Moisés quis fazer justiça do próprio jeito e perdeu quarenta anos no deserto, ou será que ganhou? Como Deus usa os tempos de espera?",
+    "Deus ouviu, lembrou, viu e conheceu. Qual desses quatro verbos você mais precisa hoje?"
+  ]
+}

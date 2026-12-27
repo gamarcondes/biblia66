@@ -1,0 +1,99 @@
+{
+  "resumo": "Deus fala ao povo os Dez Mandamentos. Começa pela graça: 'Eu sou o SENHOR teu Deus, que te tirei da terra do Egito'. Os primeiros mandamentos tratam do amor a Deus, e os seguintes, do amor ao próximo. O povo treme e pede que Moisés fale em lugar de Deus. Moisés explica que o temor é para que não pequem. O capítulo termina com instruções sobre altares simples.",
+  "contexto": "Em hebraico, são chamados 'as dez palavras' (Êx 34.28). Outros povos tinham leis, como o Código de Hamurábi, mas aqui a lei vem do próprio Deus que libertou, e trata também do coração, ao proibir a cobiça.",
+  "cronologia": "No Sinai, no terceiro mês depois da saída do Egito.",
+  "secoes": [
+    {
+      "ref": "1–2",
+      "titulo": "Antes da lei, a graça",
+      "texto": "A primeira frase não é ordem, é lembrança: 'te tirei da terra do Egito, de casa de servos'. Os mandamentos não são a escada para sair do Egito. São o jeito de viver de quem já saiu."
+    },
+    {
+      "ref": "3–11",
+      "titulo": "Amar a Deus",
+      "texto": "Um só Deus, sem imagens, com o nome dele honrado e um dia de repouso. Ídolos reduzem Deus a algo que se controla. O repouso alcança o filho, o servo, o estrangeiro e até o animal: ninguém deve ser tratado como o Egito tratou Israel."
+    },
+    {
+      "ref": "12–17",
+      "titulo": "Amar o próximo",
+      "texto": "Honrar pai e mãe, proteger a vida, o casamento, os bens e a verdade. O último, 'não cobiçarás', entra onde nenhum juiz enxerga: o desejo. Quase todos os outros começam a ser quebrados ali."
+    },
+    {
+      "ref": "18–21",
+      "titulo": "Medo e temor",
+      "texto": "O povo treme e fica longe: 'não fale Deus conosco, para que não morramos'. Moisés responde 'Não temais' e, na mesma frase, fala do temor de Deus. Um medo afasta; o outro guarda do pecado. O povo se afasta, e Moisés se aproxima."
+    },
+    {
+      "ref": "22–26",
+      "titulo": "Um altar simples",
+      "texto": "Nada de deuses de prata e ouro. O altar é de terra ou de pedras sem lavrar. Não é a obra humana que impressiona Deus: Ele promete 'virei a ti, e te abençoarei'."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "imagem",
+      "original": "pesel",
+      "lingua": "hebraico",
+      "significado": "Figura esculpida para adoração. Deus já fez a sua imagem no mundo: o ser humano (Gn 1.27)."
+    },
+    {
+      "termo": "zeloso",
+      "original": "qanna’",
+      "lingua": "hebraico",
+      "significado": "O zelo de quem ama e não aceita dividir a aliança, como em um casamento. Não é ciúme mesquinho."
+    },
+    {
+      "termo": "em vão",
+      "original": "lashav’",
+      "lingua": "hebraico",
+      "significado": "De modo vazio ou falso. Inclui usar o nome de Deus para mentir, manipular ou dar peso ao que Ele não disse."
+    },
+    {
+      "termo": "repouso",
+      "original": "shabbat",
+      "lingua": "hebraico",
+      "significado": "Parar. O descanso imita Deus na criação e lembra a libertação (Dt 5.15)."
+    },
+    {
+      "termo": "homicídio",
+      "original": "ratsach",
+      "lingua": "hebraico",
+      "significado": "Matar de forma ilegítima uma pessoa. O verbo é mais específico que 'matar' em geral."
+    },
+    {
+      "termo": "cobiçarás",
+      "original": "chamad",
+      "lingua": "hebraico",
+      "significado": "Desejar a ponto de querer tomar o que é do outro. O mandamento alcança o coração."
+    }
+  ],
+  "cristo": "Jesus resume os mandamentos em amar a Deus e ao próximo (Mt 22.37–40), e no Sermão do Monte vai até a raiz: a ira por trás do homicídio, o olhar por trás do adultério (Mt 5.21–28). Ele é o único que os cumpriu por inteiro. A lei mostra a nossa necessidade; Cristo dá o perdão e escreve a lei no coração pelo Espírito.",
+  "conexoes": [
+    {
+      "ref": "Mateus 22.37–40",
+      "texto": "O resumo da lei: amar a Deus e ao próximo."
+    },
+    {
+      "ref": "Mateus 5.17–28",
+      "texto": "Jesus aprofunda os mandamentos."
+    },
+    {
+      "ref": "Romanos 13.8–10",
+      "texto": "O amor é o cumprimento da lei."
+    },
+    {
+      "ref": "Deuteronômio 5.6–21",
+      "texto": "Os mandamentos repetidos à nova geração."
+    },
+    {
+      "ref": "Jeremias 31.33",
+      "texto": "A lei escrita no coração."
+    }
+  ],
+  "debate": "Os cristãos concordam que são dez, mas dividem a lista de formas diferentes. Católicos e luteranos juntam os deuses alheios e as imagens em um mandamento e separam a cobiça em dois; a maioria dos evangélicos e os ortodoxos separam os dois primeiros. Também há visões diferentes sobre o sábado: para muitos, ele se cumpre em Cristo e no domingo; para outros, como os adventistas, continua no sétimo dia.",
+  "reflexao": [
+    "Você tem lido os mandamentos como escada para Deus ou como resposta ao Deus que já salvou?",
+    "Que coisa boa ocupa em você um lugar que é só de Deus?",
+    "Qual mandamento fica mais difícil quando Jesus o leva até o coração?"
+  ]
+}
