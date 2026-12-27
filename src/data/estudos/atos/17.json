@@ -1,0 +1,93 @@
+{
+  "resumo": "Em Tessalônica, muitos creem, mas um tumulto obriga Paulo a fugir de noite. Em Bereia, os ouvintes examinam as Escrituras todo dia para ver se é verdade. Em Atenas, Paulo se incomoda com a cidade cheia de ídolos e é levado ao areópago. Ali fala do 'Deus desconhecido', criador de tudo, que não está longe de ninguém e que ressuscitou Jesus. Uns zombam, outros adiam, alguns creem.",
+  "contexto": "Epicureus buscavam uma vida tranquila, sem medo dos deuses nem da morte. Estoicos valorizavam a razão e o domínio de si, e viam a divindade em tudo. O areópago era uma colina e também o conselho que se reunia ligado a ela. Escritores antigos mencionam altares a deuses desconhecidos em Atenas.",
+  "cronologia": "Segunda viagem missionária, por volta de 50 a 51 d.C.",
+  "secoes": [
+    {
+      "ref": "1–9",
+      "titulo": "Tessalônica",
+      "texto": "Por três sábados, Paulo argumenta com as Escrituras: 'era necessário que o Cristo morresse, e ressuscitasse'. A acusação que fazem aos cristãos diz mais do que queria: eles têm perturbado o mundo e dizem 'que há outro rei, chamado Jesus'."
+    },
+    {
+      "ref": "10–15",
+      "titulo": "Os nobres de Bereia",
+      "texto": "Eles recebem a palavra com boa vontade e conferem tudo, 'examinando a cada dia as escrituras'. Mente aberta e Bíblia aberta andam juntas. Lucas os chama de nobres por isso. Nem um apóstolo está acima da Escritura."
+    },
+    {
+      "ref": "16–21",
+      "titulo": "Atenas cheia de ídolos",
+      "texto": "Paulo vê a arte mais famosa do mundo, e 'seu espírito se incomodava'. Ele não quebra estátuas: conversa na sinagoga e na praça. Os filósofos o chamam de tagarela, mas querem ouvir, porque gostam de novidade."
+    },
+    {
+      "ref": "22–31",
+      "titulo": "O Deus desconhecido",
+      "texto": "Paulo começa por onde eles estão: 'vejo em tudo como vós sois muito religiosos'. Cita um altar e poetas deles, não profetas. Deus não mora em templos nem precisa de nós; Ele dá vida, respiração e tudo. E agora chama todos ao arrependimento, porque ressuscitou o homem que vai julgar o mundo."
+    },
+    {
+      "ref": "32–34",
+      "titulo": "Três respostas",
+      "texto": "Ao ouvir de ressurreição, uns zombam, outros dizem 'na próxima vez', e alguns creem. Dois nomes ficam: Dionísio, membro do conselho, e Dâmaris. O resultado é pequeno, mas é real."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "examinando",
+      "original": "anakrinō",
+      "lingua": "grego",
+      "significado": "Investigar com cuidado, como em um tribunal. É o que os bereanos fizeram com a pregação de Paulo."
+    },
+    {
+      "termo": "tagarela",
+      "original": "spermologos",
+      "lingua": "grego",
+      "significado": "'Catador de sementes', como um passarinho. Alguém que junta ideias soltas dos outros."
+    },
+    {
+      "termo": "areópago",
+      "original": "Areios pagos",
+      "lingua": "grego",
+      "significado": "'Colina de Ares', o deus da guerra. O conselho com esse nome cuidava de religião e costumes."
+    },
+    {
+      "termo": "muito religiosos",
+      "original": "deisidaimonesteros",
+      "lingua": "grego",
+      "significado": "Pode ser elogio ou leve ironia: 'muito supersticiosos'. Paulo começa com respeito."
+    },
+    {
+      "termo": "descendência",
+      "original": "genos",
+      "lingua": "grego",
+      "significado": "Família, linhagem. Paulo cita o poeta Arato: até os poetas pagãos percebiam que viemos de Deus."
+    }
+  ],
+  "cristo": "Paulo começa na criação e chega a Jesus. O Deus que ninguém em Atenas conhecia se deu a conhecer em um homem, que morreu, ressuscitou e julgará com justiça. A ressurreição é a parte que os gregos acham absurda, e é justamente ela que Paulo não corta.",
+  "conexoes": [
+    {
+      "ref": "1 Tessalonicenses 1.4–10",
+      "texto": "Como a igreja de Tessalônica começou, nas palavras de Paulo."
+    },
+    {
+      "ref": "Romanos 1.18–23",
+      "texto": "A criação fala de Deus, e as pessoas trocam a glória por imagens."
+    },
+    {
+      "ref": "1 Coríntios 1.22–24",
+      "texto": "Os gregos buscam sabedoria; Paulo prega o Cristo crucificado."
+    },
+    {
+      "ref": "Salmo 119.105",
+      "texto": "A palavra como luz para o caminho."
+    },
+    {
+      "ref": "Isaías 55.6",
+      "texto": "Buscar a Deus enquanto Ele está perto."
+    }
+  ],
+  "debate": "O discurso de Atenas foi um erro? Alguns pensam que Paulo falou demais em filosofia e que por isso mudou de método em Corinto (1Co 2.1–2). A maioria discorda: Lucas apresenta o discurso como modelo de diálogo com quem não conhece a Bíblia, ele termina na ressurreição e no juízo, e houve quem cresse.",
+  "reflexao": [
+    "Você confere o que ouve nas pregações e nas redes, como os bereanos?",
+    "O que na sua cidade incomoda o seu coração, e o que você faz com isso?",
+    "Que ponto em comum você poderia usar para falar de Jesus com alguém distante da fé?"
+  ]
+}

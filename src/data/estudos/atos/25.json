@@ -1,0 +1,81 @@
+{
+  "resumo": "Um novo governador, Festo, assume o cargo. Os líderes insistem em julgar Paulo em Jerusalém, com um plano para matá-lo no caminho. Festo, querendo agradar, propõe a mudança. Paulo então usa o seu direito: 'Eu apelo a César'. Sem saber o que escrever ao imperador, Festo pede ajuda ao rei Agripa, que chega com grande pompa para ouvir o prisioneiro.",
+  "contexto": "O apelo a César era direito do cidadão romano e levava o caso a Roma. O imperador era Nero, que ainda não perseguia cristãos. Agripa II era filho do Herodes do capítulo 12 e o último da família a reinar. Berenice era irmã dele, e a convivência dos dois causava escândalo.",
+  "cronologia": "Por volta de 59 d.C., em Cesareia.",
+  "secoes": [
+    {
+      "ref": "1–5",
+      "titulo": "O mesmo ódio, dois anos depois",
+      "texto": "Em três dias no cargo, Festo já ouve o pedido contra Paulo. A cilada continua de pé. O governador, talvez sem perceber, salva Paulo ao dizer que o julgamento será em Cesareia."
+    },
+    {
+      "ref": "6–12",
+      "titulo": "Eu apelo a César",
+      "texto": "As acusações são 'muitas e graves', e ninguém prova nada. Paulo não pede favor, pede justiça: se merece morrer, não recusa. Mas ninguém pode entregá-lo para agradar. O apelo dele e a promessa de Jesus apontam para o mesmo lugar: Roma."
+    },
+    {
+      "ref": "13–22",
+      "titulo": "Um certo morto Jesus",
+      "texto": "Festo conta o caso a Agripa e resume tudo em uma linha, sem entender o que diz: era a respeito 'de um certo morto Jesus, o qual Paulo afirmava estar vivo'. O governador confuso acertou o centro da questão."
+    },
+    {
+      "ref": "23–27",
+      "titulo": "Pompa e correntes",
+      "texto": "Agripa e Berenice entram 'com muita pompa', com comandantes e gente importante. No meio, um homem acorrentado. Festo admite que não achou nada contra ele. Quase dois mil anos depois, lembramos dos poderosos por causa do preso."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "agradar",
+      "original": "charin katathesthai",
+      "lingua": "grego",
+      "significado": "Fazer um favor para receber outro depois. Félix e Festo colocam a política acima da justiça."
+    },
+    {
+      "termo": "apelo a César",
+      "original": "Kaisara epikaloumai",
+      "lingua": "grego",
+      "significado": "Fórmula legal do cidadão. Paulo usa os meios honestos que tem, sem deixar de confiar em Deus."
+    },
+    {
+      "termo": "pompa",
+      "original": "phantasia",
+      "lingua": "grego",
+      "significado": "Aparência, espetáculo. Daí vem 'fantasia'. Lucas talvez sorria ao escolher a palavra."
+    },
+    {
+      "termo": "imperador",
+      "original": "Sebastos",
+      "lingua": "grego",
+      "significado": "Em latim, Augustus, 'venerável'. No versículo 26, Festo o chama de 'meu senhor', título que os cristãos davam a Jesus."
+    }
+  ],
+  "cristo": "Para Festo, Jesus era 'um certo morto'. Para Paulo, Ele está vivo, e isso muda tudo: a coragem, a calma e o destino. Jesus tinha dito que os seus seriam levados a governadores e reis por causa dele (Lc 21.12–13). Cada audiência vira oportunidade de testemunho.",
+  "conexoes": [
+    {
+      "ref": "Lucas 21.12–15",
+      "texto": "Diante de reis e governadores, por causa de Jesus."
+    },
+    {
+      "ref": "Atos 9.15",
+      "texto": "Paulo levaria o nome de Jesus a reis."
+    },
+    {
+      "ref": "Lucas 23.6–12",
+      "texto": "Jesus entre um governador e um Herodes."
+    },
+    {
+      "ref": "Romanos 13.1–4",
+      "texto": "Para que serve a autoridade, segundo Paulo."
+    },
+    {
+      "ref": "Provérbios 21.1",
+      "texto": "O coração do rei nas mãos do SENHOR."
+    }
+  ],
+  "reflexao": [
+    "Você já calou uma injustiça para agradar alguém importante?",
+    "Usar um direito legal parece a você falta de fé? O que o exemplo de Paulo ensina?",
+    "Se alguém resumisse a sua fé em uma linha, apareceria que Jesus está vivo?"
+  ]
+}

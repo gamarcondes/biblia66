@@ -1,0 +1,93 @@
+{
+  "resumo": "Das escadas da fortaleza, Paulo conta a sua história ao povo em hebraico: o zelo pela Lei, a perseguição aos cristãos, a luz no caminho de Damasco, a visita de Ananias e o envio aos gentios. Ao ouvir a palavra 'gentios', a multidão volta a gritar pela morte dele. O comandante manda interrogá-lo com açoites, mas Paulo revela que é cidadão romano.",
+  "contexto": "'Língua hebraica' provavelmente quer dizer aramaico, a língua do dia a dia dos judeus da terra. Gamaliel era o mestre mais respeitado da época. A cidadania romana protegia contra açoite sem julgamento. O interrogatório com chicote de pontas podia matar.",
+  "cronologia": "No mesmo dia da prisão, por volta de maio de 57 d.C.",
+  "secoes": [
+    {
+      "ref": "1–5",
+      "titulo": "Eu era como vós",
+      "texto": "Paulo os chama de 'irmãos, e pais'. Não começa atacando: reconhece neles o próprio passado, 'zeloso de Deus, assim como todos vós sois hoje'. Só depois conta que perseguiu 'este caminho até a morte'."
+    },
+    {
+      "ref": "6–11",
+      "titulo": "Quem és, Senhor?",
+      "texto": "Ao meio-dia, uma luz mais forte que o sol. Aqui aparecem duas perguntas que resumem uma conversão: 'Quem és, Senhor?' e 'Que farei, Senhor?'. Primeiro conhecer, depois obedecer."
+    },
+    {
+      "ref": "12–16",
+      "titulo": "Por que estás parado?",
+      "texto": "Paulo destaca que Ananias era devoto e respeitado pelos judeus. Ele diz: 'recupere a vista', e depois: 'por que estás parado?'. Há um tempo para cair no chão e um tempo para levantar e ser batizado."
+    },
+    {
+      "ref": "17–21",
+      "titulo": "Para longe, aos gentios",
+      "texto": "Orando no próprio Templo que o acusam de profanar, Paulo ouve Jesus mandá-lo embora. Ele argumenta e lembra Estêvão. A resposta é curta: 'eu te enviarei para longe, aos gentios'."
+    },
+    {
+      "ref": "22–30",
+      "titulo": "Cidadão romano",
+      "texto": "Uma palavra basta para acabar com o silêncio. Prestes a ser açoitado, Paulo faz uma pergunta tranquila: 'É lícito para vós açoitar a um homem romano, sem ter sido condenado?'. Ele usa o direito que tem. Fé e uso da lei não se opõem."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "defesa",
+      "original": "apologia",
+      "lingua": "grego",
+      "significado": "A fala de quem responde a uma acusação. Daí vem 'apologética', explicar as razões da fé (1Pe 3.15)."
+    },
+    {
+      "termo": "aos pés de Gamaliel",
+      "original": "para tous podas",
+      "lingua": "grego",
+      "significado": "O aluno se sentava no chão, diante do mestre. É sinal de formação séria."
+    },
+    {
+      "termo": "testemunha",
+      "original": "martys",
+      "lingua": "grego",
+      "significado": "Quem viu e ouviu. Estêvão é chamado assim (v. 20), e já se percebe o sentido de 'mártir'."
+    },
+    {
+      "termo": "lava teus pecados",
+      "original": "apolousai",
+      "lingua": "grego",
+      "significado": "Imagem do banho completo. A limpeza vem ao invocar o nome do Senhor, e a água é o sinal dela."
+    },
+    {
+      "termo": "romano",
+      "original": "Rhōmaios",
+      "lingua": "grego",
+      "significado": "Cidadão, com direitos em todo o Império. O comandante comprou os seus; Paulo nasceu com eles."
+    }
+  ],
+  "cristo": "No centro da história de Paulo não está Paulo, e sim Jesus, o 'justo' que ele viu e ouviu. O testemunho dele é simples: quem eu era, como Jesus me encontrou, o que mudou. O Jesus que ele perseguia tinha todo o motivo para castigá-lo, e o enviou.",
+  "conexoes": [
+    {
+      "ref": "Atos 9.1–19",
+      "texto": "O relato de Lucas sobre a conversão."
+    },
+    {
+      "ref": "Filipenses 3.4–9",
+      "texto": "O currículo religioso que Paulo passou a considerar perda."
+    },
+    {
+      "ref": "Isaías 49.6",
+      "texto": "A luz de Deus até os confins da terra."
+    },
+    {
+      "ref": "1 Pedro 3.15",
+      "texto": "Estar pronto para explicar a esperança, com mansidão."
+    },
+    {
+      "ref": "Romanos 9.1–3",
+      "texto": "O amor de Paulo pelo seu povo."
+    }
+  ],
+  "debate": "'Sê batizado, e lava teus pecados' (v. 16): é o batismo que lava? Algumas tradições entendem que Deus dá o perdão por meio do batismo. A maioria dos evangélicos liga a limpeza à parte final da frase, 'invocando o nome do Senhor', e vê a água como sinal visível. Todos concordam que é Cristo quem perdoa.",
+  "reflexao": [
+    "Se você tivesse três minutos para contar como Jesus mudou sua vida, o que diria?",
+    "'Por que estás parado?' Em que área essa pergunta é para você?",
+    "Que palavra ou grupo ainda faz você parar de ouvir, como a palavra 'gentios' fez com a multidão?"
+  ]
+}

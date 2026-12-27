@@ -85,6 +85,7 @@ exodo/19|trombeta|16|trombeta
 exodo/21|resgate|30|resgate
 exodo/38|bases|27|bases do santuário
 exodo/40|testemunho|20|testemunho
+atos/13|Paulo|9|Paulo
 joao/1|Verbo|1|Palavra
 joao/1|graça|14|graça e de verdade
 joao/1|Pedro|42|Cefas

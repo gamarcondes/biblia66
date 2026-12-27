@@ -1,0 +1,93 @@
+{
+  "resumo": "Paulo segue para Roma como prisioneiro. O inverno se aproxima, e ele avisa do perigo, mas não é ouvido. Uma tempestade arrasta o navio por catorze dias, e todos perdem a esperança. Paulo se levanta e anima a tripulação: um anjo lhe garantiu que ninguém morrerá. Ele parte o pão, agradece a Deus diante de todos, e o navio encalha perto de uma ilha. As duzentas e setenta e seis pessoas chegam salvas à praia.",
+  "contexto": "É um dos relatos mais detalhados de navegação do mundo antigo, e estudiosos de náutica confirmaram a sua precisão. O 'jejum' do versículo 9 é o Dia da Expiação, em setembro ou outubro; depois disso, navegar era arriscado. Os navios que levavam trigo do Egito a Roma eram grandes, mas pouco manobráveis.",
+  "cronologia": "Outono de 59 d.C. Lucas viaja junto, como mostra o 'nós'.",
+  "secoes": [
+    {
+      "ref": "1–12",
+      "titulo": "O conselho ignorado",
+      "texto": "O centurião Júlio trata bem a Paulo, mas confia mais no capitão e no dono do navio. A maioria prefere arriscar. Parecia sensato: eram os especialistas. A maioria e a pressa também erram."
+    },
+    {
+      "ref": "13–20",
+      "titulo": "O vento muda",
+      "texto": "Um vento suave engana: 'pareceu-lhes que eles já tinham o que queriam'. Logo vem o Euroaquilão. Jogam fora a carga e os instrumentos. Sem sol e sem estrelas, perdem 'toda a esperança'."
+    },
+    {
+      "ref": "21–26",
+      "titulo": "Tende bom ânimo",
+      "texto": "Paulo lembra o aviso, mas não para humilhar: quer que agora o ouçam. O anjo é 'de Deus, a quem eu pertenço e a quem eu sirvo'. A promessa alcança os outros: Deus lhe deu a vida de todos os que navegavam com ele. 'Eu creio em Deus que assim será'."
+    },
+    {
+      "ref": "27–38",
+      "titulo": "Pão na tempestade",
+      "texto": "Os marinheiros tentam fugir, e Paulo avisa: sem eles, ninguém se salva. A promessa de Deus não dispensa a responsabilidade. Antes do amanhecer, ele toma o pão, agradece e come. A calma de um homem muda o ânimo de duzentos e setenta e seis."
+    },
+    {
+      "ref": "39–44",
+      "titulo": "Todos salvos",
+      "texto": "O navio se parte. Os soldados querem matar os presos, mas o centurião impede, por causa de Paulo. Uns nadando, outros em tábuas, 'todos se salvaram em terra'. Deus cumpriu a palavra, embora ninguém tenha chegado do jeito que planejou."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "esperança",
+      "original": "elpis",
+      "lingua": "grego",
+      "significado": "A palavra que Paulo defendeu nos tribunais. No versículo 20 ela acaba para todos; Deus a devolve no 22."
+    },
+    {
+      "termo": "Euroaquilão",
+      "original": "Eurakylōn",
+      "lingua": "grego",
+      "significado": "Vento forte do nordeste. O nome junta grego e latim, coisa de marinheiro."
+    },
+    {
+      "termo": "eu pertenço",
+      "original": "hou eimi",
+      "lingua": "grego",
+      "significado": "'De quem eu sou'. Prisioneiro de Roma, Paulo sabe quem é o seu verdadeiro dono."
+    },
+    {
+      "termo": "agradeceu",
+      "original": "eucharisteō",
+      "lingua": "grego",
+      "significado": "Dar graças. Daí vem 'eucaristia'. Tomar o pão, agradecer e partir lembra os gestos de Jesus."
+    },
+    {
+      "termo": "se salvaram",
+      "original": "diasōzō",
+      "lingua": "grego",
+      "significado": "Chegar são e salvo. A família dessa palavra se repete no capítulo, como uma parábola viva da salvação."
+    }
+  ],
+  "cristo": "Jesus dormia na tempestade e acalmou o mar (Mc 4.35–41). Aqui o mar não se acalma, mas a promessa permanece. Às vezes Deus tira a tempestade, às vezes nos leva através dela. E, por causa de um que pertence a Deus, os que estão com ele são poupados: uma sombra do que Jesus faz pelos que estão nele.",
+  "conexoes": [
+    {
+      "ref": "Marcos 4.35–41",
+      "texto": "Jesus e a tempestade."
+    },
+    {
+      "ref": "Jonas 1.4–16",
+      "texto": "Outro navio na tempestade, por um profeta que fugia."
+    },
+    {
+      "ref": "Salmo 107.23–30",
+      "texto": "Os que clamam a Deus no mar."
+    },
+    {
+      "ref": "2 Coríntios 11.25",
+      "texto": "Paulo já tinha sobrevivido a outros naufrágios."
+    },
+    {
+      "ref": "Lucas 22.19",
+      "texto": "Jesus toma o pão, agradece e parte."
+    }
+  ],
+  "debate": "O gesto do versículo 35 foi uma ceia do Senhor? Alguns pensam que sim, pela semelhança das palavras. A maioria entende uma refeição comum, com a oração de graças que todo judeu fazia, já que quase todos a bordo eram pagãos. Lucas talvez queira que o leitor se lembre de Jesus.",
+  "reflexao": [
+    "Que 'vento suave' já convenceu você a ignorar um bom conselho?",
+    "O que precisa ser jogado ao mar para que o essencial se salve?",
+    "Quem está no mesmo barco que você e precisa da sua calma e da sua fé?"
+  ]
+}

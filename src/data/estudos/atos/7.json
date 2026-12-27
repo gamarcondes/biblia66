@@ -1,0 +1,98 @@
+{
+  "resumo": "Estêvão responde contando a história de Israel. Deus apareceu a Abraão fora da terra prometida, esteve com José no Egito e falou com Moisés no deserto. Ele nunca ficou preso a um lugar, e o povo muitas vezes rejeitou quem Ele enviou. Agora fizeram o mesmo com o Justo. Furiosos, os ouvintes o arrastam e o apedrejam. Estêvão vê Jesus à direita de Deus e morre pedindo perdão pelos seus assassinos. Um rapaz chamado Saulo assiste.",
+  "contexto": "É o discurso mais longo de Atos. Roma normalmente reservava para si a pena de morte, então o apedrejamento parece ter sido mais um linchamento que uma sentença legal. As testemunhas atiravam as primeiras pedras (Dt 17.7) e tiravam a roupa de cima para isso.",
+  "cronologia": "Por volta de 31 a 35 d.C.",
+  "secoes": [
+    {
+      "ref": "1–8",
+      "titulo": "Deus chama Abraão",
+      "texto": "'O Deus da glória apareceu a nosso pai Abraão, estando ele na Mesopotâmia'. Deus se revelou antes do Templo, da terra e da Lei. Abraão não recebeu 'nem mesmo a pegada de um pé', só a promessa. Viveu pela fé."
+    },
+    {
+      "ref": "9–16",
+      "titulo": "José rejeitado",
+      "texto": "Os irmãos vendem José por inveja, 'mas Deus era com ele'. O rejeitado se torna o salvador da família. O modelo começa a aparecer: o povo rejeita quem Deus enviou para salvá-lo."
+    },
+    {
+      "ref": "17–43",
+      "titulo": "Moisés rejeitado",
+      "texto": "Estêvão divide a vida de Moisés em três partes de quarenta anos. O povo pergunta: 'Quem te pôs por chefe e juiz sobre nós?'. E Deus envia justamente aquele que eles negaram. No Sinai, enquanto Moisés recebe as palavras vivas, eles fazem um bezerro."
+    },
+    {
+      "ref": "44–50",
+      "titulo": "Deus não cabe em uma casa",
+      "texto": "Deus deu o tabernáculo, uma tenda que se movia, e depois permitiu o templo de Salomão. Mas 'o Altíssimo não habita em templos feitos por mãos'. Estêvão não ataca o Templo; ataca a ideia de que Deus está preso a ele."
+    },
+    {
+      "ref": "51–53",
+      "titulo": "A aplicação",
+      "texto": "O tom muda de 'nossos pais' para 'vossos pais'. 'Vós sempre resistis ao Espírito Santo!' O acusado se torna o acusador: quem não guarda a Lei são eles."
+    },
+    {
+      "ref": "54–60",
+      "titulo": "A morte de Estêvão",
+      "texto": "Cheio do Espírito, ele vê 'os céus abertos, e o Filho do homem'. Morre com duas orações parecidas com as de Jesus na cruz: 'recebe o meu espírito' e 'não os culpes por este pecado'. As roupas ficam aos pés de Saulo, e essa oração talvez tenha começado a ser respondida no caminho de Damasco."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "obstinados",
+      "original": "sklērotrachēloi",
+      "lingua": "grego",
+      "significado": "'De pescoço duro'. É o que Deus disse de Israel depois do bezerro de ouro (Êx 33.3)."
+    },
+    {
+      "termo": "resistis",
+      "original": "antipiptō",
+      "lingua": "grego",
+      "significado": "Cair contra, opor-se com força. O problema não era falta de aviso, era resistência."
+    },
+    {
+      "termo": "Filho do homem",
+      "original": "huios tou anthrōpou",
+      "lingua": "grego",
+      "significado": "O título que Jesus usava para si, tirado de Daniel 7.13. Fora dos Evangelhos, é raro."
+    },
+    {
+      "termo": "Justo",
+      "original": "dikaios",
+      "lingua": "grego",
+      "significado": "O inocente, o reto. Título do Messias, usado também em 3.14 e em 22.14."
+    },
+    {
+      "termo": "morreu",
+      "original": "ekoimēthē",
+      "lingua": "grego",
+      "significado": "No grego, 'adormeceu' (v. 60). Diante de tanta violência, Lucas escolhe a palavra da paz e da esperança de acordar."
+    }
+  ],
+  "cristo": "José e Moisés foram rejeitados pelos irmãos e depois os salvaram. Jesus é o ponto final dessa história. Ele costuma ser descrito sentado à direita de Deus, mas Estêvão o vê de pé. Muitos entendem que Ele se levantou para receber e defender a sua testemunha.",
+  "conexoes": [
+    {
+      "ref": "Lucas 23.34, 46",
+      "texto": "As orações de Jesus na cruz."
+    },
+    {
+      "ref": "Gênesis 12.1–3",
+      "texto": "O chamado de Abraão."
+    },
+    {
+      "ref": "Êxodo 2.14",
+      "texto": "'Quem te pôs?', a pergunta feita a Moisés."
+    },
+    {
+      "ref": "Isaías 66.1–2",
+      "texto": "O céu é o trono de Deus."
+    },
+    {
+      "ref": "Daniel 7.13–14",
+      "texto": "O Filho do homem e o seu reino."
+    }
+  ],
+  "debate": "Estêvão resume a história de um modo que às vezes difere de Gênesis. Ele fala em setenta e cinco pessoas (v. 14), como a Bíblia grega, e o texto hebraico fala em setenta. E junta duas compras de sepultura, a de Abraão em Hebrom e a de Jacó em Siquém (v. 16). Muitos entendem que ele abrevia, como era comum. Outros veem um lapso do orador, que Lucas registrou com fidelidade.",
+  "reflexao": [
+    "Você às vezes age como se Deus só estivesse em um lugar ou em um horário?",
+    "Há alguma palavra de Deus à qual você tem resistido?",
+    "Estêvão pediu perdão por quem o matava. Por quem você poderia começar a orar assim?"
+  ]
+}

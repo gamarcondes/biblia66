@@ -1,0 +1,88 @@
+{
+  "resumo": "Diante do rei Agripa, a conversão de Paulo aparece pela terceira vez no livro. Ele conta a sua vida: fariseu rigoroso, perseguidor, alcançado por Jesus no caminho de Damasco e enviado para abrir os olhos das pessoas. Festo grita que ele está louco. Paulo se volta ao rei e pergunta se ele crê nos profetas. Agripa desconversa. Todos concordam que Paulo é inocente e poderia ser solto se não tivesse apelado a César.",
+  "contexto": "Agripa II conhecia bem os costumes judaicos e tinha o direito de nomear o sumo sacerdote. O aguilhão era uma vara pontuda usada para guiar bois; dar coices contra ela só feria o animal. 'Dar coices contra o aguilhão' era um provérbio conhecido entre os gregos para uma resistência inútil.",
+  "cronologia": "Por volta de 59 d.C., em Cesareia, pouco antes da viagem a Roma.",
+  "secoes": [
+    {
+      "ref": "1–8",
+      "titulo": "A esperança de Israel",
+      "texto": "Paulo fala com respeito e diz que está preso por crer no que Israel sempre esperou. E pergunta à sala: 'Por que se julga como incrível entre vós que Deus ressuscite aos mortos?'. Se Deus é Deus, a ressurreição não é absurda."
+    },
+    {
+      "ref": "9–18",
+      "titulo": "A voz no caminho",
+      "texto": "Ele não suaviza o passado: prendeu, votou pela morte, tentou fazer cristãos blasfemarem. A luz era mais forte que o sol. Aqui aparece uma frase nova: 'Duro é para ti dar coices contra os aguilhões'. Jesus já o vinha chamando. E lhe dá uma missão: levar pessoas 'das trevas' para a luz."
+    },
+    {
+      "ref": "19–23",
+      "titulo": "Não fui desobediente",
+      "texto": "'Eu não fui desobediente à visão celestial.' Paulo resume a vida dele nessa linha. A mensagem é a mesma de Moisés e dos profetas: o Cristo sofreria, seria o primeiro a ressuscitar e levaria luz a todos."
+    },
+    {
+      "ref": "24–32",
+      "titulo": "Por pouco",
+      "texto": "Festo acha que é loucura. Paulo responde que são 'palavras de verdade' e que nada disso foi feito 'num canto'. Agripa escapa: 'Por pouco tu me convences'. Paulo deseja que todos sejam como ele, 'a não ser por estas correntes'. O preso é o homem mais livre da sala."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "promessa",
+      "original": "epangelia",
+      "lingua": "grego",
+      "significado": "O que Deus se comprometeu a fazer. Para Paulo, ela se cumpre em Jesus ressuscitado."
+    },
+    {
+      "termo": "aguilhões",
+      "original": "kentra",
+      "lingua": "grego",
+      "significado": "Pontas de ferro na vara do lavrador. Resistir a Deus machuca quem resiste."
+    },
+    {
+      "termo": "herança",
+      "original": "klēros",
+      "lingua": "grego",
+      "significado": "A parte que cabe a cada filho. Os gentios recebem lugar na família de Deus."
+    },
+    {
+      "termo": "visão celestial",
+      "original": "ouranios optasia",
+      "lingua": "grego",
+      "significado": "O encontro com Jesus no caminho. Paulo passou a vida obedecendo ao que viu naquele dia."
+    },
+    {
+      "termo": "cristão",
+      "original": "Christianos",
+      "lingua": "grego",
+      "significado": "Uma das três vezes em que a palavra aparece na Bíblia. As outras são em 11.26 e em 1 Pedro 4.16."
+    }
+  ],
+  "cristo": "Jesus diz que envia Paulo para abrir olhos e levar pessoas 'do poder de Satanás' a Deus. É a própria missão de Jesus, anunciada em Isaías: abrir os olhos dos cegos e soltar os presos (Is 42.6–7). Ele é 'o primeiro da ressurreição dos mortos'; os que são dele virão depois.",
+  "conexoes": [
+    {
+      "ref": "Isaías 42.6–7",
+      "texto": "O servo que abre os olhos dos cegos."
+    },
+    {
+      "ref": "Colossenses 1.12–14",
+      "texto": "Das trevas para o reino do Filho."
+    },
+    {
+      "ref": "1 Coríntios 15.20–23",
+      "texto": "Cristo, o primeiro a ressuscitar."
+    },
+    {
+      "ref": "Lucas 24.44–47",
+      "texto": "Moisés e os profetas falavam de Jesus."
+    },
+    {
+      "ref": "1 Coríntios 1.18",
+      "texto": "A mensagem da cruz parece loucura a muitos."
+    }
+  ],
+  "debate": "O que Agripa quis dizer no versículo 28? A frase grega é ambígua. Pode ser sincera, como neste site: 'Por pouco tu me convences a me tornar cristão'. Pode ser irônica: 'Em tão pouco tempo queres fazer de mim um cristão?'. Muitas traduções recentes preferem a segunda. Nos dois casos, ele ficou perto e não entrou.",
+  "reflexao": [
+    "Contra que 'aguilhão' você tem dado coices?",
+    "O que significaria, para você, não ser desobediente ao que Deus já mostrou?",
+    "'Por pouco' é onde muita gente para. Você está perto da fé ou dentro dela?"
+  ]
+}

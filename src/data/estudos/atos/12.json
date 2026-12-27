@@ -1,0 +1,88 @@
+{
+  "resumo": "O rei Herodes manda matar Tiago e prende Pedro, para executá-lo depois da Páscoa. A igreja ora. Na véspera, um anjo solta Pedro, que pensa estar sonhando. Ele bate à porta da casa onde oram por ele, e ninguém acredita que seja mesmo ele. Pouco depois, Herodes aceita ser aclamado como um deus e morre. A palavra de Deus continua a crescer.",
+  "contexto": "Este é Herodes Agripa I, neto do Herodes que mandou matar os meninos de Belém. O historiador judeu Josefo também conta a morte dele em Cesareia: vestido de prata que brilhava ao sol, foi chamado de deus e, tomado de dores, morreu dias depois. Quatro quaternos são dezesseis soldados, em turnos.",
+  "cronologia": "Herodes Agripa I morreu em 44 d.C., uma das datas mais seguras do livro. A prisão de Pedro foi na Páscoa daquele ano ou pouco antes.",
+  "secoes": [
+    {
+      "ref": "1–5",
+      "titulo": "Tiago morre, Pedro é preso",
+      "texto": "Tiago, irmão de João, é o primeiro dos doze a morrer pela fé. Lucas não explica por que Deus livra Pedro e não livra Tiago. Contra dezesseis soldados e correntes, há uma força na outra sala: 'a igreja fazia fervorosa oração a Deus por ele'."
+    },
+    {
+      "ref": "6–11",
+      "titulo": "Dormindo entre soldados",
+      "texto": "Na noite antes da execução, Pedro dorme. O anjo precisa bater nele para acordá-lo. As correntes caem, a porta de ferro se abre sozinha, e só na rua ele percebe: 'o Senhor enviou a seu anjo, e me livrou'."
+    },
+    {
+      "ref": "12–17",
+      "titulo": "Rode e a porta",
+      "texto": "A cena tem humor: Rode reconhece a voz e, de alegria, esquece de abrir. Os que oravam pela libertação dizem que ela está delirando. Deus responde até às orações de quem mal acredita na resposta."
+    },
+    {
+      "ref": "18–25",
+      "titulo": "Voz de deus",
+      "texto": "Herodes veste roupas reais e recebe a glória que era de Deus. Morre 'comido por vermes'. Lucas põe o contraste em uma linha: o rei acaba, 'e a palavra de Deus crescia, e se multiplicava'."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "fervorosa",
+      "original": "ektenōs",
+      "lingua": "grego",
+      "significado": "'Esticada', com intensidade. Lucas usa a mesma família de palavras para a oração de Jesus no Getsêmani."
+    },
+    {
+      "termo": "anjo",
+      "original": "angelos",
+      "lingua": "grego",
+      "significado": "'Mensageiro'. Neste capítulo, um anjo toca Pedro para salvar e outro fere Herodes em juízo."
+    },
+    {
+      "termo": "glória",
+      "original": "doxa",
+      "lingua": "grego",
+      "significado": "Honra e esplendor que pertencem a Deus. Herodes ficou com o que não era dele."
+    },
+    {
+      "termo": "Páscoa",
+      "original": "pascha",
+      "lingua": "grego",
+      "significado": "A festa da libertação do Egito. Na mesma época em que Israel foi solto, e em que Jesus morreu, Pedro sai da prisão."
+    },
+    {
+      "termo": "Rode",
+      "original": "Rhodē",
+      "lingua": "grego",
+      "significado": "'Rosa'. Uma serva simples, cujo nome Lucas fez questão de guardar."
+    }
+  ],
+  "cristo": "Pedro sai da prisão na Páscoa e é recebido com incredulidade, assim como Jesus ressuscitado foi recebido pelos discípulos. Herodes, homem, aceita ser chamado de deus e cai. Jesus, sendo Deus, 'se humilhou' e foi exaltado (Fp 2.6–11). São dois reis e dois caminhos opostos.",
+  "conexoes": [
+    {
+      "ref": "Marcos 10.38–39",
+      "texto": "Jesus tinha dito que Tiago beberia do seu copo."
+    },
+    {
+      "ref": "Êxodo 12.42",
+      "texto": "A noite da saída do Egito."
+    },
+    {
+      "ref": "Lucas 24.36–41",
+      "texto": "Os discípulos também custam a crer, de tanta alegria."
+    },
+    {
+      "ref": "Daniel 4.28–37",
+      "texto": "Outro rei que tomou para si a glória de Deus."
+    },
+    {
+      "ref": "Filipenses 2.5–11",
+      "texto": "Jesus se humilhou, e Deus o exaltou."
+    }
+  ],
+  "debate": "O texto não resolve por que Tiago morreu e Pedro foi solto. A igreja certamente orou pelos dois. Os cristãos afirmam que Deus é bom e soberano nos dois casos, e que o livramento de Pedro também foi temporário. No versículo 25, este texto diz que Barnabé e Saulo 'voltaram a Jerusalém'; outros manuscritos dizem 'de Jerusalém', o que combina melhor com 11.30 e 13.1.",
+  "reflexao": [
+    "Você já orou por algo e se espantou quando Deus respondeu?",
+    "Como você lida quando Deus livra um e não livra outro?",
+    "Que elogio você tem guardado para si sem devolver a glória a Deus?"
+  ]
+}

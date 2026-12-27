@@ -1,0 +1,78 @@
+{
+  "resumo": "Pedro é criticado em Jerusalém por ter comido com gentios. Ele conta tudo em ordem, e os irmãos se acalmam e louvam a Deus. Enquanto isso, cristãos anônimos chegam a Antioquia e anunciam Jesus aos gregos. Muitos creem. Barnabé é enviado, alegra-se com o que vê e busca Saulo para ajudar. Ali os discípulos são chamados de cristãos pela primeira vez e enviam socorro aos irmãos da Judeia.",
+  "contexto": "Antioquia da Síria era a terceira maior cidade do Império, depois de Roma e Alexandria, com talvez centenas de milhares de habitantes de muitas origens. Tornou-se a base das viagens de Paulo. Historiadores antigos confirmam fomes em várias regiões no governo de Cláudio (41–54 d.C.).",
+  "cronologia": "Por volta de 40 a 47 d.C. A fome na Judeia costuma ser datada entre 45 e 48.",
+  "secoes": [
+    {
+      "ref": "1–18",
+      "titulo": "Pedro explica",
+      "texto": "A crítica não é por ter pregado, é por ter comido com eles. Pedro não usa a autoridade: conta os fatos. O argumento final é simples: 'quem era eu, pois, para que pudesse proibir a Deus?'. Eles mudam de ideia e louvam. Nem toda discussão na igreja precisa acabar em briga."
+    },
+    {
+      "ref": "19–26",
+      "titulo": "Antioquia",
+      "texto": "'Alguns homens cipriotas e cirenenses', sem nome registrado, abrem a porta para os gregos. Barnabé vê a graça de Deus e se alegra, em vez de desconfiar. Precisa de ajuda e lembra de Saulo, esquecido em Tarso. Ali surge um nome novo: cristãos."
+    },
+    {
+      "ref": "27–30",
+      "titulo": "Fé que socorre",
+      "texto": "Ágabo anuncia uma fome, e os discípulos agem: cada um dá 'conforme o que pudesse'. Uma igreja de maioria gentia ajuda irmãos judeus que nunca viu. A comunhão atravessa o mapa."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "arrependimento para a vida",
+      "original": "metanoia eis zōēn",
+      "lingua": "grego",
+      "significado": "Uma mudança que leva à vida. A igreja reconhece que até o arrependimento é presente de Deus."
+    },
+    {
+      "termo": "graça de Deus",
+      "original": "charis tou theou",
+      "lingua": "grego",
+      "significado": "O favor que não se merece. Barnabé 'viu' a graça: ela aparece em vidas mudadas."
+    },
+    {
+      "termo": "exortou",
+      "original": "parakaleō",
+      "lingua": "grego",
+      "significado": "Chamar para perto, encorajar. É o que o nome de Barnabé anuncia."
+    },
+    {
+      "termo": "cristãos",
+      "original": "Christianoi",
+      "lingua": "grego",
+      "significado": "'Os de Cristo'. Provavelmente um apelido dado por gente de fora, porque eles falavam de Cristo o tempo todo."
+    },
+    {
+      "termo": "anciãos",
+      "original": "presbyteroi",
+      "lingua": "grego",
+      "significado": "Líderes maduros da comunidade. É a primeira vez que aparecem como líderes da igreja."
+    }
+  ],
+  "cristo": "'A mão do Senhor era com eles': é Jesus quem constrói a igreja, muitas vezes por meio de pessoas cujo nome não sabemos. E são chamados pelo nome dele. Ser cristão é, antes de tudo, pertencer a Cristo e ser reconhecido por isso.",
+  "conexoes": [
+    {
+      "ref": "Atos 1.5",
+      "texto": "A promessa de Jesus que Pedro recorda."
+    },
+    {
+      "ref": "Gálatas 2.11–14",
+      "texto": "Mais tarde, Pedro vacila neste mesmo assunto, em Antioquia."
+    },
+    {
+      "ref": "1 Pedro 4.16",
+      "texto": "Sofrer 'como cristão' sem vergonha."
+    },
+    {
+      "ref": "2 Coríntios 8.1–5",
+      "texto": "Generosidade que nasce da graça."
+    }
+  ],
+  "reflexao": [
+    "Quando algo novo acontece na fé, sua primeira reação é desconfiar ou procurar a graça?",
+    "Existe um 'Saulo em Tarso', alguém com dons que ficou esquecido e que você poderia chamar?",
+    "Se ninguém soubesse da sua religião, o seu jeito de viver faria alguém chamar você de cristão?"
+  ]
+}

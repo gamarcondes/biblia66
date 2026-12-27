@@ -1,0 +1,88 @@
+{
+  "resumo": "Diante do governador Félix, o orador Tértulo acusa Paulo de ser uma peste, líder de uma seita e profanador do Templo. Paulo se defende com calma: serve ao Deus dos seus pais, crê na Lei e nos profetas, espera a ressurreição, e ninguém prova nada contra ele. Félix adia. Depois ouve Paulo falar de justiça, domínio próprio e juízo, sente medo e adia outra vez. Paulo fica preso por dois anos.",
+  "contexto": "Félix tinha sido escravo e chegou ao poder por influência do irmão na corte. O historiador Tácito diz que ele exercia o poder de rei com espírito de escravo. Drusila, filha de Herodes Agripa I, tinha cerca de vinte anos e havia deixado outro marido para ficar com ele. Os elogios de Tértulo eram praxe nos discursos.",
+  "cronologia": "De 57 a 59 d.C., em Cesareia.",
+  "secoes": [
+    {
+      "ref": "1–9",
+      "titulo": "A acusação",
+      "texto": "Tértulo elogia Félix por uma paz que o povo não sentia. Depois acusa: 'este homem é uma peste', agitador, defensor 'da seita dos nazarenos', profanador. São palavras fortes e nenhuma prova."
+    },
+    {
+      "ref": "10–21",
+      "titulo": "A defesa",
+      "texto": "Paulo não bajula nem ataca. Mostra que os fatos não batem e que as testemunhas nem vieram. Só admite uma coisa: segue o Caminho. Crê na ressurreição 'tanto dos justos como dos injustos', e por isso se esforça para ter 'uma consciência limpa'."
+    },
+    {
+      "ref": "22–23",
+      "titulo": "A decisão adiada",
+      "texto": "Félix conhece bem o Caminho e sabe que Paulo é inocente, mas adia. Dá a ele alguma liberdade e permite as visitas. Meia justiça, para não desagradar ninguém."
+    },
+    {
+      "ref": "24–27",
+      "titulo": "Quando eu tiver tempo",
+      "texto": "Paulo fala de Jesus a um governador corrupto e escolhe três temas que tocam nele: justiça, domínio próprio e juízo. 'Félix temeu' e respondeu: 'Por agora vai'. Queria dinheiro. Conversou muitas vezes, e a oportunidade nunca chegou."
+    }
+  ],
+  "palavras": [
+    {
+      "termo": "seita",
+      "original": "hairesis",
+      "lingua": "grego",
+      "significado": "Partido, escolha de grupo. Na época ainda não significava 'heresia', mas aqui soa como desprezo. Paulo prefere dizer 'o Caminho'."
+    },
+    {
+      "termo": "nazarenos",
+      "original": "Nazōraioi",
+      "lingua": "grego",
+      "significado": "Seguidores de Jesus de Nazaré. O nome ainda hoje é base da palavra para 'cristãos' em hebraico e em árabe."
+    },
+    {
+      "termo": "consciência limpa",
+      "original": "aproskopos syneidēsis",
+      "lingua": "grego",
+      "significado": "'Sem tropeço'. Paulo treina para isso, como um atleta (v. 16)."
+    },
+    {
+      "termo": "domínio próprio",
+      "original": "enkrateia",
+      "lingua": "grego",
+      "significado": "Governo de si mesmo. É parte do fruto do Espírito (Gl 5.23), e era o que faltava a Félix."
+    },
+    {
+      "termo": "julgamento",
+      "original": "krima",
+      "lingua": "grego",
+      "significado": "A decisão final de Deus. O juiz Félix descobre que também será julgado."
+    }
+  ],
+  "cristo": "Paulo fala da 'fé em Cristo' sem esconder o juízo, porque só entende a boa notícia quem percebe do que precisa ser salvo. Jesus esteve diante de um governador romano que sabia da sua inocência e cedeu à pressão. Agora o servo dele está diante de outro. O tribunal que conta é o de Cristo.",
+  "conexoes": [
+    {
+      "ref": "João 16.8–11",
+      "texto": "O Espírito convence do pecado, da justiça e do juízo."
+    },
+    {
+      "ref": "2 Coríntios 5.10",
+      "texto": "Todos compareceremos diante do tribunal de Cristo."
+    },
+    {
+      "ref": "Marcos 6.17–20",
+      "texto": "Outro governante que gostava de ouvir e não mudava."
+    },
+    {
+      "ref": "2 Coríntios 6.2",
+      "texto": "O dia da salvação é agora."
+    },
+    {
+      "ref": "Daniel 12.2",
+      "texto": "A ressurreição para vida ou para vergonha."
+    }
+  ],
+  "debate": "O versículo 7 aparece com um traço porque parte do discurso, sobre a chegada do comandante Lísias, falta nos manuscritos mais antigos. Muitas Bíblias a trazem em nota ou entre colchetes. O sentido da acusação não muda.",
+  "reflexao": [
+    "Que decisão com Deus você vem deixando para 'outra oportunidade'?",
+    "Qual dos três temas de Paulo mais incomoda você: justiça, domínio próprio ou juízo?",
+    "Paulo esperou dois anos sem culpa. Como manter a fé quando a justiça demora?"
+  ]
+}
