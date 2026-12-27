@@ -1,5 +1,6 @@
 ---
 import { TIMELINE } from "../data/history";
+import Icon from "./Icon.astro";
 import { bySlug } from "../data/books";
 ---
 <section id="linha-do-tempo" class="section">
@@ -8,6 +9,7 @@ import { bySlug } from "../data/books";
       <p class="eyebrow">Linha do tempo</p>
       <h2>Onde cada livro se encaixa na história</h2>
       <p>Datas aproximadas, seguindo a cronologia tradicional. Toque num livro para abri-lo.</p>
+      <a class="btn btn-primary btn-mapa" href="/mapa"><Icon name="map" /> Percorrer no mapa</a>
     </div>
     <ol class="tl">
       {TIMELINE.map((e) => (
@@ -26,6 +28,7 @@ import { bySlug } from "../data/books";
   </div>
 </section>
 <style>
+  .section-head .btn-mapa { margin-top: 22px; min-height: 48px; }
   .tl { list-style: none; margin: 0; padding: 0 0 0 28px; position: relative; }
   .tl::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--at), var(--accent) 65%, var(--nt)); border-radius: 2px; }
   .tl li { position: relative; padding: 0 0 34px; }

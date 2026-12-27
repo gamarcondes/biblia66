@@ -1,0 +1,441 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import { JORNADAS, type Parada } from "../data/jornadas";
+import { bySlug, chapterText } from "../data/books";
+
+function versiculo(p: Parada) {
+  const [slug, c, v] = p.ref.split("/");
+  const b = bySlug(slug)!;
+  const cheio = chapterText(b, +c)[+v - 1];
+  if (!cheio || (p.trecho && !cheio.includes(p.trecho))) throw new Error(`Mapa: trecho não bate com ${p.ref}`);
+  return { texto: (p.trecho ?? cheio).replace(/[,;:]$/, ""), nome: `${b.name} ${c}.${v}`, href: `/biblia/${slug}/${c}#v${v}`, cap: `${b.name} ${c}` };
+}
+const rotas = JORNADAS.map((j) => ({ id: j.id, nome: j.nome, t: j.t, p: j.paradas.map((p) => ({ n: p.lugar, em: p.em, via: p.via, solta: p.solta })) }));
+const total = JORNADAS.reduce((n, j) => n + j.paradas.length, 0);
+---
+<Base title="Mapa das jornadas da Bíblia" description="Percorra no mapa, parada por parada, as jornadas de Abraão, do Êxodo, de Davi, do exílio, de Jesus e de Paulo, com data, versículo e link para o capítulo.">
+  <div class="container topo">
+    <h1>Mapa das jornadas</h1>
+    <p class="muted">Escolha uma época e deslize os cartões.<span> São {JORNADAS.length} jornadas e {total} paradas.</span></p>
+  </div>
+
+  <nav class="epocas" aria-label="Linha do tempo das jornadas">
+    <ol>
+      {JORNADAS.map((j, i) => (
+        <li class={j.t}><a href={`#${j.id}`} data-j={j.id} aria-current={i === 0 ? "true" : undefined}>
+          <span class="ponto"><Icon name="check" size={11} /></span>
+          <b>{j.nome}</b><small>{j.quando}</small>
+        </a></li>
+      ))}
+    </ol>
+  </nav>
+
+  <div class="palco" id="palco">
+    <canvas id="mapa" aria-hidden="true"></canvas>
+    <div id="pinos"></div>
+    <div class="zoom">
+      <button class="icon-btn" id="mais" type="button" aria-label="Aproximar o mapa"><Icon name="plus" /></button>
+      <button class="icon-btn" id="menos" type="button" aria-label="Afastar o mapa"><Icon name="minus" /></button>
+    </div>
+    <button class="btn btn-sm inteira" id="inteira" type="button">Ver rota inteira</button>
+    <p class="erro" id="erro" hidden>O desenho do mapa não carregou. Os cartões abaixo continuam funcionando.</p>
+  </div>
+
+  <div class="controles container">
+    <button class="btn" id="ant" type="button" aria-label="Parada anterior"><Icon name="left" /></button>
+    <p id="onde" aria-live="polite"></p>
+    <button class="btn btn-primary" id="prox" type="button"><span>Próxima</span><Icon name="right" /></button>
+  </div>
+
+  {JORNADAS.map((j, i) => (
+    <section class="rota" id={`rota-${j.id}`} data-j={j.id} data-off={i > 0 ? "" : undefined} aria-label={j.nome}>
+      <div class="container intro">
+        <h2>{j.nome} <small>{j.quando}</small></h2>
+        <p>{j.resumo} {j.nota && <span class="muted">{j.nota}</span>}</p>
+      </div>
+      <ol class="cartoes" tabindex="0" aria-label={`Paradas: ${j.nome}`}>
+        {j.paradas.map((p, k) => {
+          const v = versiculo(p);
+          return (
+            <li class="card">
+              <h3><span class="num">{k + 1}</span>{p.lugar}</h3>
+              {p.quando && <p class="data">{p.quando}</p>}
+              <p>{p.texto}</p>
+              <blockquote>“{v.texto}” <cite>{v.nome}</cite></blockquote>
+              {p.incerto && <p class="incerto"><b>Local discutido.</b> {p.incerto}</p>}
+              <a class="ler" href={v.href}>Ler {v.cap} <Icon name="right" size={16} /></a>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  ))}
+  <p class="container credito muted">Rotas aproximadas, sobre as costas e os rios de hoje. <a href="/sobre#mapa">De onde vêm os dados</a>.</p>
+  <script type="application/json" id="rotas" set:html={JSON.stringify(rotas)} />
+</Base>
+
+<style>
+  .topo { padding-top: 26px; padding-bottom: 10px; }
+  h1 { font-size: clamp(2.1rem, 6vw, 3.2rem); }
+  .topo p { margin-top: 4px; }
+
+  .epocas { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .epocas::-webkit-scrollbar { display: none; }
+  .epocas ol { list-style: none; margin: 0 auto; padding: 8px 12px 10px; display: flex; width: max-content; }
+  .epocas li { position: relative; }
+  .epocas li::before { content: ""; position: absolute; top: 17px; inset-inline: 0; height: 2px; background: var(--at); opacity: .45; }
+  .epocas li.NT::before { background: var(--nt); }
+  .epocas a { position: relative; display: grid; justify-items: center; gap: 2px; min-width: 96px; padding: 8px 10px 6px; text-decoration: none; text-align: center; border-radius: 14px; white-space: nowrap; }
+  .epocas b { font-weight: 500; font-size: .85rem; color: var(--muted); }
+  .epocas small { font-size: .7rem; color: var(--muted); }
+  .ponto { width: 20px; height: 20px; border-radius: 50%; background: var(--bg); border: 2px solid var(--at); color: transparent; display: grid; place-items: center; margin-bottom: 3px; }
+  .NT .ponto { border-color: var(--nt); }
+  .epocas .feita .ponto { color: var(--at); }
+  .epocas .NT .feita .ponto { color: var(--nt); }
+  .epocas a[aria-current] b { color: var(--fg); font-weight: 650; }
+  .epocas a[aria-current] .ponto { background: var(--at); box-shadow: 0 0 0 4px var(--accent-soft); }
+  .epocas .NT a[aria-current] .ponto { background: var(--nt); }
+  .epocas a.feita[aria-current] .ponto { color: var(--bg); }
+
+  .palco {
+    --mar: #d3ded6; --terra: #fbf2e0; --costa: #a99a80; --regiao: #77694f; --rio: #a3bcb3;
+    position: relative; overflow: hidden; height: clamp(280px, 42svh, 520px); background: var(--mar);
+    border-block: 1px solid var(--border); touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab;
+  }
+  :global(.dark) .palco { --mar: #18211f; --terra: #30281f; --costa: #6d5f4c; --regiao: #a89878; --rio: #40544d; }
+  .palco:active { cursor: grabbing; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #pinos :global(button) { position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; z-index: 1; }
+  #pinos :global(i) { font: 600 11px/20px var(--sans); width: 22px; height: 22px; border-radius: 50%; background: var(--card); color: var(--fg); border: 1.5px solid var(--cor); text-align: center; }
+  #pinos :global(.perto) { z-index: 2; }
+  #pinos :global(.atual) { z-index: 3; }
+  #pinos :global(.atual i) { width: 32px; height: 32px; line-height: 29px; font-size: 14px; background: var(--cor); color: var(--primary-fg); box-shadow: 0 0 0 5px color-mix(in srgb, var(--cor) 25%, transparent); }
+  #pinos :global(span) { position: absolute; white-space: nowrap; font: 500 12px/18px var(--sans); color: var(--fg); padding: 0 5px; border-radius: 6px; background: color-mix(in srgb, var(--terra) 82%, transparent); pointer-events: none; }
+  #pinos :global(.atual span) { font-weight: 650; font-size: 13.5px; background: var(--card); }
+  .zoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 6px; z-index: 5; }
+  .zoom .icon-btn { width: 44px; height: 44px; background: var(--card); border: 1px solid var(--border); }
+  .inteira { position: absolute; left: 10px; bottom: 10px; min-height: 40px; z-index: 5; }
+  .erro { position: absolute; inset: auto 16px 64px; text-align: center; z-index: 4; }
+
+  .controles { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; padding-bottom: 4px; }
+  .controles .btn { min-height: 44px; }
+  .controles p { font-size: .88rem; color: var(--muted); text-align: center; }
+
+  .rota[data-off] { display: none; }
+  .cartoes { list-style: none; margin: 0; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; --l: min(84vw, 420px); padding: 10px calc(50% - var(--l) / 2) 22px; overscroll-behavior-x: contain; align-items: flex-start; }
+  .cartoes::-webkit-scrollbar { display: none; }
+  .cartoes li { flex: 0 0 var(--l); scroll-snap-align: center; padding: 18px 18px 8px; transition: opacity .25s; }
+  .cartoes li:not(.on) { opacity: .55; }
+  .cartoes h3 { font-size: 1.6rem; display: flex; align-items: center; gap: 10px; }
+  .num { flex: none; font: 600 .85rem/28px var(--sans); width: 28px; height: 28px; text-align: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); }
+  .cartoes p { margin-top: 8px; }
+  .data { font-size: .85rem; font-weight: 600; color: var(--accent-ink); }
+  blockquote { margin: 12px 0 0; padding-left: 12px; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 1.16rem; line-height: 1.4; }
+  cite { font: 500 .8rem var(--sans); color: var(--muted); white-space: nowrap; }
+  .incerto { font-size: .85rem; color: var(--muted); }
+  .ler { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin-top: 6px; font-weight: 600; color: var(--accent-ink); text-underline-offset: 3px; }
+  .intro { padding-top: 10px; }
+  .intro h2 { font-size: 1.7rem; }
+  .intro h2 small { font: 500 .85rem var(--sans); color: var(--muted); letter-spacing: 0; }
+  .intro p { max-width: 720px; margin-top: 2px; }
+  .credito { font-size: .85rem; padding-bottom: 40px; }
+  .credito a { color: var(--accent-ink); }
+  @media (max-width: 1023px) {
+    .topo { padding-top: 14px; padding-bottom: 2px; }
+    .topo span { display: none; }
+    .rota:not([data-off]) { display: flex; flex-direction: column; }
+    .rota .intro { order: 2; padding-bottom: 18px; }
+  }
+  :global(.no-js) .palco, :global(.no-js) .controles { display: none; }
+  :global(.no-js) .rota[data-off] { display: block; }
+  :global(.no-js) .cartoes li { opacity: 1; }
+  @media (min-width: 1024px) { .epocas ol { padding-inline: 20px; } .epocas a { min-width: 108px; } }
+</style>
+
+<script>
+  import { store, toast } from "../lib/toast";
+  type P = { n: string; em: [number, number]; via?: [number, number][]; solta?: boolean };
+  type XY = { x: number; y: number };
+  type Vista = XY & { s: number };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const ROTAS: { id: string; nome: string; t: string; p: P[] }[] = JSON.parse($("rotas").textContent!);
+  const palco = $("palco"), cv = $<HTMLCanvasElement>("mapa"), g = cv.getContext("2d")!, pinos = $("pinos");
+  const calmo = matchMedia("(prefers-reduced-motion: reduce)");
+  // Mesma projeção de scripts/mapa-base.py: Mercator, 1000 por grau.
+  const xy = ([a, b]: [number, number]): XY => ({ x: a * 1000, y: -Math.log(Math.tan(Math.PI / 4 + (b * Math.PI) / 360)) * (180000 / Math.PI) });
+  const A = xy([6.2, 45.8]), B = xy([51.8, 23.2]);
+  // nome, posição, faixa de largura da tela (em graus) em que aparece
+  const REGIOES: [string, [number, number], number, number][] = [
+    ["Mar Mediterrâneo", [29.2, 33.6], 9, 60], ["Mar Negro", [34, 43], 9, 60], ["Mar Vermelho", [35.6, 26.6], 5, 30], ["Golfo Pérsico", [50, 28.4], 5, 60],
+    ["Egito", [29.4, 28.4], 4, 60], ["Sinai", [33.75, 29.75], 2, 14], ["Mesopotâmia", [42.3, 34.9], 6, 60], ["Arábia", [40, 29.5], 6, 60],
+    ["Ásia Menor", [32.6, 39.4], 6, 60], ["Síria", [38.2, 34.6], 4, 30], ["Grécia", [21.7, 38.9], 3, 24], ["Macedônia", [22, 41.4], 3, 20],
+    ["Chipre", [33.1, 35.05], 2, 14], ["Creta", [24.9, 35.22], 2, 16], ["Sicília", [14.2, 37.5], 3, 22], ["Pérsia", [50, 32.6], 5, 60],
+    ["Galileia", [35.3, 32.93], 0.6, 4], ["Judeia", [35.02, 31.42], 0.6, 4], ["Mar Morto", [35.5, 31.55], 0.4, 4], ["Rio Jordão", [35.6, 32.15], 0.6, 2.6], ["Mar da Galileia", [35.6, 32.86], 0.8, 3],
+  ];
+
+  let W = 0, H = 0, dpr = 1, base: { terra: Path2D; lagos: Path2D; rios: Path2D } | null = null;
+  let r = ROTAS[0], pts: XY[] = [], trechos: XY[][] = [], n = 0, avanco = 1, inteira = true;
+  let v: Vista = { x: 30000, y: -35000, s: 0.02 };
+  let quadro = 0, cores: Record<string, string> = {};
+  let botoes: { el: HTMLButtonElement; rot: HTMLSpanElement; p: XY; is: number[]; w: number }[] = [];
+  let caixas: number[][] = [];
+
+  function lerCores() {
+    const c = getComputedStyle(palco);
+    for (const k of ["mar", "terra", "costa", "regiao", "rio", "at", "nt", "accent"]) cores[k] = c.getPropertyValue("--" + k).trim();
+  }
+  const limites = () => ({ min: Math.max(W / (B.x - A.x), H / (B.y - A.y)), max: W / 450 });
+  function prender(o: Vista): Vista {
+    const l = limites(), s = Math.min(l.max, Math.max(l.min, o.s)), hw = W / 2 / s, hh = H / 2 / s;
+    return { s, x: Math.min(B.x - hw, Math.max(A.x + hw, o.x)), y: Math.min(B.y - hh, Math.max(A.y + hh, o.y)) };
+  }
+  function enquadrar(ps: XY[], minimo: number): Vista {
+    const X = ps.map((p) => p.x), Y = ps.map((p) => p.y);
+    const x0 = Math.min(...X), x1 = Math.max(...X), y0 = Math.min(...Y), y1 = Math.max(...Y);
+    const s = Math.min((W - 120) / Math.max(x1 - x0, minimo), (H - 110) / Math.max(y1 - y0, minimo * 0.6));
+    return prender({ x: (x0 + x1) / 2, y: (y0 + y1) / 2, s });
+  }
+  const alvo = () => inteira ? enquadrar([...pts, ...trechos.flat()], 900) : enquadrar([pts[n - 1], ...trechos[n], pts[n], pts[n + 1]].filter(Boolean), 500);
+  const tela = (p: XY): XY => ({ x: (p.x - v.x) * v.s + W / 2, y: (p.y - v.y) * v.s + H / 2 });
+
+  function linha(ps: XY[], ate = 1) {
+    if (ps.length < 2) return;
+    const q = ps.map(tela);
+    let resto = Infinity;
+    if (ate < 1) { resto = 0; for (let i = 1; i < q.length; i++) resto += Math.hypot(q[i].x - q[i - 1].x, q[i].y - q[i - 1].y); resto *= ate; }
+    g.beginPath(); g.moveTo(q[0].x, q[0].y);
+    for (let i = 1; i < q.length && resto > 0; i++) {
+      const d = Math.hypot(q[i].x - q[i - 1].x, q[i].y - q[i - 1].y), f = d > resto ? resto / d : 1;
+      g.lineTo(q[i - 1].x + (q[i].x - q[i - 1].x) * f, q[i - 1].y + (q[i].y - q[i - 1].y) * f);
+      resto -= d;
+    }
+    g.stroke();
+  }
+  function desenhar() {
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.fillStyle = cores.mar; g.fillRect(0, 0, W, H);
+    g.lineJoin = g.lineCap = "round";
+    if (base) {
+      g.setTransform(dpr * v.s, 0, 0, dpr * v.s, dpr * (W / 2 - v.x * v.s), dpr * (H / 2 - v.y * v.s));
+      g.fillStyle = cores.terra; g.fill(base.terra, "evenodd");
+      g.strokeStyle = cores.costa; g.lineWidth = 1 / v.s; g.stroke(base.terra);
+      g.strokeStyle = cores.rio; g.lineWidth = 1.5 / v.s; g.stroke(base.rios);
+      g.fillStyle = cores.mar; g.fill(base.lagos);
+      g.strokeStyle = cores.costa; g.lineWidth = 0.8 / v.s; g.stroke(base.lagos);
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    const larg = W / v.s / 1000;
+    g.fillStyle = cores.regiao; g.font = "italic 600 16px 'Cormorant Garamond', Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle";
+    for (const [nome, pos, lo, hi] of REGIOES) {
+      if (larg < lo || larg > hi) continue;
+      const p = tela(xy(pos)), w = g.measureText(nome).width / 2 + 4;
+      if (p.x - w < 0 || p.x + w > W || p.y < 10 || p.y > H - 10) continue;
+      if (caixas.some((c) => p.x + w > c[0] && p.x - w < c[2] && p.y + 9 > c[1] && p.y - 9 < c[3])) continue;
+      g.fillText(nome, p.x, p.y);
+    }
+    const cor = r.t === "NT" ? cores.nt : cores.at;
+    g.strokeStyle = cor; g.lineWidth = 2; g.setLineDash([2, 7]); g.globalAlpha = 0.75;
+    for (let i = n; i < trechos.length; i++) linha(trechos[i]);
+    g.setLineDash([]); g.globalAlpha = 1; g.lineWidth = 3.5;
+    for (let i = 1; i < n; i++) linha(trechos[i]);
+    if (n) linha(trechos[n], avanco);
+    for (const b of botoes) { const p = tela(b.p); b.el.style.transform = `translate(${p.x}px,${p.y}px)`; }
+  }
+  // Escolhe quais nomes cabem e de que lado, sem um cobrir o outro.
+  function rotular() {
+    const ord = [...botoes].sort((a, b) => peso(b) - peso(a));
+    caixas = ord.map((b) => { const p = tela(b.p), m = b.is.includes(n) ? 18 : 12; return [p.x - m, p.y - m, p.x + m, p.y + m]; });
+    // Botões sobre o mapa também contam como ocupados.
+    const fixos = [[W - 60, 0, W, 112], [0, H - 56, 150, H]];
+    ord.forEach((b, k) => {
+      const p = tela(b.p), at = b.is.includes(n), d = at ? 21 : 14, w = b.rot.offsetWidth, h = 18;
+      const lados = [[d, -h / 2], [-d - w, -h / 2], [-w / 2, d - 2], [-w / 2, -d - h + 2]];
+      const ok = lados.find(([dx, dy]) => {
+        const c = [p.x + dx, p.y + dy, p.x + dx + w, p.y + dy + h];
+        return c[0] > 2 && c[2] < W - 2 && c[1] > 2 && c[3] < H - 2 && ![...caixas, ...fixos].some((o, i) => i !== k && c[2] > o[0] && c[0] < o[2] && c[3] > o[1] && c[1] < o[3]);
+      }) ?? (at ? lados[p.x > W / 2 ? 1 : 0] : null);
+      b.rot.style.opacity = ok ? "1" : "0";
+      if (ok) { b.rot.style.left = 22 + ok[0] + "px"; b.rot.style.top = 22 + ok[1] + "px"; caixas.push([p.x + ok[0], p.y + ok[1], p.x + ok[0] + w, p.y + ok[1] + h]); }
+    });
+  }
+  const peso = (b: (typeof botoes)[0]) => (b.is.includes(n) ? 3 : b.is.includes(n + 1) || b.is.includes(n - 1) ? 2 : 1);
+  function pronto() { rotular(); desenhar(); }
+
+  function voar(para: Vista, riscar = false) {
+    cancelAnimationFrame(quadro);
+    if (calmo.matches) { v = para; avanco = 1; pronto(); return; }
+    const de = { ...v }, dur = 750, t0 = performance.now();
+    caixas = []; botoes.forEach((b) => { if (!b.is.includes(n)) b.rot.style.opacity = "0"; });
+    const passo = (t: number) => {
+      const k = Math.min(1, Math.max(0, (t - t0) / dur)), e = k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
+      v = { x: de.x + (para.x - de.x) * e, y: de.y + (para.y - de.y) * e, s: de.s * (para.s / de.s) ** e };
+      avanco = riscar ? e : 1;
+      if (k < 1) { desenhar(); quadro = requestAnimationFrame(passo); } else { quadro = 0; pronto(); }
+    };
+    quadro = requestAnimationFrame(passo);
+  }
+
+  const secao = () => $("rota-" + r.id);
+  const lista = () => secao().querySelector<HTMLOListElement>(".cartoes")!;
+  let travado = 0;
+  function rolar(suave: boolean) {
+    const ol = lista(), li = ol.children[n] as HTMLElement;
+    travado = performance.now() + (suave ? 700 : 150);
+    ol.scrollTo({ left: li.offsetLeft - ol.offsetLeft - (ol.clientWidth - li.offsetWidth) / 2, behavior: suave && !calmo.matches ? "smooth" : "instant" });
+  }
+  function marcar() {
+    [...lista().children].forEach((li, i) => li.classList.toggle("on", i === n));
+    botoes.forEach((b) => { const at = b.is.includes(n); b.el.className = at ? "atual" : peso(b) === 2 ? "perto" : ""; b.el.firstElementChild!.textContent = String((at ? n : b.is[0]) + 1); });
+    $("onde").textContent = `${n + 1} de ${r.p.length}: ${r.p[n].n}`;
+    ($("ant") as HTMLButtonElement).disabled = n === 0;
+    const fim = n === r.p.length - 1;
+    $("prox").firstElementChild!.textContent = fim ? "Outra jornada" : "Próxima";
+    $("inteira").hidden = inteira;
+    if (fim) {
+      const f = store.get<Record<string, boolean>>("b66:mapa", {});
+      if (!f[r.id]) { f[r.id] = true; store.set("b66:mapa", f); feitas(); toast(`Jornada completa: ${r.nome}`); }
+    }
+  }
+  function feitas() {
+    const f = store.get<Record<string, boolean>>("b66:mapa", {});
+    document.querySelectorAll<HTMLElement>(".epocas a").forEach((a) => {
+      a.classList.toggle("feita", !!f[a.dataset.j!]);
+      if (f[a.dataset.j!]) a.title = "Jornada percorrida";
+    });
+  }
+  function endereco() { history.replaceState(history.state, "", `#${r.id}${n || !inteira ? "/" + (n + 1) : ""}`); }
+  function ir(i: number, rolando = false) {
+    if (i < 0 || i >= r.p.length) return;
+    const avancou = i === n + 1;
+    n = i; inteira = false; avanco = avancou ? 0 : 1;
+    marcar(); endereco();
+    if (!rolando) rolar(true);
+    voar(alvo(), avancou);
+  }
+  function abrir(id: string, i = -1, voando = true) {
+    r = ROTAS.find((x) => x.id === id) ?? ROTAS[0];
+    inteira = i < 0; n = Math.min(Math.max(i, 0), r.p.length - 1); avanco = 1;
+    pts = r.p.map((p) => xy(p.em));
+    trechos = r.p.map((p, k) => (k && !p.solta ? [pts[k - 1], ...(p.via ?? []).map(xy), pts[k]] : []));
+    document.querySelectorAll<HTMLElement>(".rota").forEach((s) => s.toggleAttribute("data-off", s.dataset.j !== r.id));
+    document.querySelectorAll<HTMLElement>(".epocas a").forEach((a) => {
+      if (a.dataset.j !== r.id) return a.removeAttribute("aria-current");
+      a.setAttribute("aria-current", "true");
+      const nav = a.closest<HTMLElement>(".epocas")!, d = a.getBoundingClientRect().left + a.offsetWidth / 2 - nav.clientWidth / 2;
+      nav.scrollBy({ left: d, behavior: voando && !calmo.matches ? "smooth" : "instant" });
+    });
+    pinos.style.setProperty("--cor", r.t === "NT" ? "var(--nt)" : "var(--at)");
+    const lugares = new Map<string, number[]>();
+    r.p.forEach((p, k) => lugares.set(p.em.join(), [...(lugares.get(p.em.join()) ?? []), k]));
+    pinos.replaceChildren();
+    botoes = [...lugares.values()].map((is) => {
+      const el = document.createElement("button"), i = document.createElement("i"), rot = document.createElement("span");
+      el.type = "button"; rot.textContent = r.p[is[0]].n.split(",")[0];
+      el.setAttribute("aria-label", `Ir para ${r.p[is[0]].n}`);
+      el.append(i, rot); pinos.append(el);
+      // Lugar visitado mais de uma vez: cada toque leva à visita seguinte.
+      el.addEventListener("click", () => { if (!arrastou) ir(is.find((k) => k > n) ?? is[0]); });
+      return { el, rot, p: pts[is[0]], is, w: 0 };
+    });
+    marcar(); rolar(false);
+    if (voando) voar(alvo()); else { v = alvo(); pronto(); }
+  }
+  function doEndereco(voando: boolean) {
+    const [id, i] = location.hash.slice(1).split("/");
+    abrir(id, i && +i > 0 ? Math.floor(+i) - 1 : -1, voando);
+  }
+
+  // Cartões: deslizar troca a parada.
+  let espera = 0;
+  document.querySelectorAll<HTMLElement>(".cartoes").forEach((ol) => {
+    ol.addEventListener("scroll", () => {
+      clearTimeout(espera);
+      espera = window.setTimeout(() => {
+        if (ol !== lista() || performance.now() < travado) return;
+        const meio = ol.getBoundingClientRect().left + ol.clientWidth / 2;
+        let m = 0, md = Infinity;
+        [...ol.children].forEach((li, i) => { const b = li.getBoundingClientRect(), d = Math.abs(b.left + b.width / 2 - meio); if (d < md) { md = d; m = i; } });
+        if (m !== n) ir(m, true);
+      }, 60);
+    }, { passive: true });
+    ol.addEventListener("click", (e) => {
+      const li = (e.target as HTMLElement).closest("li");
+      if (li && !(e.target as HTMLElement).closest("a")) { const i = [...ol.children].indexOf(li); if (i !== n) ir(i); }
+    });
+    ol.addEventListener("keydown", (e) => {
+      if (e.target !== ol || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+      e.preventDefault(); ir(n + (e.key === "ArrowRight" ? 1 : -1));
+    });
+  });
+  // No celular, sobe a página até o mapa e o cartão caberem juntos na tela.
+  function juntar() {
+    const y = palco.getBoundingClientRect().top - 60;
+    if (innerWidth < 1024 && y > 40) scrollBy({ top: y, behavior: calmo.matches ? "instant" : "smooth" });
+  }
+  $("ant").addEventListener("click", () => ir(n - 1));
+  $("prox").addEventListener("click", () => {
+    juntar();
+    if (n < r.p.length - 1) return ir(n + 1);
+    abrir(ROTAS[(ROTAS.indexOf(r) + 1) % ROTAS.length].id); endereco();
+  });
+  document.querySelector(".epocas")!.addEventListener("click", (e) => {
+    const a = (e.target as HTMLElement).closest<HTMLElement>("a");
+    if (!a) return;
+    e.preventDefault(); abrir(a.dataset.j!); endereco(); juntar();
+  });
+  addEventListener("hashchange", () => doEndereco(true));
+
+  // Zoom e arraste
+  const zoom = (f: number) => { $("inteira").hidden = false; voar(prender({ ...v, s: v.s * f })); };
+  $("mais").addEventListener("click", () => zoom(1.8));
+  $("menos").addEventListener("click", () => zoom(1 / 1.8));
+  $("inteira").addEventListener("click", () => { inteira = true; $("inteira").hidden = true; voar(alvo()); });
+  const dedos = new Map<number, XY>();
+  let arrastou = false, inicio: XY = { x: 0, y: 0 };
+  palco.addEventListener("pointerdown", (e) => {
+    if ((e.target as HTMLElement).closest(".zoom, .inteira")) return;
+    if (!dedos.size) { arrastou = false; inicio = { x: e.clientX, y: e.clientY }; }
+    dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  });
+  addEventListener("pointermove", (e) => {
+    const a = dedos.get(e.pointerId);
+    if (!a) return;
+    const b = { x: e.clientX, y: e.clientY };
+    if (!arrastou && dedos.size < 2 && Math.hypot(b.x - inicio.x, b.y - inicio.y) < 8) return;
+    if (!arrastou) { arrastou = true; cancelAnimationFrame(quadro); avanco = 1; $("inteira").hidden = false; }
+    let s = v.s, dx = b.x - a.x, dy = b.y - a.y;
+    const outro = [...dedos].find(([id]) => id !== e.pointerId)?.[1];
+    if (outro) {
+      const f = Math.hypot(b.x - outro.x, b.y - outro.y) / Math.max(1, Math.hypot(a.x - outro.x, a.y - outro.y));
+      const q = palco.getBoundingClientRect(), l = limites(), mx = outro.x - q.left - W / 2, my = outro.y - q.top - H / 2;
+      const s2 = Math.min(l.max, Math.max(l.min, s * f));
+      v = { x: v.x + mx / s - mx / s2, y: v.y + my / s - my / s2, s: s2 };
+      s = s2; dx /= 2; dy /= 2;
+    }
+    v = prender({ s, x: v.x - dx / s, y: v.y - dy / s });
+    dedos.set(e.pointerId, b);
+    cancelAnimationFrame(quadro);
+    quadro = requestAnimationFrame(pronto);
+  });
+  const solta = (e: PointerEvent) => { dedos.delete(e.pointerId); };
+  addEventListener("pointerup", solta); addEventListener("pointercancel", solta);
+
+  new ResizeObserver(() => {
+    const w = palco.clientWidth, h = palco.clientHeight;
+    if (!w || !h) return;
+    const primeira = !W, largura = w !== W;
+    W = w; H = h; dpr = Math.min(devicePixelRatio || 1, 2);
+    cv.width = W * dpr; cv.height = H * dpr;
+    if (primeira) { lerCores(); doEndereco(false); return; }
+    cancelAnimationFrame(quadro); avanco = 1; v = alvo(); pronto();
+    if (largura) rolar(false);
+  }).observe(palco);
+  new MutationObserver(() => { lerCores(); desenhar(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  document.fonts?.load("italic 600 16px 'Cormorant Garamond'", "M").then(() => W && !quadro ? pronto() : 0);
+  feitas();
+  fetch("/dados/mapa.json").then((x) => (x.ok ? x.json() : Promise.reject())).then((d) => {
+    base = { terra: new Path2D(d.terra), lagos: new Path2D(d.lagos), rios: new Path2D(d.rios) };
+    if (W) pronto();
+  }).catch(() => { $("erro").hidden = false; });
+</script>

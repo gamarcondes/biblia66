@@ -4,6 +4,7 @@ import Icon from "../../../components/Icon.astro";
 import { BOOKS, chapterText, type Book } from "../../../data/books";
 import { getEstudo } from "../../../data/estudos";
 import { ligarPalavras } from "../../../data/ancoras";
+import { NO_MAPA } from "../../../data/jornadas";
 import Study from "../../../components/Study.astro";
 
 export function getStaticPaths() {
@@ -40,6 +41,7 @@ const jsonLd = {
     { "@type": "ListItem", position: 3, name: `Capítulo ${ch}`, item: `https://compreendabiblia.com/biblia/${book.slug}/${ch}` },
   ],
 };
+const noMapa = NO_MAPA[`${book.slug}/${ch}`];
 const key = `${book.slug}/${ch}`;
 ---
 <Base title={estudo ? `${title}: texto, explicação e estudo` : `Ler ${title} online`} description={description} ogType="article" jsonLd={jsonLd}>
@@ -64,6 +66,7 @@ const key = `${book.slug}/${ch}`;
       <h1>{book.name} <span>{ch}</span></h1>
       <p class="muted sub">{book.theme} · <a href={`/livro/${book.slug}`}>Sobre o livro</a></p>
       {estudo && <a class="btn btn-sm study-jump" href="#estudo"><Icon name="sparkles" size={16} /> Ver estudo do capítulo</a>}
+      {noMapa && <a class="btn btn-sm study-jump" href={noMapa.href}><Icon name="map" size={16} /> {noMapa.lugar} no mapa</a>}
       {estudo && <p class="dica muted">Toque nas palavras sublinhadas para ver o original.</p>}
     </header>
     <div class="text" id="text">
